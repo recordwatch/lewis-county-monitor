@@ -83,7 +83,7 @@
     "name": "GULLICKSON, MADELYNN JUNE",
     "bookedAt": "2026-11-29T02:30:00",
     "arrestingAgency": "LCSO",
-    "bondTotal": null,
+    "bondTotal": 2500,
     "charges": [
       {
         "description": "THEFT 3RD DEG/FTA",
@@ -91,15 +91,17 @@
         "arrestingAgency": "LCSO",
         "court": "CSM",
         "billingAgency": "CHEH",
-        "bondType": null,
-        "bondAmount": null,
+        "bondType": "Cash or Bond",
+        "bondAmount": 2500,
         "warrantNumber": "6A0398070"
       }
     ],
     "status": "in_custody",
     "firstSeen": "2026-11-29T14:32:21",
     "releasedAt": null,
-    "baseline": false
+    "baseline": false,
+    "releasedTo": null,
+    "releaseSource": null
   },
   {
     "id": "393724-20261129015400",
