@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-11-29T09:49:16",
+  "generatedAt": "2026-11-29T10:17:16",
   "monitoringSince": "2026-10-10T15:40:09",
   "totals": {
-    "bookingsTracked": 618,
-    "bookingsObserved": 469,
+    "bookingsTracked": 620,
+    "bookingsObserved": 471,
     "releasesObserved": 477,
-    "inCustody": 141,
-    "uniquePeople": 564
+    "inCustody": 143,
+    "uniquePeople": 566
   },
   "bookingsByDay": [
     {
@@ -156,19 +156,19 @@
     },
     {
       "date": "2026-11-29",
-      "booked": 2,
+      "booked": 4,
       "released": 1
     }
   ],
   "topCharges": [
     {
       "name": "DUI",
-      "count": 108,
-      "pct": 8.4
+      "count": 109,
+      "pct": 8.5
     },
     {
       "name": "DWLS 3RD DEGREE",
-      "count": 74,
+      "count": 75,
       "pct": 5.8
     },
     {
@@ -265,26 +265,26 @@
   "topAgencies": [
     {
       "name": "LCSO",
-      "count": 153,
-      "pct": 24.8,
+      "count": 154,
+      "pct": 24.9,
       "label": "Lewis County Sheriff's Office"
     },
     {
       "name": "JAIL",
       "count": 145,
-      "pct": 23.5,
+      "pct": 23.4,
       "label": "Lewis County Jail"
     },
     {
       "name": "CENT",
       "count": 133,
-      "pct": 21.6,
+      "pct": 21.5,
       "label": "Centralia Police"
     },
     {
       "name": "WASH",
-      "count": 78,
-      "pct": 12.6,
+      "count": 79,
+      "pct": 12.8,
       "label": "Washington State Patrol"
     },
     {
@@ -328,13 +328,13 @@
     {
       "name": "SUP",
       "count": 462,
-      "pct": 36.7,
+      "pct": 36.6,
       "label": "Lewis County Superior Court"
     },
     {
       "name": "LCD",
-      "count": 432,
-      "pct": 34.3,
+      "count": 434,
+      "pct": 34.4,
       "label": "Lewis County District Court"
     },
     {
@@ -457,7 +457,7 @@
   "bondTypes": [
     {
       "name": "Cash or Bond",
-      "count": 368,
+      "count": 369,
       "pct": 29.1
     },
     {
@@ -472,7 +472,7 @@
     },
     {
       "name": "No Bail",
-      "count": 173,
+      "count": 174,
       "pct": 13.7
     },
     {
@@ -546,15 +546,15 @@
         "count": 13
       }
     ],
-    "currentMedianDaysHeld": 30.8,
+    "currentMedianDaysHeld": 28.8,
     "currentLongestDaysHeld": 812.7
   },
   "bond": {
-    "withBond": 93,
-    "noBond": 48,
+    "withBond": 94,
+    "noBond": 49,
     "medianBond": 25000,
     "maxBond": 3000000,
-    "totalBond": 19282050
+    "totalBond": 19282550
   },
   "chargesPerBooking": 2.1
 }
