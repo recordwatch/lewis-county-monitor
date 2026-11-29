@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-29T02:32:17",
+  "generatedAt": "2026-11-29T02:49:16",
   "monitoringSince": "2026-10-10T15:40:09",
   "totals": {
     "bookingsTracked": 616,
@@ -457,13 +457,13 @@
   "bondTypes": [
     {
       "name": "Cash or Bond",
-      "count": 364,
-      "pct": 28.8
+      "count": 365,
+      "pct": 28.9
     },
     {
       "name": "Included",
-      "count": 231,
-      "pct": 18.3
+      "count": 230,
+      "pct": 18.2
     },
     {
       "name": "Serving Time",
@@ -546,7 +546,7 @@
         "count": 13
       }
     ],
-    "currentMedianDaysHeld": 31.6,
+    "currentMedianDaysHeld": 31.7,
     "currentLongestDaysHeld": 812.4
   },
   "bond": {
