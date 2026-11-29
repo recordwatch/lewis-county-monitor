@@ -5,23 +5,25 @@
     "name": "FOLA, LASONDRA NIKCOLE",
     "bookedAt": "2026-11-29T01:54:00",
     "arrestingAgency": "LCSO",
-    "bondTotal": null,
+    "bondTotal": 2600,
     "charges": [
       {
         "description": "DWLS 3RD DEGREE/FTA",
         "arrestDate": "2026-11-29T01:54:00",
         "arrestingAgency": "LCSO",
-        "court": null,
-        "billingAgency": null,
-        "bondType": null,
-        "bondAmount": null,
-        "warrantNumber": null
+        "court": "LCD",
+        "billingAgency": "LC",
+        "bondType": "Cash or Bond",
+        "bondAmount": 2600,
+        "warrantNumber": "4A0017733"
       }
     ],
     "status": "in_custody",
     "firstSeen": "2026-11-29T08:32:14",
     "releasedAt": null,
-    "baseline": false
+    "baseline": false,
+    "releasedTo": null,
+    "releaseSource": null
   },
   {
     "id": "313104-20261129000800",
@@ -35,17 +37,19 @@
         "description": "DUI",
         "arrestDate": "2026-11-29T00:08:00",
         "arrestingAgency": "CHEH",
-        "court": null,
-        "billingAgency": null,
-        "bondType": null,
+        "court": "CSM",
+        "billingAgency": "CHEH",
+        "bondType": "No Bail",
         "bondAmount": null,
-        "warrantNumber": null
+        "warrantNumber": "6A0428360"
       }
     ],
     "status": "in_custody",
     "firstSeen": "2026-11-29T08:32:14",
     "releasedAt": null,
-    "baseline": false
+    "baseline": false,
+    "releasedTo": null,
+    "releaseSource": null
   },
   {
     "id": "25260-20261128213400",
