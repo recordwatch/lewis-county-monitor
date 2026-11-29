@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-28T23:17:14",
+  "generatedAt": "2026-11-28T23:32:17",
   "monitoringSince": "2026-10-10T15:40:09",
   "totals": {
     "bookingsTracked": 614,
@@ -333,7 +333,7 @@
     },
     {
       "name": "LCD",
-      "count": 425,
+      "count": 426,
       "pct": 34,
       "label": "Lewis County District Court"
     },
@@ -468,12 +468,12 @@
     {
       "name": "Serving Time",
       "count": 208,
-      "pct": 16.6
+      "pct": 16.5
     },
     {
       "name": "No Bail",
-      "count": 169,
-      "pct": 13.5
+      "count": 171,
+      "pct": 13.6
     },
     {
       "name": "Released by Court",
@@ -498,12 +498,12 @@
     {
       "name": "Transferred to Prison",
       "count": 22,
-      "pct": 1.8
+      "pct": 1.7
     },
     {
       "name": "Released Time Served",
       "count": 22,
-      "pct": 1.8
+      "pct": 1.7
     },
     {
       "name": "Referred",
