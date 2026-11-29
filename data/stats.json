@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-29T15:32:15",
+  "generatedAt": "2026-11-29T15:49:15",
   "monitoringSince": "2026-10-10T15:40:09",
   "totals": {
     "bookingsTracked": 623,
@@ -214,12 +214,12 @@
     {
       "name": "ASSAULT 4TH DV",
       "count": 20,
-      "pct": 1.6
+      "pct": 1.5
     },
     {
       "name": "RESISTING ARREST",
       "count": 20,
-      "pct": 1.6
+      "pct": 1.5
     },
     {
       "name": "OBSTRUCTING A LAW ENFORCE OFCR",
@@ -237,14 +237,14 @@
       "pct": 1.2
     },
     {
-      "name": "DWLS 2ND DEGREE",
+      "name": "THEFT 3RD DEG/FTA",
       "count": 15,
       "pct": 1.2
     },
     {
-      "name": "THEFT 3RD DEG/FTA",
-      "count": 14,
-      "pct": 1.1
+      "name": "DWLS 2ND DEGREE",
+      "count": 15,
+      "pct": 1.2
     },
     {
       "name": "DRUG COURT SANCTIONS",
@@ -328,7 +328,7 @@
     {
       "name": "SUP",
       "count": 462,
-      "pct": 36.6,
+      "pct": 36.5,
       "label": "Lewis County Superior Court"
     },
     {
@@ -339,8 +339,8 @@
     },
     {
       "name": "CNM",
-      "count": 155,
-      "pct": 12.3,
+      "count": 157,
+      "pct": 12.4,
       "label": "Centralia Municipal Court"
     },
     {
@@ -458,7 +458,7 @@
     {
       "name": "Cash or Bond",
       "count": 370,
-      "pct": 29.2
+      "pct": 29.1
     },
     {
       "name": "Included",
@@ -482,8 +482,8 @@
     },
     {
       "name": "Appearance Bond",
-      "count": 42,
-      "pct": 3.3
+      "count": 44,
+      "pct": 3.5
     },
     {
       "name": "Amended",
@@ -550,11 +550,11 @@
     "currentLongestDaysHeld": 813
   },
   "bond": {
-    "withBond": 94,
-    "noBond": 50,
+    "withBond": 95,
+    "noBond": 49,
     "medianBond": 25000,
     "maxBond": 3000000,
-    "totalBond": 19284550
+    "totalBond": 19296550
   },
   "chargesPerBooking": 2.1
 }
