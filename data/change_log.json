@@ -98,6 +98,30 @@
     "releaseSource": null
   },
   {
+    "id": "423866-20261128105700",
+    "inmateNumber": "423866",
+    "name": "SOLIS SANTOS, ABRAAN FILADELFO",
+    "bookedAt": "2026-11-28T10:57:00",
+    "arrestingAgency": "WASH",
+    "bondTotal": null,
+    "charges": [
+      {
+        "description": "DUI",
+        "arrestDate": "2026-11-28T10:57:00",
+        "arrestingAgency": "WASH",
+        "court": "LCD",
+        "billingAgency": "WSP",
+        "bondType": "No Bail",
+        "bondAmount": null,
+        "warrantNumber": "T00873735"
+      }
+    ],
+    "status": "in_custody",
+    "firstSeen": "2026-11-28T20:32:14",
+    "releasedAt": null,
+    "baseline": false
+  },
+  {
     "id": "24624-20261128034600",
     "inmateNumber": "24624",
     "name": "BERG, JOSEPH PAUL",

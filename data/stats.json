@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-11-28T20:17:16",
+  "generatedAt": "2026-11-28T20:32:14",
   "monitoringSince": "2026-10-10T15:40:09",
   "totals": {
-    "bookingsTracked": 611,
-    "bookingsObserved": 462,
+    "bookingsTracked": 612,
+    "bookingsObserved": 463,
     "releasesObserved": 475,
-    "inCustody": 136,
-    "uniquePeople": 558
+    "inCustody": 137,
+    "uniquePeople": 559
   },
   "bookingsByDay": [
     {
@@ -156,15 +156,15 @@
     },
     {
       "date": "2026-11-28",
-      "booked": 4,
+      "booked": 5,
       "released": 1
     }
   ],
   "topCharges": [
     {
       "name": "DUI",
-      "count": 105,
-      "pct": 8.2
+      "count": 106,
+      "pct": 8.3
     },
     {
       "name": "DWLS 3RD DEGREE",
@@ -272,7 +272,7 @@
     {
       "name": "JAIL",
       "count": 145,
-      "pct": 23.8,
+      "pct": 23.7,
       "label": "Lewis County Jail"
     },
     {
@@ -283,8 +283,8 @@
     },
     {
       "name": "WASH",
-      "count": 76,
-      "pct": 12.5,
+      "count": 77,
+      "pct": 12.6,
       "label": "Washington State Patrol"
     },
     {
@@ -296,7 +296,7 @@
     {
       "name": "WINL",
       "count": 18,
-      "pct": 3,
+      "pct": 2.9,
       "label": "Winlock Police"
     },
     {
@@ -333,7 +333,7 @@
     },
     {
       "name": "LCD",
-      "count": 423,
+      "count": 424,
       "pct": 33.9,
       "label": "Lewis County District Court"
     },
@@ -472,8 +472,8 @@
     },
     {
       "name": "No Bail",
-      "count": 168,
-      "pct": 13.4
+      "count": 169,
+      "pct": 13.5
     },
     {
       "name": "Released by Court",
@@ -546,12 +546,12 @@
         "count": 13
       }
     ],
-    "currentMedianDaysHeld": 32.3,
+    "currentMedianDaysHeld": 32.2,
     "currentLongestDaysHeld": 812.2
   },
   "bond": {
     "withBond": 90,
-    "noBond": 46,
+    "noBond": 47,
     "medianBond": 42500,
     "maxBond": 3000000,
     "totalBond": 19271450
