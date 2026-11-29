@@ -1,31 +1,55 @@
 [
   {
+    "id": "25260-20261128213400",
+    "inmateNumber": "25260",
+    "name": "AMBURGY, EUGENE CURTIS",
+    "bookedAt": "2026-11-28T21:34:00",
+    "arrestingAgency": "WASH",
+    "bondTotal": null,
+    "charges": [
+      {
+        "description": "DUI",
+        "arrestDate": "2026-11-28T21:34:00",
+        "arrestingAgency": "WASH",
+        "court": "LCD",
+        "billingAgency": "LC",
+        "bondType": "No Bail",
+        "bondAmount": null,
+        "warrantNumber": "T00964567"
+      }
+    ],
+    "status": "in_custody",
+    "firstSeen": "2026-11-29T01:17:16",
+    "releasedAt": null,
+    "baseline": false
+  },
+  {
     "id": "417866-20261128190000",
     "inmateNumber": "417866",
     "name": "SAGRERO PLANCARTE, JULIO ESTEBAN",
     "bookedAt": "2026-11-28T19:00:00",
     "arrestingAgency": "LCSO",
-    "bondTotal": null,
+    "bondTotal": 1500,
     "charges": [
       {
         "description": "DWLS 3RD DEGREE",
         "arrestDate": "2026-11-28T19:00:00",
         "arrestingAgency": "LCSO",
-        "court": null,
-        "billingAgency": null,
-        "bondType": null,
-        "bondAmount": null,
-        "warrantNumber": null
+        "court": "LCD",
+        "billingAgency": "LC",
+        "bondType": "Cash or Bond",
+        "bondAmount": 1500,
+        "warrantNumber": "6A0447128"
       },
       {
         "description": "Drive w/o req ignition intrlck",
         "arrestDate": "2026-11-28T19:00:00",
         "arrestingAgency": "LCSO",
-        "court": null,
-        "billingAgency": null,
-        "bondType": null,
+        "court": "LCD",
+        "billingAgency": "LC",
+        "bondType": "Included",
         "bondAmount": null,
-        "warrantNumber": null
+        "warrantNumber": "6A0447128"
       }
     ],
     "status": "in_custody",
@@ -64,12 +88,12 @@
         "warrantNumber": "6A0447127"
       }
     ],
-    "status": "in_custody",
+    "status": "released",
     "firstSeen": "2026-11-28T23:17:14",
-    "releasedAt": null,
+    "releasedAt": "2026-11-29T01:17:16",
     "baseline": false,
     "releasedTo": null,
-    "releaseSource": null
+    "releaseSource": "observed"
   },
   {
     "id": "329452-20261128143000",
@@ -168,6 +192,40 @@
     "baseline": false,
     "releasedTo": null,
     "releaseSource": null
+  },
+  {
+    "id": "397695-20261128133000",
+    "inmateNumber": "397695",
+    "name": "CUELLAR CORTEZ, JOSE OSCAR",
+    "bookedAt": "2026-11-28T13:30:00",
+    "arrestingAgency": "LCSO",
+    "bondTotal": null,
+    "charges": [
+      {
+        "description": "Minor drives DUI",
+        "arrestDate": "2026-11-28T13:30:00",
+        "arrestingAgency": "LCSO",
+        "court": "LCD",
+        "billingAgency": "LC",
+        "bondType": "No Bail",
+        "bondAmount": null,
+        "warrantNumber": "6A0442103"
+      },
+      {
+        "description": "DRUGS-Poss of Marij <21 POSS/MANF/SELL ATTEMPT",
+        "arrestDate": "2026-11-28T13:30:00",
+        "arrestingAgency": "LCSO",
+        "court": "LCD",
+        "billingAgency": "LC",
+        "bondType": "No Bail",
+        "bondAmount": null,
+        "warrantNumber": "6A0447127"
+      }
+    ],
+    "status": "in_custody",
+    "firstSeen": "2026-11-29T01:17:16",
+    "releasedAt": null,
+    "baseline": false
   },
   {
     "id": "423866-20261128105700",
