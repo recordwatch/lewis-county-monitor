@@ -36,6 +36,40 @@
     "releaseSource": null
   },
   {
+    "id": "397695-20261128143400",
+    "inmateNumber": "397695",
+    "name": "CUELLAR CORTEZ, JOSE OSCAR",
+    "bookedAt": "2026-11-28T14:34:00",
+    "arrestingAgency": "LCSO",
+    "bondTotal": null,
+    "charges": [
+      {
+        "description": "Minor drives DUI",
+        "arrestDate": "2026-11-28T14:34:00",
+        "arrestingAgency": "LCSO",
+        "court": "LCD",
+        "billingAgency": null,
+        "bondType": null,
+        "bondAmount": null,
+        "warrantNumber": "6A0442103"
+      },
+      {
+        "description": "DRUGS-Poss of Marij <21 POSS/MANF/SELL ATTEMPT",
+        "arrestDate": "2026-11-28T14:34:00",
+        "arrestingAgency": "LCSO",
+        "court": null,
+        "billingAgency": null,
+        "bondType": null,
+        "bondAmount": null,
+        "warrantNumber": "6A0447127"
+      }
+    ],
+    "status": "in_custody",
+    "firstSeen": "2026-11-28T23:17:14",
+    "releasedAt": null,
+    "baseline": false
+  },
+  {
     "id": "329452-20261128143000",
     "inmateNumber": "329452",
     "name": "WIKE, STACIE MARIE",
