@@ -1,5 +1,53 @@
 [
   {
+    "id": "393724-20261129015400",
+    "inmateNumber": "393724",
+    "name": "FOLA, LASONDRA NIKCOLE",
+    "bookedAt": "2026-11-29T01:54:00",
+    "arrestingAgency": "LCSO",
+    "bondTotal": null,
+    "charges": [
+      {
+        "description": "DWLS 3RD DEGREE/FTA",
+        "arrestDate": "2026-11-29T01:54:00",
+        "arrestingAgency": "LCSO",
+        "court": null,
+        "billingAgency": null,
+        "bondType": null,
+        "bondAmount": null,
+        "warrantNumber": null
+      }
+    ],
+    "status": "in_custody",
+    "firstSeen": "2026-11-29T08:32:14",
+    "releasedAt": null,
+    "baseline": false
+  },
+  {
+    "id": "313104-20261129000800",
+    "inmateNumber": "313104",
+    "name": "MERRILL, WAYDE L",
+    "bookedAt": "2026-11-29T00:08:00",
+    "arrestingAgency": "CHEH",
+    "bondTotal": null,
+    "charges": [
+      {
+        "description": "DUI",
+        "arrestDate": "2026-11-29T00:08:00",
+        "arrestingAgency": "CHEH",
+        "court": null,
+        "billingAgency": null,
+        "bondType": null,
+        "bondAmount": null,
+        "warrantNumber": null
+      }
+    ],
+    "status": "in_custody",
+    "firstSeen": "2026-11-29T08:32:14",
+    "releasedAt": null,
+    "baseline": false
+  },
+  {
     "id": "25260-20261128213400",
     "inmateNumber": "25260",
     "name": "AMBURGY, EUGENE CURTIS",

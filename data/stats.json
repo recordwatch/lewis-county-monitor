@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-11-29T08:17:14",
+  "generatedAt": "2026-11-29T08:32:14",
   "monitoringSince": "2026-10-10T15:40:09",
   "totals": {
-    "bookingsTracked": 616,
-    "bookingsObserved": 467,
+    "bookingsTracked": 618,
+    "bookingsObserved": 469,
     "releasesObserved": 477,
-    "inCustody": 139,
-    "uniquePeople": 562
+    "inCustody": 141,
+    "uniquePeople": 564
   },
   "bookingsByDay": [
     {
@@ -156,15 +156,15 @@
     },
     {
       "date": "2026-11-29",
-      "booked": 0,
+      "booked": 2,
       "released": 1
     }
   ],
   "topCharges": [
     {
       "name": "DUI",
-      "count": 107,
-      "pct": 8.3
+      "count": 108,
+      "pct": 8.4
     },
     {
       "name": "DWLS 3RD DEGREE",
@@ -178,8 +178,8 @@
     },
     {
       "name": "DWLS 3RD DEGREE/FTA",
-      "count": 57,
-      "pct": 4.4
+      "count": 58,
+      "pct": 4.5
     },
     {
       "name": "POSS of Controlled Substance",
@@ -189,12 +189,12 @@
     {
       "name": "Drive w/o req ignition intrlck",
       "count": 34,
-      "pct": 2.7
+      "pct": 2.6
     },
     {
       "name": "POSS of Controlled Substance-Gross Misdemeanor/FTA",
       "count": 34,
-      "pct": 2.7
+      "pct": 2.6
     },
     {
       "name": "THEFT 3RD DEG",
@@ -265,14 +265,14 @@
   "topAgencies": [
     {
       "name": "LCSO",
-      "count": 152,
-      "pct": 24.7,
+      "count": 153,
+      "pct": 24.8,
       "label": "Lewis County Sheriff's Office"
     },
     {
       "name": "JAIL",
       "count": 145,
-      "pct": 23.6,
+      "pct": 23.5,
       "label": "Lewis County Jail"
     },
     {
@@ -284,13 +284,13 @@
     {
       "name": "WASH",
       "count": 78,
-      "pct": 12.7,
+      "pct": 12.6,
       "label": "Washington State Patrol"
     },
     {
       "name": "CHEH",
-      "count": 67,
-      "pct": 10.9,
+      "count": 68,
+      "pct": 11,
       "label": "Chehalis Police"
     },
     {
@@ -314,7 +314,7 @@
     {
       "name": "NAPA",
       "count": 4,
-      "pct": 0.7,
+      "pct": 0.6,
       "label": "Napavine Police"
     },
     {
@@ -546,12 +546,12 @@
         "count": 13
       }
     ],
-    "currentMedianDaysHeld": 31.9,
+    "currentMedianDaysHeld": 30.8,
     "currentLongestDaysHeld": 812.7
   },
   "bond": {
     "withBond": 92,
-    "noBond": 47,
+    "noBond": 49,
     "medianBond": 30000,
     "maxBond": 3000000,
     "totalBond": 19279450
