@@ -201,7 +201,7 @@
     "name": "CUELLAR CORTEZ, JOSE OSCAR",
     "bookedAt": "2026-11-28T13:30:00",
     "arrestingAgency": "LCSO",
-    "bondTotal": null,
+    "bondTotal": 5000,
     "charges": [
       {
         "description": "Minor drives DUI",
@@ -209,8 +209,8 @@
         "arrestingAgency": "LCSO",
         "court": "LCD",
         "billingAgency": "LC",
-        "bondType": "No Bail",
-        "bondAmount": null,
+        "bondType": "Cash or Bond",
+        "bondAmount": 2500,
         "warrantNumber": "6A0442103"
       },
       {
@@ -219,8 +219,8 @@
         "arrestingAgency": "LCSO",
         "court": "LCD",
         "billingAgency": "LC",
-        "bondType": "No Bail",
-        "bondAmount": null,
+        "bondType": "Cash or Bond",
+        "bondAmount": 2500,
         "warrantNumber": "6A0447127"
       }
     ],
@@ -263,7 +263,7 @@
     "name": "BERG, JOSEPH PAUL",
     "bookedAt": "2026-11-28T03:46:00",
     "arrestingAgency": "CENT",
-    "bondTotal": 7000,
+    "bondTotal": 8500,
     "charges": [
       {
         "description": "CRIM TRESPASS 1ST",
@@ -272,7 +272,7 @@
         "court": "CNM",
         "billingAgency": "CENT",
         "bondType": "Cash or Bond",
-        "bondAmount": 1000,
+        "bondAmount": 2500,
         "warrantNumber": "6A0444775"
       },
       {

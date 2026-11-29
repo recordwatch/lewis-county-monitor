@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-29T07:49:15",
+  "generatedAt": "2026-11-29T08:17:14",
   "monitoringSince": "2026-10-10T15:40:09",
   "totals": {
     "bookingsTracked": 616,
@@ -457,8 +457,8 @@
   "bondTypes": [
     {
       "name": "Cash or Bond",
-      "count": 365,
-      "pct": 28.9
+      "count": 367,
+      "pct": 29.1
     },
     {
       "name": "Included",
@@ -472,8 +472,8 @@
     },
     {
       "name": "No Bail",
-      "count": 174,
-      "pct": 13.8
+      "count": 172,
+      "pct": 13.6
     },
     {
       "name": "Released by Court",
@@ -547,14 +547,14 @@
       }
     ],
     "currentMedianDaysHeld": 31.9,
-    "currentLongestDaysHeld": 812.6
+    "currentLongestDaysHeld": 812.7
   },
   "bond": {
-    "withBond": 91,
-    "noBond": 48,
-    "medianBond": 35000,
+    "withBond": 92,
+    "noBond": 47,
+    "medianBond": 30000,
     "maxBond": 3000000,
-    "totalBond": 19272950
+    "totalBond": 19279450
   },
   "chargesPerBooking": 2.1
 }
