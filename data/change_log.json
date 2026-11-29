@@ -26,6 +26,40 @@
     "releaseSource": null
   },
   {
+    "id": "95893-20261128133100",
+    "inmateNumber": "95893",
+    "name": "VEACH, BRIAN DEAN",
+    "bookedAt": "2026-11-28T13:31:00",
+    "arrestingAgency": "CENT",
+    "bondTotal": 8000,
+    "charges": [
+      {
+        "description": "DEL,POS,MFG PARAPHER/FTA",
+        "arrestDate": "2026-11-28T13:31:00",
+        "arrestingAgency": "CENT",
+        "court": "CNM",
+        "billingAgency": "CENT",
+        "bondType": "Appearance Bond",
+        "bondAmount": 4000,
+        "warrantNumber": "6A0094169"
+      },
+      {
+        "description": "DEL,POS,MFG PARAPHER/FTA",
+        "arrestDate": "2026-11-28T13:31:00",
+        "arrestingAgency": "CENT",
+        "court": "CNM",
+        "billingAgency": "CENT",
+        "bondType": "Appearance Bond",
+        "bondAmount": 4000,
+        "warrantNumber": "6A0195364"
+      }
+    ],
+    "status": "in_custody",
+    "firstSeen": "2026-11-28T19:49:14",
+    "releasedAt": null,
+    "baseline": false
+  },
+  {
     "id": "16891-20261128133000",
     "inmateNumber": "16891",
     "name": "GOBLE, DUANE KEITH",

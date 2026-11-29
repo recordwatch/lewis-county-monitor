@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-11-28T19:32:17",
+  "generatedAt": "2026-11-28T19:49:14",
   "monitoringSince": "2026-10-10T15:40:09",
   "totals": {
-    "bookingsTracked": 610,
-    "bookingsObserved": 461,
+    "bookingsTracked": 611,
+    "bookingsObserved": 462,
     "releasesObserved": 475,
-    "inCustody": 135,
-    "uniquePeople": 557
+    "inCustody": 136,
+    "uniquePeople": 558
   },
   "bookingsByDay": [
     {
@@ -156,7 +156,7 @@
     },
     {
       "date": "2026-11-28",
-      "booked": 3,
+      "booked": 4,
       "released": 1
     }
   ],
@@ -266,7 +266,7 @@
     {
       "name": "LCSO",
       "count": 149,
-      "pct": 24.5,
+      "pct": 24.4,
       "label": "Lewis County Sheriff's Office"
     },
     {
@@ -277,8 +277,8 @@
     },
     {
       "name": "CENT",
-      "count": 132,
-      "pct": 21.7,
+      "count": 133,
+      "pct": 21.8,
       "label": "Centralia Police"
     },
     {
@@ -339,8 +339,8 @@
     },
     {
       "name": "CNM",
-      "count": 153,
-      "pct": 12.3,
+      "count": 155,
+      "pct": 12.4,
       "label": "Centralia Municipal Court"
     },
     {
@@ -458,12 +458,12 @@
     {
       "name": "Cash or Bond",
       "count": 363,
-      "pct": 29
+      "pct": 28.9
     },
     {
       "name": "Included",
       "count": 230,
-      "pct": 18.4
+      "pct": 18.3
     },
     {
       "name": "Serving Time",
@@ -482,8 +482,8 @@
     },
     {
       "name": "Appearance Bond",
-      "count": 40,
-      "pct": 3.2
+      "count": 42,
+      "pct": 3.3
     },
     {
       "name": "Amended",
@@ -546,15 +546,15 @@
         "count": 13
       }
     ],
-    "currentMedianDaysHeld": 32.4,
+    "currentMedianDaysHeld": 32.3,
     "currentLongestDaysHeld": 812.1
   },
   "bond": {
-    "withBond": 89,
+    "withBond": 90,
     "noBond": 46,
-    "medianBond": 50000,
+    "medianBond": 42500,
     "maxBond": 3000000,
-    "totalBond": 19263450
+    "totalBond": 19271450
   },
   "chargesPerBooking": 2.1
 }
