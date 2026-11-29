@@ -1,5 +1,39 @@
 [
   {
+    "id": "417866-20261128190000",
+    "inmateNumber": "417866",
+    "name": "SAGRERO PLANCARTE, JULIO ESTEBAN",
+    "bookedAt": "2026-11-28T19:00:00",
+    "arrestingAgency": "LCSO",
+    "bondTotal": null,
+    "charges": [
+      {
+        "description": "DWLS 3RD DEGREE",
+        "arrestDate": "2026-11-28T19:00:00",
+        "arrestingAgency": "LCSO",
+        "court": null,
+        "billingAgency": null,
+        "bondType": null,
+        "bondAmount": null,
+        "warrantNumber": null
+      },
+      {
+        "description": "Drive w/o req ignition intrlck",
+        "arrestDate": "2026-11-28T19:00:00",
+        "arrestingAgency": "LCSO",
+        "court": null,
+        "billingAgency": null,
+        "bondType": null,
+        "bondAmount": null,
+        "warrantNumber": null
+      }
+    ],
+    "status": "in_custody",
+    "firstSeen": "2026-11-28T20:49:17",
+    "releasedAt": null,
+    "baseline": false
+  },
+  {
     "id": "329452-20261128143000",
     "inmateNumber": "329452",
     "name": "WIKE, STACIE MARIE",
@@ -119,7 +153,9 @@
     "status": "in_custody",
     "firstSeen": "2026-11-28T20:32:14",
     "releasedAt": null,
-    "baseline": false
+    "baseline": false,
+    "releasedTo": null,
+    "releaseSource": null
   },
   {
     "id": "24624-20261128034600",
