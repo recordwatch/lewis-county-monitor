@@ -5,43 +5,45 @@
     "name": "BEATTY, DAVID BRIAN",
     "bookedAt": "2026-11-30T03:30:00",
     "arrestingAgency": "LCSO",
-    "bondTotal": null,
+    "bondTotal": 10200,
     "charges": [
       {
         "description": "DWLS 3RD DEGREE/FTA",
         "arrestDate": "2026-11-30T03:30:00",
         "arrestingAgency": "LCSO",
-        "court": null,
-        "billingAgency": null,
-        "bondType": null,
+        "court": "LCD",
+        "billingAgency": "LC",
+        "bondType": "No Bail",
         "bondAmount": null,
-        "warrantNumber": null
+        "warrantNumber": "XZ0271668"
       },
       {
         "description": "DWLS 3RD DEGREE/FTA",
         "arrestDate": "2026-11-30T03:30:00",
         "arrestingAgency": "LCSO",
-        "court": null,
-        "billingAgency": null,
-        "bondType": null,
-        "bondAmount": null,
-        "warrantNumber": null
+        "court": "LCD",
+        "billingAgency": "WSP",
+        "bondType": "Cash or Bond",
+        "bondAmount": 5100,
+        "warrantNumber": "XZ0725577"
       },
       {
         "description": "DWLS 3RD DEGREE/FTA",
         "arrestDate": "2026-11-30T03:30:00",
         "arrestingAgency": "LCSO",
-        "court": null,
+        "court": "LCD",
         "billingAgency": null,
-        "bondType": null,
-        "bondAmount": null,
-        "warrantNumber": null
+        "bondType": "Cash or Bond",
+        "bondAmount": 5100,
+        "warrantNumber": "5Z1186351"
       }
     ],
     "status": "in_custody",
     "firstSeen": "2026-11-30T09:32:18",
     "releasedAt": null,
-    "baseline": false
+    "baseline": false,
+    "releasedTo": null,
+    "releaseSource": null
   },
   {
     "id": "423893-20261129230300",
@@ -219,7 +221,7 @@
     "name": "PYPER, ANTHONY WALLACE",
     "bookedAt": "2026-11-29T13:00:00",
     "arrestingAgency": "CENT",
-    "bondTotal": 3000,
+    "bondTotal": 5000,
     "charges": [
       {
         "description": "Obstruction of public servant",
@@ -227,8 +229,8 @@
         "arrestingAgency": "CENT",
         "court": "CNM",
         "billingAgency": "CENT",
-        "bondType": "Cash or Bond",
-        "bondAmount": 1000,
+        "bondType": "Appearance Bond",
+        "bondAmount": 5000,
         "warrantNumber": "6A0447490"
       },
       {
@@ -237,8 +239,8 @@
         "arrestingAgency": "CENT",
         "court": "CNM",
         "billingAgency": "CENT",
-        "bondType": "Cash or Bond",
-        "bondAmount": 1000,
+        "bondType": "Included",
+        "bondAmount": null,
         "warrantNumber": "6A0447490"
       },
       {
@@ -247,8 +249,8 @@
         "arrestingAgency": "CENT",
         "court": "CNM",
         "billingAgency": "CENT",
-        "bondType": "Cash or Bond",
-        "bondAmount": 1000,
+        "bondType": "Included",
+        "bondAmount": null,
         "warrantNumber": "6A0447490"
       }
     ],
@@ -679,7 +681,7 @@
     "name": "BERG, JOSEPH PAUL",
     "bookedAt": "2026-11-28T03:46:00",
     "arrestingAgency": "CENT",
-    "bondTotal": 8500,
+    "bondTotal": 8000,
     "charges": [
       {
         "description": "CRIM TRESPASS 1ST",
@@ -687,8 +689,8 @@
         "arrestingAgency": "CENT",
         "court": "CNM",
         "billingAgency": "CENT",
-        "bondType": "Cash or Bond",
-        "bondAmount": 2500,
+        "bondType": "Appearance Bond",
+        "bondAmount": 2000,
         "warrantNumber": "6A0444775"
       },
       {
@@ -1131,7 +1133,7 @@
     "name": "JAIMES-CRUZ, JOSE DAVID",
     "bookedAt": "2026-11-26T09:07:00",
     "arrestingAgency": "CENT",
-    "bondTotal": null,
+    "bondTotal": 5000,
     "charges": [
       {
         "description": "VIOL NO HARASSMENT ORDER/FTC",
@@ -1139,8 +1141,8 @@
         "arrestingAgency": "CENT",
         "court": "CNM",
         "billingAgency": "CENT",
-        "bondType": "No Bail",
-        "bondAmount": null,
+        "bondType": "Appearance Bond",
+        "bondAmount": 5000,
         "warrantNumber": "6A0444634"
       }
     ],
