@@ -139,11 +139,11 @@
         "description": "HARASS TELEPHONE CAL",
         "arrestDate": "2026-11-29T20:17:00",
         "arrestingAgency": "LCSO",
-        "court": null,
-        "billingAgency": null,
-        "bondType": null,
+        "court": "SUP",
+        "billingAgency": "LCSC",
+        "bondType": "No Bail",
         "bondAmount": null,
-        "warrantNumber": null
+        "warrantNumber": "2610062121"
       },
       {
         "description": "HARRASSMENT-DEATH THREAT",
@@ -151,9 +151,9 @@
         "arrestingAgency": "LCSO",
         "court": "SUP",
         "billingAgency": "LCSC",
-        "bondType": "No Bail",
+        "bondType": "Included",
         "bondAmount": null,
-        "warrantNumber": "W"
+        "warrantNumber": "2610062121"
       },
       {
         "description": "RESISTING ARREST",
@@ -1127,17 +1127,17 @@
         "billingAgency": "LCSC",
         "bondType": "Cash or Bond",
         "bondAmount": 10000,
-        "warrantNumber": "W"
+        "warrantNumber": "2610062021"
       },
       {
         "description": "Protection Order Violation",
         "arrestDate": "2026-11-26T16:21:00",
         "arrestingAgency": "LCSO",
-        "court": null,
-        "billingAgency": null,
-        "bondType": null,
+        "court": "SUP",
+        "billingAgency": "LCSC",
+        "bondType": "Included",
         "bondAmount": null,
-        "warrantNumber": null
+        "warrantNumber": "2610062021"
       }
     ],
     "status": "in_custody",
@@ -1355,7 +1355,7 @@
         "billingAgency": "LCSC",
         "bondType": "No Bail",
         "bondAmount": null,
-        "warrantNumber": "W"
+        "warrantNumber": "2610061821"
       }
     ],
     "status": "in_custody",
