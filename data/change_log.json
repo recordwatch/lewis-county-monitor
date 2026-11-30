@@ -1352,6 +1352,30 @@
     "releaseSource": null
   },
   {
+    "id": "423905-20261125062629",
+    "inmateNumber": "423905",
+    "name": "WORLEY, ROSCOE J",
+    "bookedAt": "2026-11-25T06:26:29",
+    "arrestingAgency": "WASH",
+    "bondTotal": 500,
+    "charges": [
+      {
+        "description": "Fail to ID self to LE Officer",
+        "arrestDate": "2026-11-25T06:26:29",
+        "arrestingAgency": "WASH",
+        "court": "LCD",
+        "billingAgency": null,
+        "bondType": "Cash or Bond",
+        "bondAmount": 500,
+        "warrantNumber": "T01010379"
+      }
+    ],
+    "status": "in_custody",
+    "firstSeen": "2026-11-30T06:49:18",
+    "releasedAt": null,
+    "baseline": false
+  },
+  {
     "id": "341831-20261124204600",
     "inmateNumber": "341831",
     "name": "WEST, LATISHA MARVALA",
