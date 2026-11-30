@@ -1,5 +1,49 @@
 [
   {
+    "id": "180160-20261129201700",
+    "inmateNumber": "180160",
+    "name": "HUGHES, LATRELL ALLEN",
+    "bookedAt": "2026-11-29T20:17:00",
+    "arrestingAgency": "LCSO",
+    "bondTotal": null,
+    "charges": [
+      {
+        "description": "HARASS TELEPHONE CAL",
+        "arrestDate": "2026-11-29T20:17:00",
+        "arrestingAgency": "LCSO",
+        "court": null,
+        "billingAgency": null,
+        "bondType": null,
+        "bondAmount": null,
+        "warrantNumber": null
+      },
+      {
+        "description": "HARRASSMENT-DEATH THREAT",
+        "arrestDate": "2026-11-29T20:17:00",
+        "arrestingAgency": "LCSO",
+        "court": "SUP",
+        "billingAgency": "LCSC",
+        "bondType": "No Bail",
+        "bondAmount": null,
+        "warrantNumber": "W"
+      },
+      {
+        "description": "RESISTING ARREST",
+        "arrestDate": "2026-11-29T20:17:00",
+        "arrestingAgency": "LCSO",
+        "court": null,
+        "billingAgency": null,
+        "bondType": null,
+        "bondAmount": null,
+        "warrantNumber": null
+      }
+    ],
+    "status": "in_custody",
+    "firstSeen": "2026-11-29T22:32:20",
+    "releasedAt": null,
+    "baseline": false
+  },
+  {
     "id": "380870-20261129173500",
     "inmateNumber": "380870",
     "name": "WORKMAN, ROBERT JAMES",
