@@ -1,5 +1,29 @@
 [
   {
+    "id": "404331-20261129143000",
+    "inmateNumber": "404331",
+    "name": "WESTROM, JEREMY ARTHUR",
+    "bookedAt": "2026-11-29T14:30:00",
+    "arrestingAgency": "JAIL",
+    "bondTotal": 1600,
+    "charges": [
+      {
+        "description": "NVOL - Without ID",
+        "arrestDate": "2026-11-29T14:30:00",
+        "arrestingAgency": "JAIL",
+        "court": "LCD",
+        "billingAgency": "LC",
+        "bondType": "Cash or Bond",
+        "bondAmount": 1600,
+        "warrantNumber": "4A0862898"
+      }
+    ],
+    "status": "in_custody",
+    "firstSeen": "2026-11-29T16:49:16",
+    "releasedAt": null,
+    "baseline": false
+  },
+  {
     "id": "285285-20261129130000",
     "inmateNumber": "285285",
     "name": "CHEESMAN, RYAN DUAYNE",
