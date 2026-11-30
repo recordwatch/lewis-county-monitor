@@ -1,5 +1,29 @@
 [
   {
+    "id": "380870-20261129173500",
+    "inmateNumber": "380870",
+    "name": "WORKMAN, ROBERT JAMES",
+    "bookedAt": "2026-11-29T17:35:00",
+    "arrestingAgency": "LCSO",
+    "bondTotal": null,
+    "charges": [
+      {
+        "description": "ASSAULT 4TH DV",
+        "arrestDate": "2026-11-29T17:35:00",
+        "arrestingAgency": "LCSO",
+        "court": "LCD",
+        "billingAgency": null,
+        "bondType": "No Bail",
+        "bondAmount": null,
+        "warrantNumber": "6A0169504"
+      }
+    ],
+    "status": "in_custody",
+    "firstSeen": "2026-11-29T19:32:15",
+    "releasedAt": null,
+    "baseline": false
+  },
+  {
     "id": "404331-20261129143000",
     "inmateNumber": "404331",
     "name": "WESTROM, JEREMY ARTHUR",
