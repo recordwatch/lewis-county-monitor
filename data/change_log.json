@@ -1,5 +1,59 @@
 [
   {
+    "id": "418501-20261130081800",
+    "inmateNumber": "418501",
+    "name": "MUFFLY, MIAH K",
+    "bookedAt": "2026-11-30T08:18:00",
+    "arrestingAgency": "CENT",
+    "bondTotal": 3000,
+    "charges": [
+      {
+        "description": "Assault 4th Degree",
+        "arrestDate": "2026-11-30T08:18:00",
+        "arrestingAgency": "CENT",
+        "court": "CNM",
+        "billingAgency": "CENT",
+        "bondType": "Cash or Bond",
+        "bondAmount": 1000,
+        "warrantNumber": "6A0420659"
+      },
+      {
+        "description": "INTERFERE HEALTH CARE FACILITY",
+        "arrestDate": "2026-11-30T08:18:00",
+        "arrestingAgency": "CENT",
+        "court": "CNM",
+        "billingAgency": "CENT",
+        "bondType": "Cash or Bond",
+        "bondAmount": 1000,
+        "warrantNumber": "6A0420659"
+      },
+      {
+        "description": "Criminal Trespass 2",
+        "arrestDate": "2026-11-30T08:18:00",
+        "arrestingAgency": "CENT",
+        "court": "CNM",
+        "billingAgency": "CENT",
+        "bondType": "Cash or Bond",
+        "bondAmount": 500,
+        "warrantNumber": "6A0420659"
+      },
+      {
+        "description": "DISORDERLY CONDUCT",
+        "arrestDate": "2026-11-30T08:18:00",
+        "arrestingAgency": "CENT",
+        "court": "CNM",
+        "billingAgency": "CENT",
+        "bondType": "Cash or Bond",
+        "bondAmount": 500,
+        "warrantNumber": "6A0420659"
+      }
+    ],
+    "status": "in_custody",
+    "firstSeen": "2026-11-30T11:17:17",
+    "releasedAt": null,
+    "baseline": false
+  },
+  {
     "id": "88844-20261130033000",
     "inmateNumber": "88844",
     "name": "BEATTY, DAVID BRIAN",
