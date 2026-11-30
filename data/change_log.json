@@ -1,5 +1,29 @@
 [
   {
+    "id": "423893-20261129230300",
+    "inmateNumber": "423893",
+    "name": "LEHMAN, RONALD EUGENE",
+    "bookedAt": "2026-11-29T23:03:00",
+    "arrestingAgency": "LCSO",
+    "bondTotal": null,
+    "charges": [
+      {
+        "description": "UNLAW POSS FRARM 2",
+        "arrestDate": "2026-11-29T23:03:00",
+        "arrestingAgency": "LCSO",
+        "court": "SUP",
+        "billingAgency": "LCSC",
+        "bondType": "No Bail",
+        "bondAmount": null,
+        "warrantNumber": "W"
+      }
+    ],
+    "status": "in_custody",
+    "firstSeen": "2026-11-30T01:49:17",
+    "releasedAt": null,
+    "baseline": false
+  },
+  {
     "id": "180160-20261129201700",
     "inmateNumber": "180160",
     "name": "HUGHES, LATRELL ALLEN",
