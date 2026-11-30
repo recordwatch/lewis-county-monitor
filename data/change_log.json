@@ -1,5 +1,49 @@
 [
   {
+    "id": "88844-20261130033000",
+    "inmateNumber": "88844",
+    "name": "BEATTY, DAVID BRIAN",
+    "bookedAt": "2026-11-30T03:30:00",
+    "arrestingAgency": "LCSO",
+    "bondTotal": null,
+    "charges": [
+      {
+        "description": "DWLS 3RD DEGREE/FTA",
+        "arrestDate": "2026-11-30T03:30:00",
+        "arrestingAgency": "LCSO",
+        "court": null,
+        "billingAgency": null,
+        "bondType": null,
+        "bondAmount": null,
+        "warrantNumber": null
+      },
+      {
+        "description": "DWLS 3RD DEGREE/FTA",
+        "arrestDate": "2026-11-30T03:30:00",
+        "arrestingAgency": "LCSO",
+        "court": null,
+        "billingAgency": null,
+        "bondType": null,
+        "bondAmount": null,
+        "warrantNumber": null
+      },
+      {
+        "description": "DWLS 3RD DEGREE/FTA",
+        "arrestDate": "2026-11-30T03:30:00",
+        "arrestingAgency": "LCSO",
+        "court": null,
+        "billingAgency": null,
+        "bondType": null,
+        "bondAmount": null,
+        "warrantNumber": null
+      }
+    ],
+    "status": "in_custody",
+    "firstSeen": "2026-11-30T09:32:18",
+    "releasedAt": null,
+    "baseline": false
+  },
+  {
     "id": "423893-20261129230300",
     "inmateNumber": "423893",
     "name": "LEHMAN, RONALD EUGENE",
@@ -943,7 +987,7 @@
     "name": "BUTLER-DIAZ, TRACY LEANNE",
     "bookedAt": "2026-11-27T03:38:00",
     "arrestingAgency": "CENT",
-    "bondTotal": 1000,
+    "bondTotal": 2000,
     "charges": [
       {
         "description": "POSS of Controlled Substance",
@@ -951,8 +995,8 @@
         "arrestingAgency": "CENT",
         "court": "CNM",
         "billingAgency": "CENT",
-        "bondType": "Cash or Bond",
-        "bondAmount": 1000,
+        "bondType": "Appearance Bond",
+        "bondAmount": 2000,
         "warrantNumber": "6A0446682"
       },
       {
