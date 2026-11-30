@@ -711,7 +711,7 @@
     "name": "SOLIS SANTOS, ABRAAN FILADELFO",
     "bookedAt": "2026-11-28T10:57:00",
     "arrestingAgency": "WASH",
-    "bondTotal": null,
+    "bondTotal": 10000,
     "charges": [
       {
         "description": "DUI",
@@ -719,8 +719,8 @@
         "arrestingAgency": "WASH",
         "court": "LCD",
         "billingAgency": "WSP",
-        "bondType": "No Bail",
-        "bondAmount": null,
+        "bondType": "Cash or Bond",
+        "bondAmount": 10000,
         "warrantNumber": "T00873735"
       }
     ],
@@ -1171,8 +1171,8 @@
         "arrestingAgency": "LCSO",
         "court": "LCD",
         "billingAgency": "LC",
-        "bondType": "Cash or Bond",
-        "bondAmount": 5100,
+        "bondType": "Serving Time",
+        "bondAmount": null,
         "warrantNumber": "6A0385217"
       }
     ],
