@@ -12,7 +12,7 @@
         "arrestDate": "2026-11-29T17:35:00",
         "arrestingAgency": "LCSO",
         "court": "LCD",
-        "billingAgency": null,
+        "billingAgency": "LC",
         "bondType": "No Bail",
         "bondAmount": null,
         "warrantNumber": "6A0169504"
@@ -21,7 +21,9 @@
     "status": "in_custody",
     "firstSeen": "2026-11-29T19:32:15",
     "releasedAt": null,
-    "baseline": false
+    "baseline": false,
+    "releasedTo": null,
+    "releaseSource": null
   },
   {
     "id": "404331-20261129143000",
