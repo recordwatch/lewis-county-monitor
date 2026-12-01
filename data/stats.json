@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-01T08:49:18",
+  "generatedAt": "2026-12-01T09:17:19",
   "monitoringSince": "2026-10-10T15:40:09",
   "totals": {
     "bookingsTracked": 637,
@@ -173,7 +173,7 @@
     },
     {
       "name": "OTHER AGENCY HOLD",
-      "count": 67,
+      "count": 68,
       "pct": 5.1
     },
     {
@@ -328,7 +328,7 @@
     {
       "name": "SUP",
       "count": 468,
-      "pct": 36.1,
+      "pct": 36,
       "label": "Lewis County Superior Court"
     },
     {
@@ -352,13 +352,13 @@
     {
       "name": "WLM",
       "count": 37,
-      "pct": 2.9,
+      "pct": 2.8,
       "label": "Winlock Municipal Court"
     },
     {
       "name": "DOC",
-      "count": 29,
-      "pct": 2.2,
+      "count": 30,
+      "pct": 2.3,
       "label": "Dept. of Corrections"
     },
     {
@@ -463,12 +463,12 @@
     {
       "name": "Included",
       "count": 238,
-      "pct": 18.3
+      "pct": 18.2
     },
     {
       "name": "Serving Time",
-      "count": 210,
-      "pct": 16.1
+      "count": 211,
+      "pct": 16.2
     },
     {
       "name": "No Bail",

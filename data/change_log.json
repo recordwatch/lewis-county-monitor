@@ -189,7 +189,7 @@
         "billingAgency": "LCSC",
         "bondType": "No Bail",
         "bondAmount": null,
-        "warrantNumber": "26-1-00537-21"
+        "warrantNumber": "2610053721"
       },
       {
         "description": "OTHER AGENCY HOLD",
@@ -199,7 +199,7 @@
         "billingAgency": "SCON",
         "bondType": "Serving Time",
         "bondAmount": null,
-        "warrantNumber": "25-1-00741-21"
+        "warrantNumber": "788227 113026"
       }
     ],
     "status": "in_custody",
@@ -5182,6 +5182,16 @@
         "bondType": "Released by Court",
         "bondAmount": null,
         "warrantNumber": "2610052521"
+      },
+      {
+        "description": "OTHER AGENCY HOLD",
+        "arrestDate": "2026-11-12T14:00:00",
+        "arrestingAgency": "LCSO",
+        "court": "DOC",
+        "billingAgency": "SCON",
+        "bondType": "Serving Time",
+        "bondAmount": null,
+        "warrantNumber": "445964 113026"
       },
       {
         "description": "Violation Prot. Ord. 2 Prior",
