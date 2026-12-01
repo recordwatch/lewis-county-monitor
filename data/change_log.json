@@ -36,6 +36,30 @@
     "releaseSource": null
   },
   {
+    "id": "3088-20261130125500",
+    "inmateNumber": "3088",
+    "name": "BROWN, ALBERT LEE",
+    "bookedAt": "2026-11-30T12:55:00",
+    "arrestingAgency": "DOC",
+    "bondTotal": null,
+    "charges": [
+      {
+        "description": "CONSP TO VUCSA/FTA",
+        "arrestDate": "2026-11-30T12:55:00",
+        "arrestingAgency": "DOC",
+        "court": "SUP",
+        "billingAgency": "LCSC",
+        "bondType": "No Bail",
+        "bondAmount": null,
+        "warrantNumber": "26-1-00537-21"
+      }
+    ],
+    "status": "in_custody",
+    "firstSeen": "2026-12-01T00:17:15",
+    "releasedAt": null,
+    "baseline": false
+  },
+  {
     "id": "252002-20261130123500",
     "inmateNumber": "252002",
     "name": "DAWSON, DYLAN LEE",
