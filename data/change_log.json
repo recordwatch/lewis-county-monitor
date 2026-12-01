@@ -5,17 +5,47 @@
     "name": "KNUDSEN, CRYSTAL LYNN",
     "bookedAt": "2026-12-01T23:43:00",
     "arrestingAgency": "CHEH",
-    "bondTotal": null,
+    "bondTotal": 8500,
     "charges": [
       {
-        "description": "UNLAW POSS LEG DRUG/FTA",
+        "description": "POSS of Controlled Substance-Gross Misdemeanor/FTA",
         "arrestDate": "2026-12-01T23:43:00",
         "arrestingAgency": "CHEH",
-        "court": null,
-        "billingAgency": null,
-        "bondType": null,
+        "court": "CSM",
+        "billingAgency": "CHEH",
+        "bondType": "Cash or Bond",
+        "bondAmount": 2500,
+        "warrantNumber": "3A0782885"
+      },
+      {
+        "description": "POSS of Controlled Substance-Gross Misdemeanor/FTA",
+        "arrestDate": "2026-12-01T23:43:00",
+        "arrestingAgency": "CHEH",
+        "court": "NMC",
+        "billingAgency": "NAPA",
+        "bondType": "Cash or Bond",
+        "bondAmount": 4000,
+        "warrantNumber": "24F000295"
+      },
+      {
+        "description": "DUI/FTA",
+        "arrestDate": "2026-12-01T23:43:00",
+        "arrestingAgency": "CHEH",
+        "court": "NMC",
+        "billingAgency": "NAPA",
+        "bondType": "Included",
         "bondAmount": null,
-        "warrantNumber": null
+        "warrantNumber": "24F000295"
+      },
+      {
+        "description": "POSS of Controlled Substance-Gross Misdemeanor/FTA",
+        "arrestDate": "2026-12-01T23:43:00",
+        "arrestingAgency": "CHEH",
+        "court": "CNM",
+        "billingAgency": "CENT",
+        "bondType": "Appearance Bond",
+        "bondAmount": 2000,
+        "warrantNumber": "23A11731"
       }
     ],
     "status": "in_custody",
