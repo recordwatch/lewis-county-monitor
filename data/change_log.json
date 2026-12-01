@@ -1716,6 +1716,16 @@
         "bondType": "Cash or Bond",
         "bondAmount": 2500,
         "warrantNumber": "T01010379"
+      },
+      {
+        "description": "OTHER AGENCY HOLD",
+        "arrestDate": "2026-11-25T06:26:29",
+        "arrestingAgency": "WASH",
+        "court": "DOC",
+        "billingAgency": "SCON",
+        "bondType": "Serving Time",
+        "bondAmount": null,
+        "warrantNumber": "356294 120126"
       }
     ],
     "status": "in_custody",

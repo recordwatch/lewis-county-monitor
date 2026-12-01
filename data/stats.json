@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-01T09:17:19",
+  "generatedAt": "2026-12-01T09:32:17",
   "monitoringSince": "2026-10-10T15:40:09",
   "totals": {
     "bookingsTracked": 637,
@@ -173,8 +173,8 @@
     },
     {
       "name": "OTHER AGENCY HOLD",
-      "count": 68,
-      "pct": 5.1
+      "count": 69,
+      "pct": 5.2
     },
     {
       "name": "DWLS 3RD DEGREE/FTA",
@@ -340,7 +340,7 @@
     {
       "name": "CNM",
       "count": 167,
-      "pct": 12.9,
+      "pct": 12.8,
       "label": "Centralia Municipal Court"
     },
     {
@@ -357,8 +357,8 @@
     },
     {
       "name": "DOC",
-      "count": 30,
-      "pct": 2.3,
+      "count": 31,
+      "pct": 2.4,
       "label": "Dept. of Corrections"
     },
     {
@@ -467,7 +467,7 @@
     },
     {
       "name": "Serving Time",
-      "count": 211,
+      "count": 212,
       "pct": 16.2
     },
     {
