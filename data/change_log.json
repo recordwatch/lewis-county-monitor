@@ -585,7 +585,7 @@
         "arrestingAgency": "LCSO",
         "court": "LCD",
         "billingAgency": "LC",
-        "bondType": "No Bail",
+        "bondType": "Released by Court",
         "bondAmount": null,
         "warrantNumber": "6A0426021"
       }
@@ -983,7 +983,7 @@
     "name": "SIMPSON, MYKELLE ALEXANDRIA",
     "bookedAt": "2026-11-27T05:38:00",
     "arrestingAgency": "LCSO",
-    "bondTotal": 1100,
+    "bondTotal": 3600,
     "charges": [
       {
         "description": "ASSAULT 4TH DEGREE/DV",
@@ -991,8 +991,8 @@
         "arrestingAgency": "LCSO",
         "court": "LCD",
         "billingAgency": "LC",
-        "bondType": "No Bail",
-        "bondAmount": null,
+        "bondType": "Cash or Bond",
+        "bondAmount": 2500,
         "warrantNumber": "6A0426348"
       },
       {
@@ -1019,7 +1019,7 @@
     "name": "SOMMERVILLE, KAMDEN LLOYD",
     "bookedAt": "2026-11-27T04:02:00",
     "arrestingAgency": "WASH",
-    "bondTotal": null,
+    "bondTotal": 5000,
     "charges": [
       {
         "description": "DUI",
@@ -1027,8 +1027,8 @@
         "arrestingAgency": "WASH",
         "court": "LCD",
         "billingAgency": "WSP",
-        "bondType": "No Bail",
-        "bondAmount": null,
+        "bondType": "Cash or Bond",
+        "bondAmount": 5000,
         "warrantNumber": "T00991634"
       }
     ],
