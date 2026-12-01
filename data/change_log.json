@@ -87,7 +87,9 @@
     "status": "in_custody",
     "firstSeen": "2026-12-01T14:17:17",
     "releasedAt": null,
-    "baseline": false
+    "baseline": false,
+    "releasedTo": null,
+    "releaseSource": null
   },
   {
     "id": "367853-20261130234300",
@@ -151,7 +153,9 @@
     "status": "in_custody",
     "firstSeen": "2026-12-01T14:17:17",
     "releasedAt": null,
-    "baseline": false
+    "baseline": false,
+    "releasedTo": null,
+    "releaseSource": null
   },
   {
     "id": "401819-20261130214500",
@@ -774,12 +778,12 @@
         "warrantNumber": "4A0017733"
       }
     ],
-    "status": "in_custody",
+    "status": "released",
     "firstSeen": "2026-11-29T08:32:14",
-    "releasedAt": null,
+    "releasedAt": "2026-12-01T14:16:58",
     "baseline": false,
-    "releasedTo": null,
-    "releaseSource": null
+    "releasedTo": "SELF",
+    "releaseSource": "official"
   },
   {
     "id": "313104-20261129000800",
