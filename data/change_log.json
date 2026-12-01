@@ -566,10 +566,10 @@
     ],
     "status": "released",
     "firstSeen": "2026-11-28T23:17:14",
-    "releasedAt": "2026-11-29T01:17:16",
+    "releasedAt": "2026-11-30T20:07:18",
     "baseline": false,
-    "releasedTo": null,
-    "releaseSource": "observed"
+    "releasedTo": "SELF",
+    "releaseSource": "official"
   },
   {
     "id": "329452-20261128143000",
@@ -698,12 +698,12 @@
         "warrantNumber": "6A0447127"
       }
     ],
-    "status": "in_custody",
+    "status": "released",
     "firstSeen": "2026-11-29T01:17:16",
-    "releasedAt": null,
+    "releasedAt": "2026-11-30T20:07:18",
     "baseline": false,
-    "releasedTo": null,
-    "releaseSource": null
+    "releasedTo": "SELF",
+    "releaseSource": "official"
   },
   {
     "id": "423866-20261128105700",
