@@ -7196,12 +7196,12 @@
         "warrantNumber": "2610059221"
       }
     ],
-    "status": "in_custody",
+    "status": "released",
     "firstSeen": "2026-11-05T19:17:17",
-    "releasedAt": null,
+    "releasedAt": "2026-12-01T06:10:23",
     "baseline": false,
-    "releasedTo": null,
-    "releaseSource": null
+    "releasedTo": "WSH CIVIL COMMIT",
+    "releaseSource": "official"
   },
   {
     "id": "393239-20261105132500",
