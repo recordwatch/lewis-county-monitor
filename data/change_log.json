@@ -1117,7 +1117,7 @@
     "name": "TOMBURELLO, ANGELINA MAXINE",
     "bookedAt": "2026-11-26T16:21:00",
     "arrestingAgency": "LCSO",
-    "bondTotal": 10000,
+    "bondTotal": 50000,
     "charges": [
       {
         "description": "RESIDENTIAL BURGLARY",
@@ -1126,7 +1126,7 @@
         "court": "SUP",
         "billingAgency": "LCSC",
         "bondType": "Cash or Bond",
-        "bondAmount": 10000,
+        "bondAmount": 50000,
         "warrantNumber": "2610062021"
       },
       {
