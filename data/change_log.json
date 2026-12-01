@@ -5,7 +5,7 @@
     "name": "KNUDSEN, CRYSTAL LYNN",
     "bookedAt": "2026-12-01T23:43:00",
     "arrestingAgency": "CHEH",
-    "bondTotal": 8500,
+    "bondTotal": 10500,
     "charges": [
       {
         "description": "POSS of Controlled Substance-Gross Misdemeanor/FTA",
@@ -46,6 +46,16 @@
         "bondType": "Appearance Bond",
         "bondAmount": 2000,
         "warrantNumber": "23A11731"
+      },
+      {
+        "description": "USE PARAPHERNALIA/FTA",
+        "arrestDate": "2026-12-01T23:43:00",
+        "arrestingAgency": "CHEH",
+        "court": "CNM",
+        "billingAgency": "CENT",
+        "bondType": "Appearance Bond",
+        "bondAmount": 2000,
+        "warrantNumber": "25A07559"
       }
     ],
     "status": "in_custody",
