@@ -192,12 +192,12 @@
         "warrantNumber": "6A0169504"
       }
     ],
-    "status": "in_custody",
+    "status": "released",
     "firstSeen": "2026-11-29T19:32:15",
-    "releasedAt": null,
+    "releasedAt": "2026-11-30T19:00:00",
     "baseline": false,
-    "releasedTo": null,
-    "releaseSource": null
+    "releasedTo": "SELF",
+    "releaseSource": "official"
   },
   {
     "id": "404331-20261129143000",
@@ -218,12 +218,12 @@
         "warrantNumber": "4A0862898"
       }
     ],
-    "status": "in_custody",
+    "status": "released",
     "firstSeen": "2026-11-29T16:49:16",
-    "releasedAt": null,
+    "releasedAt": "2026-11-30T19:00:00",
     "baseline": false,
-    "releasedTo": null,
-    "releaseSource": null
+    "releasedTo": "SELF",
+    "releaseSource": "official"
   },
   {
     "id": "285285-20261129130000",
@@ -388,12 +388,12 @@
         "warrantNumber": "T01004365"
       }
     ],
-    "status": "in_custody",
+    "status": "released",
     "firstSeen": "2026-11-29T10:17:16",
-    "releasedAt": null,
+    "releasedAt": "2026-11-30T19:00:00",
     "baseline": false,
-    "releasedTo": null,
-    "releaseSource": null
+    "releasedTo": "SELF",
+    "releaseSource": "official"
   },
   {
     "id": "363237-20261129023000",
@@ -1104,12 +1104,12 @@
         "warrantNumber": "6A0151756"
       }
     ],
-    "status": "in_custody",
+    "status": "released",
     "firstSeen": "2026-11-27T01:32:17",
-    "releasedAt": null,
+    "releasedAt": "2026-11-30T19:00:00",
     "baseline": false,
-    "releasedTo": null,
-    "releaseSource": null
+    "releasedTo": "SELF",
+    "releaseSource": "official"
   },
   {
     "id": "177221-20261126162100",
@@ -1202,12 +1202,12 @@
         "warrantNumber": "6A0444634"
       }
     ],
-    "status": "in_custody",
+    "status": "released",
     "firstSeen": "2026-11-26T14:17:16",
-    "releasedAt": null,
+    "releasedAt": "2026-11-30T19:00:00",
     "baseline": false,
-    "releasedTo": null,
-    "releaseSource": null
+    "releasedTo": "SELF",
+    "releaseSource": "official"
   },
   {
     "id": "402253-20261126034100",
