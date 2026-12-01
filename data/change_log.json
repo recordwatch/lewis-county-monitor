@@ -5,7 +5,7 @@
     "name": "KNUDSEN, CRYSTAL LYNN",
     "bookedAt": "2026-12-01T23:43:00",
     "arrestingAgency": "CHEH",
-    "bondTotal": 8500,
+    "bondTotal": 6500,
     "charges": [
       {
         "description": "POSS of Controlled Substance-Gross Misdemeanor/FTA",
@@ -43,7 +43,7 @@
         "arrestingAgency": "CHEH",
         "court": "CNM",
         "billingAgency": "CENT",
-        "bondType": "Appearance Bond",
+        "bondType": "Released by Court",
         "bondAmount": null,
         "warrantNumber": "3A0717933"
       },
@@ -53,9 +53,9 @@
         "arrestingAgency": "CHEH",
         "court": "CNM",
         "billingAgency": "CENT",
-        "bondType": "Appearance Bond",
-        "bondAmount": 2000,
-        "warrantNumber": "25A07559"
+        "bondType": "Released by Court",
+        "bondAmount": null,
+        "warrantNumber": "5A0518205"
       }
     ],
     "status": "in_custody",
@@ -294,12 +294,12 @@
         "warrantNumber": "6A0420659"
       }
     ],
-    "status": "in_custody",
+    "status": "released",
     "firstSeen": "2026-11-30T11:17:17",
-    "releasedAt": null,
+    "releasedAt": "2026-12-01T11:00:00",
     "baseline": false,
-    "releasedTo": null,
-    "releaseSource": null
+    "releasedTo": "SELF",
+    "releaseSource": "official"
   },
   {
     "id": "88844-20261130033000",
@@ -556,12 +556,12 @@
         "warrantNumber": "6A0447490"
       }
     ],
-    "status": "in_custody",
+    "status": "released",
     "firstSeen": "2026-11-29T16:17:16",
-    "releasedAt": null,
+    "releasedAt": "2026-12-01T11:00:00",
     "baseline": false,
-    "releasedTo": null,
-    "releaseSource": null
+    "releasedTo": "SELF",
+    "releaseSource": "official"
   },
   {
     "id": "423883-20261129072300",
