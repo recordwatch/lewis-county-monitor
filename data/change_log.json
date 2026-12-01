@@ -31,7 +31,9 @@
     "status": "in_custody",
     "firstSeen": "2026-11-30T21:49:16",
     "releasedAt": null,
-    "baseline": false
+    "baseline": false,
+    "releasedTo": null,
+    "releaseSource": null
   },
   {
     "id": "418501-20261130081800",
@@ -1490,19 +1492,19 @@
   {
     "id": "423905-20261125062629",
     "inmateNumber": "423905",
-    "name": "WORLEY, ROSCOE J",
+    "name": "WORLEY, ROSCOE JAMES",
     "bookedAt": "2026-11-25T06:26:29",
     "arrestingAgency": "WASH",
-    "bondTotal": 500,
+    "bondTotal": 2500,
     "charges": [
       {
         "description": "Fail to ID self to LE Officer",
         "arrestDate": "2026-11-25T06:26:29",
         "arrestingAgency": "WASH",
         "court": "LCD",
-        "billingAgency": null,
+        "billingAgency": "WSP",
         "bondType": "Cash or Bond",
-        "bondAmount": 500,
+        "bondAmount": 2500,
         "warrantNumber": "T01010379"
       }
     ],
