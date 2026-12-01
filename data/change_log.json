@@ -4,28 +4,28 @@
     "inmateNumber": "411973",
     "name": "SEABURY, ELIZABETH ANN",
     "bookedAt": "2026-11-30T14:00:00",
-    "arrestingAgency": null,
+    "arrestingAgency": "OTAG",
     "bondTotal": 10100,
     "charges": [
       {
         "description": "Antiharassment Protection Order Viol",
         "arrestDate": "2026-11-30T14:00:00",
-        "arrestingAgency": null,
+        "arrestingAgency": "OTAG",
         "court": "LCD",
         "billingAgency": "LC",
         "bondType": "Cash or Bond",
         "bondAmount": 10100,
-        "warrantNumber": "W"
+        "warrantNumber": "5A0800890"
       },
       {
         "description": "RESISTING ARREST",
         "arrestDate": "2026-11-30T14:00:00",
-        "arrestingAgency": null,
+        "arrestingAgency": "OTAG",
         "court": "LCD",
         "billingAgency": "LC",
         "bondType": "Included",
         "bondAmount": null,
-        "warrantNumber": "W"
+        "warrantNumber": "5A0800890"
       }
     ],
     "status": "in_custody",
