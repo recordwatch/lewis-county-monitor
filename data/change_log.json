@@ -5,7 +5,7 @@
     "name": "KNUDSEN, CRYSTAL LYNN",
     "bookedAt": "2026-12-01T23:43:00",
     "arrestingAgency": "CHEH",
-    "bondTotal": 10500,
+    "bondTotal": 8500,
     "charges": [
       {
         "description": "POSS of Controlled Substance-Gross Misdemeanor/FTA",
@@ -44,8 +44,8 @@
         "court": "CNM",
         "billingAgency": "CENT",
         "bondType": "Appearance Bond",
-        "bondAmount": 2000,
-        "warrantNumber": "23A11731"
+        "bondAmount": null,
+        "warrantNumber": "3A0717933"
       },
       {
         "description": "USE PARAPHERNALIA/FTA",
@@ -251,7 +251,7 @@
     "name": "MUFFLY, MIAH K",
     "bookedAt": "2026-11-30T08:18:00",
     "arrestingAgency": "CENT",
-    "bondTotal": 3000,
+    "bondTotal": 2000,
     "charges": [
       {
         "description": "Assault 4th Degree",
@@ -260,7 +260,7 @@
         "court": "CNM",
         "billingAgency": "CENT",
         "bondType": "Cash or Bond",
-        "bondAmount": 1000,
+        "bondAmount": null,
         "warrantNumber": "6A0420659"
       },
       {
@@ -1154,12 +1154,12 @@
         "warrantNumber": "3A0716899"
       }
     ],
-    "status": "in_custody",
+    "status": "released",
     "firstSeen": "2026-11-27T14:17:14",
-    "releasedAt": null,
+    "releasedAt": "2026-12-01T11:00:00",
     "baseline": false,
-    "releasedTo": null,
-    "releaseSource": null
+    "releasedTo": "SELF",
+    "releaseSource": "official"
   },
   {
     "id": "28636-20261127102200",
