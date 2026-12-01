@@ -1,5 +1,29 @@
 [
   {
+    "id": "367853-20261201234300",
+    "inmateNumber": "367853",
+    "name": "KNUDSEN, CRYSTAL LYNN",
+    "bookedAt": "2026-12-01T23:43:00",
+    "arrestingAgency": "CHEH",
+    "bondTotal": null,
+    "charges": [
+      {
+        "description": "UNLAW POSS LEG DRUG/FTA",
+        "arrestDate": "2026-12-01T23:43:00",
+        "arrestingAgency": "CHEH",
+        "court": null,
+        "billingAgency": null,
+        "bondType": null,
+        "bondAmount": null,
+        "warrantNumber": null
+      }
+    ],
+    "status": "in_custody",
+    "firstSeen": "2026-12-01T04:17:14",
+    "releasedAt": null,
+    "baseline": false
+  },
+  {
     "id": "401819-20261130214500",
     "inmateNumber": "401819",
     "name": "MELGAR YANEZ, MARCOS ANTONIO",
@@ -10250,12 +10274,12 @@
         "warrantNumber": "4A0928156"
       }
     ],
-    "status": "in_custody",
+    "status": "released",
     "firstSeen": "2026-10-27T20:17:15",
-    "releasedAt": null,
+    "releasedAt": "2026-12-01T05:30:00",
     "baseline": false,
-    "releasedTo": null,
-    "releaseSource": null
+    "releasedTo": "SELF",
+    "releaseSource": "official"
   },
   {
     "id": "284338-20261027085400",
