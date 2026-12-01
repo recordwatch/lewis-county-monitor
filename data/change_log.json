@@ -52,6 +52,16 @@
         "bondType": "No Bail",
         "bondAmount": null,
         "warrantNumber": "26-1-00537-21"
+      },
+      {
+        "description": "OTHER AGENCY HOLD",
+        "arrestDate": "2026-11-30T12:55:00",
+        "arrestingAgency": "DOC",
+        "court": "DOC",
+        "billingAgency": "SCON",
+        "bondType": "Serving Time",
+        "bondAmount": null,
+        "warrantNumber": "25-1-00741-21"
       }
     ],
     "status": "in_custody",
