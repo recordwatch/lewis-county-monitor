@@ -477,7 +477,7 @@
     "name": "CHEESMAN, RYAN DUAYNE",
     "bookedAt": "2026-11-29T13:00:00",
     "arrestingAgency": "CENT",
-    "bondTotal": 18000,
+    "bondTotal": 9000,
     "charges": [
       {
         "description": "THEFT 3RD DEG/FTA",
@@ -486,7 +486,7 @@
         "court": "CNM",
         "billingAgency": "CENT",
         "bondType": "Appearance Bond",
-        "bondAmount": 6000,
+        "bondAmount": 3000,
         "warrantNumber": "2A0352708"
       },
       {
@@ -496,7 +496,7 @@
         "court": "CNM",
         "billingAgency": "CENT",
         "bondType": "Appearance Bond",
-        "bondAmount": 6000,
+        "bondAmount": 3000,
         "warrantNumber": "2A0327511"
       },
       {
@@ -506,7 +506,7 @@
         "court": "CNM",
         "billingAgency": "CENT",
         "bondType": "Appearance Bond",
-        "bondAmount": 6000,
+        "bondAmount": 3000,
         "warrantNumber": "2A0455779"
       }
     ],
@@ -6869,7 +6869,7 @@
         "billingAgency": "SCON",
         "bondType": "Serving Time",
         "bondAmount": null,
-        "warrantNumber": "790719 11/06"
+        "warrantNumber": "790719 110626"
       },
       {
         "description": "FAILURE TO REG AS SEX OFFENDR",
