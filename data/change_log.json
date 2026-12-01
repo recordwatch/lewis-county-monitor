@@ -61,7 +61,7 @@
     "name": "BEATTY, DAVID BRIAN",
     "bookedAt": "2026-11-30T03:30:00",
     "arrestingAgency": "LCSO",
-    "bondTotal": 10200,
+    "bondTotal": 5100,
     "charges": [
       {
         "description": "DWLS 3RD DEGREE/FTA",
@@ -69,8 +69,8 @@
         "arrestingAgency": "LCSO",
         "court": "LCD",
         "billingAgency": "LC",
-        "bondType": "No Bail",
-        "bondAmount": null,
+        "bondType": "Cash or Bond",
+        "bondAmount": 5100,
         "warrantNumber": "XZ0271668"
       },
       {
@@ -79,8 +79,8 @@
         "arrestingAgency": "LCSO",
         "court": "LCD",
         "billingAgency": "WSP",
-        "bondType": "Cash or Bond",
-        "bondAmount": 5100,
+        "bondType": "No Bail",
+        "bondAmount": null,
         "warrantNumber": "XZ0725577"
       },
       {
@@ -89,8 +89,8 @@
         "arrestingAgency": "LCSO",
         "court": "LCD",
         "billingAgency": "LC",
-        "bondType": "Cash or Bond",
-        "bondAmount": 5100,
+        "bondType": "No Bail",
+        "bondAmount": null,
         "warrantNumber": "5Z1186351"
       }
     ],
@@ -505,7 +505,7 @@
     "name": "SAGRERO PLANCARTE, JULIO ESTEBAN",
     "bookedAt": "2026-11-28T19:00:00",
     "arrestingAgency": "LCSO",
-    "bondTotal": 1500,
+    "bondTotal": 2000,
     "charges": [
       {
         "description": "DWLS 3RD DEGREE",
@@ -514,7 +514,7 @@
         "court": "LCD",
         "billingAgency": "LC",
         "bondType": "Cash or Bond",
-        "bondAmount": 500,
+        "bondAmount": 2000,
         "warrantNumber": "6A0447128"
       },
       {
@@ -523,8 +523,8 @@
         "arrestingAgency": "LCSO",
         "court": "LCD",
         "billingAgency": "LC",
-        "bondType": "Cash or Bond",
-        "bondAmount": 1000,
+        "bondType": "Included",
+        "bondAmount": null,
         "warrantNumber": "6A0447128"
       }
     ],
@@ -819,7 +819,7 @@
     "name": "JENSEN, AUGUSTINA MARIE",
     "bookedAt": "2026-11-27T15:15:00",
     "arrestingAgency": "LCSO",
-    "bondTotal": 20100,
+    "bondTotal": 45100,
     "charges": [
       {
         "description": "ASSAULT 4TH DV",
@@ -827,8 +827,8 @@
         "arrestingAgency": "LCSO",
         "court": "LCD",
         "billingAgency": "LC",
-        "bondType": "No Bail",
-        "bondAmount": null,
+        "bondType": "Cash or Bond",
+        "bondAmount": 25000,
         "warrantNumber": "6A0169502"
       },
       {
