@@ -675,7 +675,7 @@
     "name": "CUELLAR CORTEZ, JOSE OSCAR",
     "bookedAt": "2026-11-28T13:30:00",
     "arrestingAgency": "LCSO",
-    "bondTotal": 5000,
+    "bondTotal": 7500,
     "charges": [
       {
         "description": "Minor drives DUI",
@@ -684,7 +684,7 @@
         "court": "LCD",
         "billingAgency": "LC",
         "bondType": "Cash or Bond",
-        "bondAmount": 2500,
+        "bondAmount": 5000,
         "warrantNumber": "6A0442103"
       },
       {
@@ -1081,7 +1081,7 @@
     "name": "ECKERSON, KURT R",
     "bookedAt": "2026-11-26T23:38:00",
     "arrestingAgency": "LCSO",
-    "bondTotal": 500,
+    "bondTotal": 5000,
     "charges": [
       {
         "description": "PHYSICAL CONTROL",
@@ -1089,8 +1089,8 @@
         "arrestingAgency": "LCSO",
         "court": "LCD",
         "billingAgency": "LC",
-        "bondType": "No Bail",
-        "bondAmount": null,
+        "bondType": "Cash or Bond",
+        "bondAmount": 5000,
         "warrantNumber": "6A0151755"
       },
       {
@@ -1099,7 +1099,7 @@
         "arrestingAgency": "LCSO",
         "court": "LCD",
         "billingAgency": "LC",
-        "bondType": "No Bail",
+        "bondType": "Included",
         "bondAmount": null,
         "warrantNumber": "6A0151756"
       }
