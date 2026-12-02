@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-02T12:49:18",
+  "generatedAt": "2026-12-02T13:17:21",
   "monitoringSince": "2026-10-10T15:40:09",
   "totals": {
     "bookingsTracked": 648,
@@ -213,8 +213,8 @@
     },
     {
       "name": "RESISTING ARREST",
-      "count": 24,
-      "pct": 1.8
+      "count": 25,
+      "pct": 1.9
     },
     {
       "name": "ASSAULT 4TH DV",
@@ -327,8 +327,8 @@
   "courts": [
     {
       "name": "SUP",
-      "count": 472,
-      "pct": 35.8,
+      "count": 473,
+      "pct": 35.9,
       "label": "Lewis County Superior Court"
     },
     {
@@ -457,23 +457,23 @@
   "bondTypes": [
     {
       "name": "Cash or Bond",
-      "count": 382,
-      "pct": 28.9
+      "count": 381,
+      "pct": 28.8
     },
     {
       "name": "Included",
-      "count": 241,
-      "pct": 18.2
+      "count": 242,
+      "pct": 18.3
     },
     {
       "name": "Serving Time",
-      "count": 214,
+      "count": 215,
       "pct": 16.2
     },
     {
       "name": "No Bail",
       "count": 186,
-      "pct": 14.1
+      "pct": 14
     },
     {
       "name": "Released by Court",
@@ -547,7 +547,7 @@
       }
     ],
     "currentMedianDaysHeld": 30.1,
-    "currentLongestDaysHeld": 815.8
+    "currentLongestDaysHeld": 815.9
   },
   "bond": {
     "withBond": 93,

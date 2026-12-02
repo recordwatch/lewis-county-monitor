@@ -270,6 +270,16 @@
         "warrantNumber": "2610062721"
       },
       {
+        "description": "RESISTING ARREST",
+        "arrestDate": "2026-12-01T12:40:00",
+        "arrestingAgency": "CENT",
+        "court": "SUP",
+        "billingAgency": "LCSC",
+        "bondType": "Included",
+        "bondAmount": null,
+        "warrantNumber": "2610062721"
+      },
+      {
         "description": "OTHER AGENCY HOLD",
         "arrestDate": "2026-12-01T12:40:00",
         "arrestingAgency": "CENT",
@@ -15399,8 +15409,8 @@
         "arrestingAgency": "CENT",
         "court": "SUP",
         "billingAgency": "LCSC",
-        "bondType": "Cash or Bond",
-        "bondAmount": 100000,
+        "bondType": "Serving Time",
+        "bondAmount": null,
         "warrantNumber": "2610055121"
       }
     ],
