@@ -189,7 +189,7 @@
     "name": "MELGAR YANEZ, MARCOS ANTONIO",
     "bookedAt": "2026-11-30T21:45:00",
     "arrestingAgency": "CHEH",
-    "bondTotal": null,
+    "bondTotal": 25000,
     "charges": [
       {
         "description": "HIT AND RUN/INJ/DEAT",
@@ -197,8 +197,8 @@
         "arrestingAgency": "CHEH",
         "court": "SUP",
         "billingAgency": "LCSC",
-        "bondType": "No Bail",
-        "bondAmount": null,
+        "bondType": "Cash or Bond",
+        "bondAmount": 25000,
         "warrantNumber": "2610062521"
       }
     ],
