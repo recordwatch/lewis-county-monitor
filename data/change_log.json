@@ -1852,12 +1852,12 @@
         "warrantNumber": "456149 20261125"
       }
     ],
-    "status": "in_custody",
+    "status": "released",
     "firstSeen": "2026-11-25T22:49:16",
-    "releasedAt": null,
+    "releasedAt": "2026-12-02T10:30:00",
     "baseline": false,
-    "releasedTo": null,
-    "releaseSource": null
+    "releasedTo": "DOC",
+    "releaseSource": "official"
   },
   {
     "id": "258533-20261125144000",
