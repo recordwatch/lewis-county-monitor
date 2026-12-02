@@ -66,6 +66,30 @@
     "releaseSource": "observed"
   },
   {
+    "id": "379244-20261201114600",
+    "inmateNumber": "379244",
+    "name": "CALDWELL, HEATHER LEA",
+    "bookedAt": "2026-12-01T11:46:00",
+    "arrestingAgency": "LCSO",
+    "bondTotal": null,
+    "charges": [
+      {
+        "description": "ASSAULT 3RD",
+        "arrestDate": "2026-12-01T11:46:00",
+        "arrestingAgency": "LCSO",
+        "court": "SUP",
+        "billingAgency": "LCSC",
+        "bondType": "No Bail",
+        "bondAmount": null,
+        "warrantNumber": "W"
+      }
+    ],
+    "status": "in_custody",
+    "firstSeen": "2026-12-01T20:32:15",
+    "releasedAt": null,
+    "baseline": false
+  },
+  {
     "id": "415290-20261201045000",
     "inmateNumber": "415290",
     "name": "ODELL, RICHARD DYLAN",
@@ -6766,12 +6790,12 @@
         "warrantNumber": "CR30161"
       }
     ],
-    "status": "in_custody",
+    "status": "released",
     "firstSeen": "2026-11-07T18:49:15",
-    "releasedAt": null,
+    "releasedAt": "2026-12-01T20:15:00",
     "baseline": false,
-    "releasedTo": null,
-    "releaseSource": null
+    "releasedTo": "SELF",
+    "releaseSource": "official"
   },
   {
     "id": "422389-20261107112900",
