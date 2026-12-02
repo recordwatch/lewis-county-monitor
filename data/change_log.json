@@ -66,6 +66,54 @@
     "releaseSource": "observed"
   },
   {
+    "id": "135383-20261201183000",
+    "inmateNumber": "135383",
+    "name": "BINGISSER, JUSTIN W",
+    "bookedAt": "2026-12-01T18:30:00",
+    "arrestingAgency": "CHEH",
+    "bondTotal": 1000,
+    "charges": [
+      {
+        "description": "DWLS 1ST DEGREE",
+        "arrestDate": "2026-12-01T18:30:00",
+        "arrestingAgency": "CHEH",
+        "court": "CSM",
+        "billingAgency": "CHEH",
+        "bondType": "Cash or Bond",
+        "bondAmount": 1000,
+        "warrantNumber": "6A0439201"
+      }
+    ],
+    "status": "in_custody",
+    "firstSeen": "2026-12-01T22:17:16",
+    "releasedAt": null,
+    "baseline": false
+  },
+  {
+    "id": "419959-20261201144800",
+    "inmateNumber": "419959",
+    "name": "HANSEN, DAVID ALEC",
+    "bookedAt": "2026-12-01T14:48:00",
+    "arrestingAgency": "LCSO",
+    "bondTotal": null,
+    "charges": [
+      {
+        "description": "Protection Order Violation",
+        "arrestDate": "2026-12-01T14:48:00",
+        "arrestingAgency": "LCSO",
+        "court": "LCD",
+        "billingAgency": "LC",
+        "bondType": "No Bail",
+        "bondAmount": null,
+        "warrantNumber": "6A0448184"
+      }
+    ],
+    "status": "in_custody",
+    "firstSeen": "2026-12-01T22:17:16",
+    "releasedAt": null,
+    "baseline": false
+  },
+  {
     "id": "95035-20261201124000",
     "inmateNumber": "95035",
     "name": "BUCK, HUNTER WILLIAM",
@@ -82,12 +130,24 @@
         "bondType": "No Bail",
         "bondAmount": null,
         "warrantNumber": "W"
+      },
+      {
+        "description": "OTHER AGENCY HOLD",
+        "arrestDate": "2026-12-01T12:40:00",
+        "arrestingAgency": "CENT",
+        "court": "DOC",
+        "billingAgency": "SCON",
+        "bondType": null,
+        "bondAmount": null,
+        "warrantNumber": "888428 12/1/2026"
       }
     ],
     "status": "in_custody",
     "firstSeen": "2026-12-01T21:49:17",
     "releasedAt": null,
-    "baseline": false
+    "baseline": false,
+    "releasedTo": null,
+    "releaseSource": null
   },
   {
     "id": "379244-20261201114600",

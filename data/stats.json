@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-01T21:49:17",
+  "generatedAt": "2026-12-01T22:17:16",
   "monitoringSince": "2026-10-10T15:40:09",
   "totals": {
-    "bookingsTracked": 642,
-    "bookingsObserved": 493,
+    "bookingsTracked": 644,
+    "bookingsObserved": 495,
     "releasesObserved": 504,
-    "inCustody": 138,
-    "uniquePeople": 584
+    "inCustody": 140,
+    "uniquePeople": 585
   },
   "bookingsByDay": [
     {
@@ -156,7 +156,7 @@
     },
     {
       "date": "2026-12-01",
-      "booked": 5,
+      "booked": 7,
       "released": 13
     }
   ],
@@ -173,8 +173,8 @@
     },
     {
       "name": "OTHER AGENCY HOLD",
-      "count": 70,
-      "pct": 5.2
+      "count": 71,
+      "pct": 5.3
     },
     {
       "name": "DWLS 3RD DEGREE/FTA",
@@ -207,12 +207,12 @@
       "pct": 2.1
     },
     {
-      "name": "RESISTING ARREST",
-      "count": 24,
-      "pct": 1.8
+      "name": "Protection Order Violation",
+      "count": 25,
+      "pct": 1.9
     },
     {
-      "name": "Protection Order Violation",
+      "name": "RESISTING ARREST",
       "count": 24,
       "pct": 1.8
     },
@@ -265,14 +265,14 @@
   "topAgencies": [
     {
       "name": "LCSO",
-      "count": 162,
+      "count": 163,
       "pct": 25.3,
       "label": "Lewis County Sheriff's Office"
     },
     {
       "name": "JAIL",
       "count": 146,
-      "pct": 22.8,
+      "pct": 22.7,
       "label": "Lewis County Jail"
     },
     {
@@ -289,8 +289,8 @@
     },
     {
       "name": "CHEH",
-      "count": 72,
-      "pct": 11.2,
+      "count": 73,
+      "pct": 11.4,
       "label": "Chehalis Police"
     },
     {
@@ -328,12 +328,12 @@
     {
       "name": "SUP",
       "count": 470,
-      "pct": 35.9,
+      "pct": 35.8,
       "label": "Lewis County Superior Court"
     },
     {
       "name": "LCD",
-      "count": 448,
+      "count": 449,
       "pct": 34.2,
       "label": "Lewis County District Court"
     },
@@ -345,8 +345,8 @@
     },
     {
       "name": "CSM",
-      "count": 95,
-      "pct": 7.2,
+      "count": 96,
+      "pct": 7.3,
       "label": "Chehalis Municipal Court"
     },
     {
@@ -357,8 +357,8 @@
     },
     {
       "name": "DOC",
-      "count": 32,
-      "pct": 2.4,
+      "count": 33,
+      "pct": 2.5,
       "label": "Dept. of Corrections"
     },
     {
@@ -457,7 +457,7 @@
   "bondTypes": [
     {
       "name": "Cash or Bond",
-      "count": 383,
+      "count": 384,
       "pct": 29.1
     },
     {
@@ -468,12 +468,12 @@
     {
       "name": "Serving Time",
       "count": 213,
-      "pct": 16.2
+      "pct": 16.1
     },
     {
       "name": "No Bail",
-      "count": 182,
-      "pct": 13.8
+      "count": 183,
+      "pct": 13.9
     },
     {
       "name": "Released by Court",
@@ -546,15 +546,15 @@
         "count": 14
       }
     ],
-    "currentMedianDaysHeld": 32.3,
+    "currentMedianDaysHeld": 31,
     "currentLongestDaysHeld": 815.2
   },
   "bond": {
-    "withBond": 91,
-    "noBond": 47,
-    "medianBond": 35000,
+    "withBond": 92,
+    "noBond": 48,
+    "medianBond": 30000,
     "maxBond": 3000000,
-    "totalBond": 19030650
+    "totalBond": 19031650
   },
   "chargesPerBooking": 2.1
 }
