@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-02T11:17:19",
+  "generatedAt": "2026-12-02T11:32:16",
   "monitoringSince": "2026-10-10T15:40:09",
   "totals": {
     "bookingsTracked": 648,
@@ -184,7 +184,7 @@
     {
       "name": "POSS of Controlled Substance",
       "count": 57,
-      "pct": 4.3
+      "pct": 4.2
     },
     {
       "name": "POSS of Controlled Substance-Gross Misdemeanor/FTA",
@@ -198,8 +198,8 @@
     },
     {
       "name": "THEFT 3RD DEG",
-      "count": 30,
-      "pct": 2.2
+      "count": 31,
+      "pct": 2.3
     },
     {
       "name": "ASSAULT 4TH DEGREE/DV",
@@ -327,8 +327,8 @@
   "courts": [
     {
       "name": "SUP",
-      "count": 470,
-      "pct": 35.7,
+      "count": 472,
+      "pct": 35.8,
       "label": "Lewis County Superior Court"
     },
     {
@@ -462,7 +462,7 @@
     },
     {
       "name": "Included",
-      "count": 240,
+      "count": 241,
       "pct": 18.2
     },
     {
@@ -477,13 +477,13 @@
     },
     {
       "name": "Released by Court",
-      "count": 133,
-      "pct": 10.1
+      "count": 135,
+      "pct": 10.2
     },
     {
       "name": "Appearance Bond",
-      "count": 50,
-      "pct": 3.8
+      "count": 49,
+      "pct": 3.7
     },
     {
       "name": "Amended",

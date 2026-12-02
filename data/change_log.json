@@ -247,7 +247,27 @@
         "billingAgency": "LCSC",
         "bondType": "No Bail",
         "bondAmount": null,
-        "warrantNumber": "W"
+        "warrantNumber": "2610062721"
+      },
+      {
+        "description": "ESC COMMUNITY CUSTODY",
+        "arrestDate": "2026-12-01T12:40:00",
+        "arrestingAgency": "CENT",
+        "court": "SUP",
+        "billingAgency": "LCSC",
+        "bondType": "Included",
+        "bondAmount": null,
+        "warrantNumber": "2610062721"
+      },
+      {
+        "description": "THEFT 3RD DEG",
+        "arrestDate": "2026-12-01T12:40:00",
+        "arrestingAgency": "CENT",
+        "court": "SUP",
+        "billingAgency": "LCSC",
+        "bondType": "Included",
+        "bondAmount": null,
+        "warrantNumber": "2610062721"
       },
       {
         "description": "OTHER AGENCY HOLD",
@@ -553,8 +573,8 @@
         "arrestingAgency": "DOC",
         "court": "CNM",
         "billingAgency": "CENT",
-        "bondType": "Appearance Bond",
-        "bondAmount": 6000,
+        "bondType": "Released by Court",
+        "bondAmount": null,
         "warrantNumber": "6A0070005"
       },
       {
@@ -563,7 +583,7 @@
         "arrestingAgency": "DOC",
         "court": "CNM",
         "billingAgency": "CENT",
-        "bondType": "Included",
+        "bondType": "Released by Court",
         "bondAmount": null,
         "warrantNumber": "6A0070005"
       }
