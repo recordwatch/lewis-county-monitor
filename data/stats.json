@@ -1,11 +1,11 @@
 {
-  "generatedAt": "2026-12-02T09:32:17",
+  "generatedAt": "2026-12-02T09:49:21",
   "monitoringSince": "2026-10-10T15:40:09",
   "totals": {
     "bookingsTracked": 648,
     "bookingsObserved": 499,
-    "releasesObserved": 505,
-    "inCustody": 143,
+    "releasesObserved": 506,
+    "inCustody": 142,
     "uniquePeople": 589
   },
   "bookingsByDay": [
@@ -157,7 +157,7 @@
     {
       "date": "2026-12-02",
       "booked": 1,
-      "released": 1
+      "released": 2
     }
   ],
   "topCharges": [
@@ -396,17 +396,17 @@
     {
       "name": "SELF",
       "count": 386,
-      "pct": 78.8
+      "pct": 78.6
     },
     {
       "name": "DOC",
       "count": 13,
-      "pct": 2.7
+      "pct": 2.6
     },
     {
       "name": "FRIENDSHIP DIVERSON",
-      "count": 10,
-      "pct": 2
+      "count": 11,
+      "pct": 2.2
     },
     {
       "name": "WCC",
@@ -517,8 +517,8 @@
     }
   ],
   "stay": {
-    "releasedCount": 500,
-    "medianDays": 2.2,
+    "releasedCount": 501,
+    "medianDays": 2.3,
     "meanDays": 13.5,
     "buckets": [
       {
@@ -531,7 +531,7 @@
       },
       {
         "label": "3–7 days",
-        "count": 59
+        "count": 60
       },
       {
         "label": "1–4 weeks",
@@ -546,12 +546,12 @@
         "count": 14
       }
     ],
-    "currentMedianDaysHeld": 29,
+    "currentMedianDaysHeld": 29.5,
     "currentLongestDaysHeld": 815.7
   },
   "bond": {
     "withBond": 93,
-    "noBond": 50,
+    "noBond": 49,
     "medianBond": 25000,
     "maxBond": 3000000,
     "totalBond": 19025050

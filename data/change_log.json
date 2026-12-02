@@ -1202,12 +1202,12 @@
         "warrantNumber": "6A0426021"
       }
     ],
-    "status": "in_custody",
+    "status": "released",
     "firstSeen": "2026-11-28T16:32:15",
-    "releasedAt": null,
+    "releasedAt": "2026-12-02T10:30:00",
     "baseline": false,
-    "releasedTo": null,
-    "releaseSource": null
+    "releasedTo": "FRIENDSHIP DIVERSON",
+    "releaseSource": "official"
   },
   {
     "id": "95893-20261128133100",
