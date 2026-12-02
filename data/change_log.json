@@ -66,6 +66,30 @@
     "releaseSource": "observed"
   },
   {
+    "id": "95035-20261201124000",
+    "inmateNumber": "95035",
+    "name": "BUCK, HUNTER WILLIAM",
+    "bookedAt": "2026-12-01T12:40:00",
+    "arrestingAgency": "CENT",
+    "bondTotal": null,
+    "charges": [
+      {
+        "description": "CRIMINAL IMPERSONATE 1",
+        "arrestDate": "2026-12-01T12:40:00",
+        "arrestingAgency": "CENT",
+        "court": "SUP",
+        "billingAgency": "LCSC",
+        "bondType": "No Bail",
+        "bondAmount": null,
+        "warrantNumber": "W"
+      }
+    ],
+    "status": "in_custody",
+    "firstSeen": "2026-12-01T21:49:17",
+    "releasedAt": null,
+    "baseline": false
+  },
+  {
     "id": "379244-20261201114600",
     "inmateNumber": "379244",
     "name": "CALDWELL, HEATHER LEA",
