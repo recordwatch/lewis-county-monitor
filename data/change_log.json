@@ -1,5 +1,39 @@
 [
   {
+    "id": "319957-20261202014000",
+    "inmateNumber": "319957",
+    "name": "VALDERRAMA, KJERSTEN NICOLLE",
+    "bookedAt": "2026-12-02T01:40:00",
+    "arrestingAgency": "CENT",
+    "bondTotal": null,
+    "charges": [
+      {
+        "description": "ASSAULT 4TH DV",
+        "arrestDate": "2026-12-02T01:40:00",
+        "arrestingAgency": "CENT",
+        "court": "CNM",
+        "billingAgency": "CENT",
+        "bondType": "No Bail",
+        "bondAmount": null,
+        "warrantNumber": "6A0011402"
+      },
+      {
+        "description": "MAL MISCH 3RD DV",
+        "arrestDate": "2026-12-02T01:40:00",
+        "arrestingAgency": "CENT",
+        "court": "CNM",
+        "billingAgency": "CENT",
+        "bondType": "No Bail",
+        "bondAmount": null,
+        "warrantNumber": "6A0011402"
+      }
+    ],
+    "status": "in_custody",
+    "firstSeen": "2026-12-02T03:17:16",
+    "releasedAt": null,
+    "baseline": false
+  },
+  {
     "id": "367853-20261201234300",
     "inmateNumber": "367853",
     "name": "KNUDSEN, CRYSTAL LYNN",

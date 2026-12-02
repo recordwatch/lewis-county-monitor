@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-02T02:49:15",
+  "generatedAt": "2026-12-02T03:17:16",
   "monitoringSince": "2026-10-10T15:40:09",
   "totals": {
-    "bookingsTracked": 647,
-    "bookingsObserved": 498,
+    "bookingsTracked": 648,
+    "bookingsObserved": 499,
     "releasesObserved": 505,
-    "inCustody": 142,
-    "uniquePeople": 588
+    "inCustody": 143,
+    "uniquePeople": 589
   },
   "bookingsByDay": [
     {
@@ -156,7 +156,7 @@
     },
     {
       "date": "2026-12-02",
-      "booked": 0,
+      "booked": 1,
       "released": 1
     }
   ],
@@ -179,7 +179,7 @@
     {
       "name": "DWLS 3RD DEGREE/FTA",
       "count": 61,
-      "pct": 4.6
+      "pct": 4.5
     },
     {
       "name": "POSS of Controlled Substance",
@@ -218,8 +218,8 @@
     },
     {
       "name": "ASSAULT 4TH DV",
-      "count": 22,
-      "pct": 1.6
+      "count": 23,
+      "pct": 1.7
     },
     {
       "name": "USE PARAPHERNALIA/FTA",
@@ -277,8 +277,8 @@
     },
     {
       "name": "CENT",
-      "count": 140,
-      "pct": 21.7,
+      "count": 141,
+      "pct": 21.8,
       "label": "Centralia Police"
     },
     {
@@ -290,7 +290,7 @@
     {
       "name": "CHEH",
       "count": 74,
-      "pct": 11.5,
+      "pct": 11.4,
       "label": "Chehalis Police"
     },
     {
@@ -328,19 +328,19 @@
     {
       "name": "SUP",
       "count": 470,
-      "pct": 35.8,
+      "pct": 35.7,
       "label": "Lewis County Superior Court"
     },
     {
       "name": "LCD",
       "count": 449,
-      "pct": 34.2,
+      "pct": 34.1,
       "label": "Lewis County District Court"
     },
     {
       "name": "CNM",
-      "count": 173,
-      "pct": 13.2,
+      "count": 175,
+      "pct": 13.3,
       "label": "Centralia Municipal Court"
     },
     {
@@ -458,7 +458,7 @@
     {
       "name": "Cash or Bond",
       "count": 382,
-      "pct": 29
+      "pct": 28.9
     },
     {
       "name": "Included",
@@ -472,8 +472,8 @@
     },
     {
       "name": "No Bail",
-      "count": 184,
-      "pct": 13.9
+      "count": 186,
+      "pct": 14.1
     },
     {
       "name": "Released by Court",
@@ -546,12 +546,12 @@
         "count": 14
       }
     ],
-    "currentMedianDaysHeld": 29.2,
+    "currentMedianDaysHeld": 28.7,
     "currentLongestDaysHeld": 815.4
   },
   "bond": {
     "withBond": 93,
-    "noBond": 49,
+    "noBond": 50,
     "medianBond": 25000,
     "maxBond": 3000000,
     "totalBond": 19025050
