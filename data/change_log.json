@@ -1336,48 +1336,8 @@
         "court": "OSC",
         "billingAgency": "OTAG",
         "bondType": "Cash or Bond",
-        "bondAmount": 5000,
+        "bondAmount": 20100,
         "warrantNumber": "25-1-00579-29"
-      },
-      {
-        "description": "OTHER AGENCY HOLD",
-        "arrestDate": "2026-11-27T15:15:00",
-        "arrestingAgency": "LCSO",
-        "court": "ODC",
-        "billingAgency": "OTAG",
-        "bondType": "Cash or Bond",
-        "bondAmount": 100,
-        "warrantNumber": "4A0140121"
-      },
-      {
-        "description": "OTHER AGENCY HOLD",
-        "arrestDate": "2026-11-27T15:15:00",
-        "arrestingAgency": "LCSO",
-        "court": "ODC",
-        "billingAgency": "OTAG",
-        "bondType": "Cash or Bond",
-        "bondAmount": 5000,
-        "warrantNumber": "4A0847227"
-      },
-      {
-        "description": "OTHER AGENCY HOLD",
-        "arrestDate": "2026-11-27T15:15:00",
-        "arrestingAgency": "LCSO",
-        "court": "ODC",
-        "billingAgency": "OTAG",
-        "bondType": "Cash or Bond",
-        "bondAmount": 5000,
-        "warrantNumber": "4A0797787"
-      },
-      {
-        "description": "OTHER AGENCY HOLD",
-        "arrestDate": "2026-11-27T15:15:00",
-        "arrestingAgency": "LCSO",
-        "court": "ODC",
-        "billingAgency": "OTAG",
-        "bondType": "Cash or Bond",
-        "bondAmount": 5000,
-        "warrantNumber": "4A0396877"
       }
     ],
     "status": "in_custody",
@@ -10978,12 +10938,12 @@
         "warrantNumber": "2310018534"
       }
     ],
-    "status": "in_custody",
+    "status": "released",
     "firstSeen": "2026-10-26T13:17:16",
-    "releasedAt": null,
+    "releasedAt": "2026-12-02T08:30:00",
     "baseline": false,
-    "releasedTo": null,
-    "releaseSource": null
+    "releasedTo": "RELAY TO THURSTON",
+    "releaseSource": "official"
   },
   {
     "id": "95035-20261025211800",
