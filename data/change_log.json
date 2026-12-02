@@ -87,7 +87,9 @@
     "status": "in_custody",
     "firstSeen": "2026-12-01T22:17:16",
     "releasedAt": null,
-    "baseline": false
+    "baseline": false,
+    "releasedTo": null,
+    "releaseSource": null
   },
   {
     "id": "419959-20261201144800",
@@ -111,7 +113,9 @@
     "status": "in_custody",
     "firstSeen": "2026-12-01T22:17:16",
     "releasedAt": null,
-    "baseline": false
+    "baseline": false,
+    "releasedTo": null,
+    "releaseSource": null
   },
   {
     "id": "95035-20261201124000",
@@ -137,7 +141,7 @@
         "arrestingAgency": "CENT",
         "court": "DOC",
         "billingAgency": "SCON",
-        "bondType": null,
+        "bondType": "Serving Time",
         "bondAmount": null,
         "warrantNumber": "888428 12/1/2026"
       }
