@@ -28,12 +28,12 @@
         "warrantNumber": "6A0011402"
       }
     ],
-    "status": "in_custody",
+    "status": "released",
     "firstSeen": "2026-12-02T03:17:16",
-    "releasedAt": null,
+    "releasedAt": "2026-12-02T15:00:00",
     "baseline": false,
-    "releasedTo": null,
-    "releaseSource": null
+    "releasedTo": "SELF",
+    "releaseSource": "official"
   },
   {
     "id": "367853-20261201234300",
