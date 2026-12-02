@@ -66,6 +66,54 @@
     "releaseSource": "observed"
   },
   {
+    "id": "307011-20261201220900",
+    "inmateNumber": "307011",
+    "name": "NAJERA, TOMAS",
+    "bookedAt": "2026-12-01T22:09:00",
+    "arrestingAgency": "CHEH",
+    "bondTotal": 2500,
+    "charges": [
+      {
+        "description": "THEFT 3RD DEG/FTA",
+        "arrestDate": "2026-12-01T22:09:00",
+        "arrestingAgency": "CHEH",
+        "court": "CSM",
+        "billingAgency": "CHEH",
+        "bondType": "Cash or Bond",
+        "bondAmount": 2500,
+        "warrantNumber": "PA2600041"
+      }
+    ],
+    "status": "in_custody",
+    "firstSeen": "2026-12-02T00:17:22",
+    "releasedAt": null,
+    "baseline": false
+  },
+  {
+    "id": "423943-20261201202200",
+    "inmateNumber": "423943",
+    "name": "RODRIGUEZ-RAMIREZ, ABRAHM NONE",
+    "bookedAt": "2026-12-01T20:22:00",
+    "arrestingAgency": "CENT",
+    "bondTotal": null,
+    "charges": [
+      {
+        "description": "ASSAULT 4TH DV",
+        "arrestDate": "2026-12-01T20:22:00",
+        "arrestingAgency": "CENT",
+        "court": "CNM",
+        "billingAgency": "CENT",
+        "bondType": "No Bail",
+        "bondAmount": null,
+        "warrantNumber": "6A0430003"
+      }
+    ],
+    "status": "in_custody",
+    "firstSeen": "2026-12-02T00:17:22",
+    "releasedAt": null,
+    "baseline": false
+  },
+  {
     "id": "135383-20261201183000",
     "inmateNumber": "135383",
     "name": "BINGISSER, JUSTIN W",

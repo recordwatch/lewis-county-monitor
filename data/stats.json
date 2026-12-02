@@ -1,19 +1,14 @@
 {
-  "generatedAt": "2026-12-01T23:49:15",
+  "generatedAt": "2026-12-02T00:17:22",
   "monitoringSince": "2026-10-10T15:40:09",
   "totals": {
-    "bookingsTracked": 644,
-    "bookingsObserved": 495,
+    "bookingsTracked": 646,
+    "bookingsObserved": 497,
     "releasesObserved": 505,
-    "inCustody": 139,
-    "uniquePeople": 585
+    "inCustody": 141,
+    "uniquePeople": 587
   },
   "bookingsByDay": [
-    {
-      "date": "2026-11-02",
-      "booked": 15,
-      "released": 19
-    },
     {
       "date": "2026-11-03",
       "booked": 9,
@@ -156,8 +151,13 @@
     },
     {
       "date": "2026-12-01",
-      "booked": 7,
+      "booked": 9,
       "released": 13
+    },
+    {
+      "date": "2026-12-02",
+      "booked": 0,
+      "released": 1
     }
   ],
   "topCharges": [
@@ -218,7 +218,7 @@
     },
     {
       "name": "ASSAULT 4TH DV",
-      "count": 21,
+      "count": 22,
       "pct": 1.6
     },
     {
@@ -233,8 +233,8 @@
     },
     {
       "name": "THEFT 3RD DEG/FTA",
-      "count": 16,
-      "pct": 1.2
+      "count": 17,
+      "pct": 1.3
     },
     {
       "name": "ASSAULT 4TH DEGREE",
@@ -272,13 +272,13 @@
     {
       "name": "JAIL",
       "count": 146,
-      "pct": 22.7,
+      "pct": 22.6,
       "label": "Lewis County Jail"
     },
     {
       "name": "CENT",
-      "count": 138,
-      "pct": 21.5,
+      "count": 139,
+      "pct": 21.6,
       "label": "Centralia Police"
     },
     {
@@ -289,8 +289,8 @@
     },
     {
       "name": "CHEH",
-      "count": 73,
-      "pct": 11.4,
+      "count": 74,
+      "pct": 11.5,
       "label": "Chehalis Police"
     },
     {
@@ -328,25 +328,25 @@
     {
       "name": "SUP",
       "count": 470,
-      "pct": 35.9,
+      "pct": 35.8,
       "label": "Lewis County Superior Court"
     },
     {
       "name": "LCD",
       "count": 449,
-      "pct": 34.3,
+      "pct": 34.2,
       "label": "Lewis County District Court"
     },
     {
       "name": "CNM",
-      "count": 171,
+      "count": 172,
       "pct": 13.1,
       "label": "Centralia Municipal Court"
     },
     {
       "name": "CSM",
-      "count": 96,
-      "pct": 7.3,
+      "count": 97,
+      "pct": 7.4,
       "label": "Chehalis Municipal Court"
     },
     {
@@ -370,7 +370,7 @@
     {
       "name": "ODC",
       "count": 19,
-      "pct": 1.5,
+      "pct": 1.4,
       "label": "ODC"
     },
     {
@@ -457,7 +457,7 @@
   "bondTypes": [
     {
       "name": "Cash or Bond",
-      "count": 380,
+      "count": 381,
       "pct": 28.9
     },
     {
@@ -468,12 +468,12 @@
     {
       "name": "Serving Time",
       "count": 214,
-      "pct": 16.3
+      "pct": 16.2
     },
     {
       "name": "No Bail",
-      "count": 183,
-      "pct": 13.9
+      "count": 184,
+      "pct": 14
     },
     {
       "name": "Released by Court",
@@ -546,15 +546,15 @@
         "count": 14
       }
     ],
-    "currentMedianDaysHeld": 30.7,
+    "currentMedianDaysHeld": 29.6,
     "currentLongestDaysHeld": 815.3
   },
   "bond": {
-    "withBond": 91,
-    "noBond": 48,
-    "medianBond": 35000,
+    "withBond": 92,
+    "noBond": 49,
+    "medianBond": 30000,
     "maxBond": 3000000,
-    "totalBond": 19021550
+    "totalBond": 19024050
   },
   "chargesPerBooking": 2.1
 }
