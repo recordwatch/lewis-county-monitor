@@ -118,6 +118,30 @@
     "releaseSource": null
   },
   {
+    "id": "192401-20261201192500",
+    "inmateNumber": "192401",
+    "name": "BANGS, MATTHEW JAMES",
+    "bookedAt": "2026-12-01T19:25:00",
+    "arrestingAgency": "CENT",
+    "bondTotal": 1000,
+    "charges": [
+      {
+        "description": "CRIM TRESPASS 1ST",
+        "arrestDate": "2026-12-01T19:25:00",
+        "arrestingAgency": "CENT",
+        "court": "CNM",
+        "billingAgency": "CENT",
+        "bondType": "Cash or Bond",
+        "bondAmount": 1000,
+        "warrantNumber": "6A0431733"
+      }
+    ],
+    "status": "in_custody",
+    "firstSeen": "2026-12-02T02:32:17",
+    "releasedAt": null,
+    "baseline": false
+  },
+  {
     "id": "135383-20261201183000",
     "inmateNumber": "135383",
     "name": "BINGISSER, JUSTIN W",
