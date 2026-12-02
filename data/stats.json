@@ -1,11 +1,11 @@
 {
-  "generatedAt": "2026-12-01T16:32:15",
+  "generatedAt": "2026-12-01T16:49:15",
   "monitoringSince": "2026-10-10T15:40:09",
   "totals": {
-    "bookingsTracked": 639,
-    "bookingsObserved": 490,
+    "bookingsTracked": 640,
+    "bookingsObserved": 491,
     "releasesObserved": 503,
-    "inCustody": 136,
+    "inCustody": 137,
     "uniquePeople": 583
   },
   "bookingsByDay": [
@@ -156,7 +156,7 @@
     },
     {
       "date": "2026-12-01",
-      "booked": 2,
+      "booked": 3,
       "released": 12
     }
   ],
@@ -203,8 +203,8 @@
     },
     {
       "name": "ASSAULT 4TH DEGREE/DV",
-      "count": 27,
-      "pct": 2
+      "count": 28,
+      "pct": 2.1
     },
     {
       "name": "RESISTING ARREST",
@@ -272,13 +272,13 @@
     {
       "name": "JAIL",
       "count": 146,
-      "pct": 22.9,
+      "pct": 22.8,
       "label": "Lewis County Jail"
     },
     {
       "name": "CENT",
       "count": 137,
-      "pct": 21.5,
+      "pct": 21.4,
       "label": "Centralia Police"
     },
     {
@@ -289,8 +289,8 @@
     },
     {
       "name": "CHEH",
-      "count": 71,
-      "pct": 11.1,
+      "count": 72,
+      "pct": 11.3,
       "label": "Chehalis Police"
     },
     {
@@ -345,8 +345,8 @@
     },
     {
       "name": "CSM",
-      "count": 94,
-      "pct": 7.2,
+      "count": 95,
+      "pct": 7.3,
       "label": "Chehalis Municipal Court"
     },
     {
@@ -358,7 +358,7 @@
     {
       "name": "DOC",
       "count": 32,
-      "pct": 2.5,
+      "pct": 2.4,
       "label": "Dept. of Corrections"
     },
     {
@@ -472,8 +472,8 @@
     },
     {
       "name": "No Bail",
-      "count": 180,
-      "pct": 13.7
+      "count": 181,
+      "pct": 13.8
     },
     {
       "name": "Released by Court",
@@ -546,12 +546,12 @@
         "count": 14
       }
     ],
-    "currentMedianDaysHeld": 33.7,
+    "currentMedianDaysHeld": 33.1,
     "currentLongestDaysHeld": 815
   },
   "bond": {
     "withBond": 90,
-    "noBond": 46,
+    "noBond": 47,
     "medianBond": 40050,
     "maxBond": 3000000,
     "totalBond": 19002150

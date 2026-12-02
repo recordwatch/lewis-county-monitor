@@ -66,6 +66,30 @@
     "releaseSource": "observed"
   },
   {
+    "id": "415290-20261201045000",
+    "inmateNumber": "415290",
+    "name": "ODELL, RICHARD DYLAN",
+    "bookedAt": "2026-12-01T04:50:00",
+    "arrestingAgency": "CHEH",
+    "bondTotal": null,
+    "charges": [
+      {
+        "description": "ASSAULT 4TH DEGREE/DV",
+        "arrestDate": "2026-12-01T04:50:00",
+        "arrestingAgency": "CHEH",
+        "court": "CSM",
+        "billingAgency": "CHEH",
+        "bondType": "No Bail",
+        "bondAmount": null,
+        "warrantNumber": "6A0445445"
+      }
+    ],
+    "status": "in_custody",
+    "firstSeen": "2026-12-01T16:49:15",
+    "releasedAt": null,
+    "baseline": false
+  },
+  {
     "id": "216819-20261201015000",
     "inmateNumber": "216819",
     "name": "WALTHER, HUGO HOWARD",
