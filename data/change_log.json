@@ -87,7 +87,9 @@
     "status": "in_custody",
     "firstSeen": "2026-12-01T16:49:15",
     "releasedAt": null,
-    "baseline": false
+    "baseline": false,
+    "releasedTo": null,
+    "releaseSource": null
   },
   {
     "id": "216819-20261201015000",
@@ -295,7 +297,7 @@
     "name": "BROWN, ALBERT LEE",
     "bookedAt": "2026-11-30T12:55:00",
     "arrestingAgency": "DOC",
-    "bondTotal": null,
+    "bondTotal": 6000,
     "charges": [
       {
         "description": "CONSP TO VUCSA/FTA",
@@ -316,6 +318,26 @@
         "bondType": "Serving Time",
         "bondAmount": null,
         "warrantNumber": "788227 113026"
+      },
+      {
+        "description": "POSS of Controlled Substance-Gross Misdemeanor/FTA",
+        "arrestDate": "2026-11-30T12:55:00",
+        "arrestingAgency": "DOC",
+        "court": "CNM",
+        "billingAgency": "CENT",
+        "bondType": "Appearance Bond",
+        "bondAmount": 6000,
+        "warrantNumber": "6A0070005"
+      },
+      {
+        "description": "USE PARAPHERNALIA/FTA",
+        "arrestDate": "2026-11-30T12:55:00",
+        "arrestingAgency": "DOC",
+        "court": "CNM",
+        "billingAgency": "CENT",
+        "bondType": "Included",
+        "bondAmount": null,
+        "warrantNumber": "6A0070005"
       }
     ],
     "status": "in_custody",
