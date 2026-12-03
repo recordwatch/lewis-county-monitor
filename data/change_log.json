@@ -1,5 +1,29 @@
 [
   {
+    "id": "4243-20261203092900",
+    "inmateNumber": "4243",
+    "name": "OSBORNE, RYAN WESLEY",
+    "bookedAt": "2026-12-03T09:29:00",
+    "arrestingAgency": "JAIL",
+    "bondTotal": null,
+    "charges": [
+      {
+        "description": "CS HOMICIDE",
+        "arrestDate": "2026-12-03T09:29:00",
+        "arrestingAgency": "JAIL",
+        "court": "SUP",
+        "billingAgency": "LCSC",
+        "bondType": "No Bail",
+        "bondAmount": null,
+        "warrantNumber": "26-1-00369-21"
+      }
+    ],
+    "status": "in_custody",
+    "firstSeen": "2026-12-03T12:49:17",
+    "releasedAt": null,
+    "baseline": false
+  },
+  {
     "id": "423974-20261203011000",
     "inmateNumber": "423974",
     "name": "BIG HAIR, JOSEPH",
