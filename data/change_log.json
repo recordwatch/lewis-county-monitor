@@ -72,6 +72,30 @@
     "releaseSource": null
   },
   {
+    "id": "62198-20261202175600",
+    "inmateNumber": "62198",
+    "name": "KING, JOSEPH MONROE",
+    "bookedAt": "2026-12-02T17:56:00",
+    "arrestingAgency": "CHEH",
+    "bondTotal": 2500,
+    "charges": [
+      {
+        "description": "CRIM TRESPASS 2ND/FTA",
+        "arrestDate": "2026-12-02T17:56:00",
+        "arrestingAgency": "CHEH",
+        "court": "CSM",
+        "billingAgency": "CHEH",
+        "bondType": "Cash or Bond",
+        "bondAmount": 2500,
+        "warrantNumber": "6A0404976"
+      }
+    ],
+    "status": "in_custody",
+    "firstSeen": "2026-12-03T03:49:15",
+    "releasedAt": null,
+    "baseline": false
+  },
+  {
     "id": "290560-20261202160000",
     "inmateNumber": "290560",
     "name": "CONWELL, JORDAN TYLER",

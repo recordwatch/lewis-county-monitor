@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-03T03:32:24",
+  "generatedAt": "2026-12-03T03:49:15",
   "monitoringSince": "2026-10-10T15:40:09",
   "totals": {
-    "bookingsTracked": 657,
-    "bookingsObserved": 508,
+    "bookingsTracked": 658,
+    "bookingsObserved": 509,
     "releasesObserved": 515,
-    "inCustody": 142,
-    "uniquePeople": 596
+    "inCustody": 143,
+    "uniquePeople": 597
   },
   "bookingsByDay": [
     {
@@ -151,7 +151,7 @@
     },
     {
       "date": "2026-12-02",
-      "booked": 10,
+      "booked": 11,
       "released": 11
     },
     {
@@ -252,12 +252,12 @@
       "pct": 1
     },
     {
-      "name": "HARRASSMENT-DEATH THREAT",
+      "name": "CRIM TRESPASS 2ND/FTA",
       "count": 14,
       "pct": 1
     },
     {
-      "name": "CRIM TRESPASS 1ST",
+      "name": "HARRASSMENT-DEATH THREAT",
       "count": 14,
       "pct": 1
     }
@@ -272,7 +272,7 @@
     {
       "name": "JAIL",
       "count": 148,
-      "pct": 22.6,
+      "pct": 22.5,
       "label": "Lewis County Jail"
     },
     {
@@ -289,8 +289,8 @@
     },
     {
       "name": "CHEH",
-      "count": 75,
-      "pct": 11.4,
+      "count": 76,
+      "pct": 11.6,
       "label": "Chehalis Police"
     },
     {
@@ -345,7 +345,7 @@
     },
     {
       "name": "CSM",
-      "count": 97,
+      "count": 98,
       "pct": 7.3,
       "label": "Chehalis Municipal Court"
     },
@@ -457,13 +457,13 @@
   "bondTypes": [
     {
       "name": "Cash or Bond",
-      "count": 383,
+      "count": 384,
       "pct": 28.6
     },
     {
       "name": "Included",
       "count": 246,
-      "pct": 18.4
+      "pct": 18.3
     },
     {
       "name": "Serving Time",
@@ -473,7 +473,7 @@
     {
       "name": "No Bail",
       "count": 187,
-      "pct": 14
+      "pct": 13.9
     },
     {
       "name": "Released by Court",
@@ -546,15 +546,15 @@
         "count": 14
       }
     ],
-    "currentMedianDaysHeld": 30.2,
+    "currentMedianDaysHeld": 29.8,
     "currentLongestDaysHeld": 816.5
   },
   "bond": {
-    "withBond": 93,
+    "withBond": 94,
     "noBond": 49,
-    "medianBond": 35000,
+    "medianBond": 30000,
     "maxBond": 3000000,
-    "totalBond": 19279050
+    "totalBond": 19281550
   },
   "chargesPerBooking": 2.1
 }
