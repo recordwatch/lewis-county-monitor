@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-03T13:49:14",
+  "generatedAt": "2026-12-03T14:17:15",
   "monitoringSince": "2026-10-10T15:40:09",
   "totals": {
     "bookingsTracked": 660,
@@ -457,8 +457,8 @@
   "bondTypes": [
     {
       "name": "Cash or Bond",
-      "count": 385,
-      "pct": 28.6
+      "count": 382,
+      "pct": 28.4
     },
     {
       "name": "Included",
@@ -467,8 +467,8 @@
     },
     {
       "name": "Serving Time",
-      "count": 216,
-      "pct": 16
+      "count": 219,
+      "pct": 16.3
     },
     {
       "name": "No Bail",
@@ -554,7 +554,7 @@
     "noBond": 47,
     "medianBond": 25000,
     "maxBond": 3000000,
-    "totalBond": 19282550
+    "totalBond": 19277450
   },
   "chargesPerBooking": 2.1
 }
