@@ -5343,7 +5343,7 @@
         "arrestingAgency": "DOC",
         "court": "LCD",
         "billingAgency": "LC",
-        "bondType": "No Bail",
+        "bondType": "Released by Court",
         "bondAmount": null,
         "warrantNumber": "26Y220"
       }

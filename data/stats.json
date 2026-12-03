@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-02T16:49:17",
+  "generatedAt": "2026-12-02T17:17:16",
   "monitoringSince": "2026-10-10T15:40:09",
   "totals": {
     "bookingsTracked": 648,
@@ -472,13 +472,13 @@
     },
     {
       "name": "No Bail",
-      "count": 184,
-      "pct": 13.9
+      "count": 183,
+      "pct": 13.8
     },
     {
       "name": "Released by Court",
-      "count": 137,
-      "pct": 10.3
+      "count": 138,
+      "pct": 10.4
     },
     {
       "name": "Appearance Bond",
