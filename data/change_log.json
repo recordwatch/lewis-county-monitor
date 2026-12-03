@@ -1,5 +1,29 @@
 [
   {
+    "id": "253957-20261202144800",
+    "inmateNumber": "253957",
+    "name": "LOPEZ, AUBREY REECE",
+    "bookedAt": "2026-12-02T14:48:00",
+    "arrestingAgency": "JAIL",
+    "bondTotal": null,
+    "charges": [
+      {
+        "description": "DUI",
+        "arrestDate": "2026-12-02T14:48:00",
+        "arrestingAgency": "JAIL",
+        "court": "LCD",
+        "billingAgency": "LC",
+        "bondType": "No Bail",
+        "bondAmount": null,
+        "warrantNumber": "6A0252677"
+      }
+    ],
+    "status": "in_custody",
+    "firstSeen": "2026-12-03T00:17:16",
+    "releasedAt": null,
+    "baseline": false
+  },
+  {
     "id": "267769-20261202141400",
     "inmateNumber": "267769",
     "name": "FREDRICKSON, JEREMY SCOTT",
