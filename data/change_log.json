@@ -353,9 +353,9 @@
         "arrestingAgency": "LCSO",
         "court": "SUP",
         "billingAgency": "LCSC",
-        "bondType": "No Bail",
+        "bondType": "Released by Court",
         "bondAmount": null,
-        "warrantNumber": "W"
+        "warrantNumber": "declined"
       },
       {
         "description": "HARRASSMENT-DEATH THREAT",
@@ -371,11 +371,11 @@
         "description": "ASSAULT 4TH DEGREE/DV",
         "arrestDate": "2026-12-02T10:42:00",
         "arrestingAgency": "LCSO",
-        "court": null,
+        "court": "LCD",
         "billingAgency": null,
-        "bondType": null,
+        "bondType": "Released by Court",
         "bondAmount": null,
-        "warrantNumber": null
+        "warrantNumber": "26Y000422"
       }
     ],
     "status": "in_custody",
