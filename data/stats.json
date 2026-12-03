@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-03T00:49:16",
+  "generatedAt": "2026-12-03T01:17:20",
   "monitoringSince": "2026-10-10T15:40:09",
   "totals": {
     "bookingsTracked": 655,
@@ -339,7 +339,7 @@
     },
     {
       "name": "CNM",
-      "count": 175,
+      "count": 176,
       "pct": 13.2,
       "label": "Centralia Municipal Court"
     },
@@ -472,8 +472,8 @@
     },
     {
       "name": "No Bail",
-      "count": 186,
-      "pct": 13.9
+      "count": 187,
+      "pct": 14
     },
     {
       "name": "Released by Court",
@@ -547,7 +547,7 @@
       }
     ],
     "currentMedianDaysHeld": 31.2,
-    "currentLongestDaysHeld": 816.3
+    "currentLongestDaysHeld": 816.4
   },
   "bond": {
     "withBond": 91,

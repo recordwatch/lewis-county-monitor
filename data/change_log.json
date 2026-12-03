@@ -11,17 +11,19 @@
         "description": "ASSAULT 4TH DV",
         "arrestDate": "2026-12-02T16:00:00",
         "arrestingAgency": "CENT",
-        "court": null,
-        "billingAgency": null,
-        "bondType": null,
+        "court": "CNM",
+        "billingAgency": "CENT",
+        "bondType": "No Bail",
         "bondAmount": null,
-        "warrantNumber": null
+        "warrantNumber": "6A0446259"
       }
     ],
     "status": "in_custody",
     "firstSeen": "2026-12-03T00:49:16",
     "releasedAt": null,
-    "baseline": false
+    "baseline": false,
+    "releasedTo": null,
+    "releaseSource": null
   },
   {
     "id": "253957-20261202144800",
