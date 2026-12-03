@@ -1,5 +1,29 @@
 [
   {
+    "id": "267769-20261202141400",
+    "inmateNumber": "267769",
+    "name": "FREDRICKSON, JEREMY SCOTT",
+    "bookedAt": "2026-12-02T14:14:00",
+    "arrestingAgency": "CHEH",
+    "bondTotal": null,
+    "charges": [
+      {
+        "description": "OTHER AGENCY HOLD",
+        "arrestDate": "2026-12-02T14:14:00",
+        "arrestingAgency": "CHEH",
+        "court": "DOC",
+        "billingAgency": "SCON",
+        "bondType": "Serving Time",
+        "bondAmount": null,
+        "warrantNumber": "447961 12/02"
+      }
+    ],
+    "status": "in_custody",
+    "firstSeen": "2026-12-02T22:49:17",
+    "releasedAt": null,
+    "baseline": false
+  },
+  {
     "id": "96474-20261202110700",
     "inmateNumber": "96474",
     "name": "HADALLER, JACOB IVAN",
