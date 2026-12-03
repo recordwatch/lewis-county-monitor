@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-02T20:17:17",
+  "generatedAt": "2026-12-02T20:32:16",
   "monitoringSince": "2026-10-10T15:40:09",
   "totals": {
-    "bookingsTracked": 648,
-    "bookingsObserved": 499,
+    "bookingsTracked": 649,
+    "bookingsObserved": 500,
     "releasesObserved": 515,
-    "inCustody": 133,
-    "uniquePeople": 589
+    "inCustody": 134,
+    "uniquePeople": 590
   },
   "bookingsByDay": [
     {
@@ -156,7 +156,7 @@
     },
     {
       "date": "2026-12-02",
-      "booked": 1,
+      "booked": 2,
       "released": 11
     }
   ],
@@ -164,7 +164,7 @@
     {
       "name": "DUI",
       "count": 111,
-      "pct": 8.3
+      "pct": 8.2
     },
     {
       "name": "DWLS 3RD DEGREE",
@@ -265,14 +265,14 @@
   "topAgencies": [
     {
       "name": "LCSO",
-      "count": 163,
-      "pct": 25.2,
+      "count": 164,
+      "pct": 25.3,
       "label": "Lewis County Sheriff's Office"
     },
     {
       "name": "JAIL",
       "count": 146,
-      "pct": 22.6,
+      "pct": 22.5,
       "label": "Lewis County Jail"
     },
     {
@@ -327,8 +327,8 @@
   "courts": [
     {
       "name": "SUP",
-      "count": 474,
-      "pct": 35.9,
+      "count": 475,
+      "pct": 36,
       "label": "Lewis County Superior Court"
     },
     {
@@ -346,7 +346,7 @@
     {
       "name": "CSM",
       "count": 97,
-      "pct": 7.4,
+      "pct": 7.3,
       "label": "Chehalis Municipal Court"
     },
     {
@@ -472,7 +472,7 @@
     },
     {
       "name": "No Bail",
-      "count": 181,
+      "count": 182,
       "pct": 13.7
     },
     {
@@ -546,12 +546,12 @@
         "count": 14
       }
     ],
-    "currentMedianDaysHeld": 35.4,
+    "currentMedianDaysHeld": 34.8,
     "currentLongestDaysHeld": 816.2
   },
   "bond": {
     "withBond": 90,
-    "noBond": 43,
+    "noBond": 44,
     "medianBond": 40050,
     "maxBond": 3000000,
     "totalBond": 19016950

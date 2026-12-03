@@ -1,5 +1,29 @@
 [
   {
+    "id": "423682-20261202085000",
+    "inmateNumber": "423682",
+    "name": "STAEHLE, FREDERICK CONRAD",
+    "bookedAt": "2026-12-02T08:50:00",
+    "arrestingAgency": "LCSO",
+    "bondTotal": null,
+    "charges": [
+      {
+        "description": "RAPE 1ST (Forcible compulsion+)",
+        "arrestDate": "2026-12-02T08:50:00",
+        "arrestingAgency": "LCSO",
+        "court": "SUP",
+        "billingAgency": "LCSC",
+        "bondType": "No Bail",
+        "bondAmount": null,
+        "warrantNumber": "W"
+      }
+    ],
+    "status": "in_custody",
+    "firstSeen": "2026-12-02T20:32:16",
+    "releasedAt": null,
+    "baseline": false
+  },
+  {
     "id": "319957-20261202014000",
     "inmateNumber": "319957",
     "name": "VALDERRAMA, KJERSTEN NICOLLE",
