@@ -100,12 +100,12 @@
         "warrantNumber": "25Y000109"
       }
     ],
-    "status": "in_custody",
+    "status": "released",
     "firstSeen": "2026-12-03T02:32:19",
-    "releasedAt": null,
+    "releasedAt": "2026-12-03T15:00:00",
     "baseline": false,
-    "releasedTo": null,
-    "releaseSource": null
+    "releasedTo": "SELF",
+    "releaseSource": "official"
   },
   {
     "id": "35051-20261202194000",
@@ -378,12 +378,12 @@
         "warrantNumber": "26Y000422"
       }
     ],
-    "status": "in_custody",
+    "status": "released",
     "firstSeen": "2026-12-02T22:17:22",
-    "releasedAt": null,
+    "releasedAt": "2026-12-03T15:00:00",
     "baseline": false,
-    "releasedTo": null,
-    "releaseSource": null
+    "releasedTo": "SELF",
+    "releaseSource": "official"
   },
   {
     "id": "423682-20261202085000",
@@ -2491,8 +2491,8 @@
         "arrestingAgency": "WASH",
         "court": "LCD",
         "billingAgency": "WSP",
-        "bondType": "Cash or Bond",
-        "bondAmount": 2500,
+        "bondType": "No Bail",
+        "bondAmount": null,
         "warrantNumber": "T01010379"
       },
       {
