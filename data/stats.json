@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-03T03:17:17",
+  "generatedAt": "2026-12-03T03:32:24",
   "monitoringSince": "2026-10-10T15:40:09",
   "totals": {
     "bookingsTracked": 657,
@@ -327,14 +327,14 @@
   "courts": [
     {
       "name": "SUP",
-      "count": 481,
+      "count": 482,
       "pct": 36.1,
       "label": "Lewis County Superior Court"
     },
     {
       "name": "LCD",
       "count": 454,
-      "pct": 34.1,
+      "pct": 34,
       "label": "Lewis County District Court"
     },
     {
@@ -358,7 +358,7 @@
     {
       "name": "DOC",
       "count": 34,
-      "pct": 2.6,
+      "pct": 2.5,
       "label": "Dept. of Corrections"
     },
     {
@@ -388,7 +388,7 @@
     {
       "name": "USM",
       "count": 2,
-      "pct": 0.2,
+      "pct": 0.1,
       "label": "USM"
     }
   ],
@@ -462,8 +462,8 @@
     },
     {
       "name": "Included",
-      "count": 245,
-      "pct": 18.3
+      "count": 246,
+      "pct": 18.4
     },
     {
       "name": "Serving Time",
@@ -478,7 +478,7 @@
     {
       "name": "Released by Court",
       "count": 140,
-      "pct": 10.5
+      "pct": 10.4
     },
     {
       "name": "Appearance Bond",
@@ -547,7 +547,7 @@
       }
     ],
     "currentMedianDaysHeld": 30.2,
-    "currentLongestDaysHeld": 816.4
+    "currentLongestDaysHeld": 816.5
   },
   "bond": {
     "withBond": 93,
