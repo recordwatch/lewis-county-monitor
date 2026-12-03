@@ -51,17 +51,27 @@
     "name": "BIG HAIR, JOSEPH",
     "bookedAt": "2026-12-03T01:10:00",
     "arrestingAgency": "WASH",
-    "bondTotal": null,
+    "bondTotal": 1000,
     "charges": [
       {
         "description": "PHYSIC CONT W INTOX",
         "arrestDate": "2026-12-03T01:10:00",
         "arrestingAgency": "WASH",
         "court": "LCD",
-        "billingAgency": null,
+        "billingAgency": "WSP",
         "bondType": "No Bail",
         "bondAmount": null,
         "warrantNumber": "T00899639"
+      },
+      {
+        "description": "DANGEROUS WEAPON",
+        "arrestDate": "2026-12-03T01:10:00",
+        "arrestingAgency": "WASH",
+        "court": "LCD",
+        "billingAgency": "WSP",
+        "bondType": "Cash or Bond",
+        "bondAmount": 1000,
+        "warrantNumber": "T00899640"
       }
     ],
     "status": "in_custody",
