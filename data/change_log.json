@@ -16,12 +16,34 @@
         "bondType": "No Bail",
         "bondAmount": null,
         "warrantNumber": "26-1-00369-21"
+      },
+      {
+        "description": "MAN/DEL/POSS NARCOTIC DRUG",
+        "arrestDate": "2026-12-03T09:29:00",
+        "arrestingAgency": "JAIL",
+        "court": "SUP",
+        "billingAgency": "LCSC",
+        "bondType": "Included",
+        "bondAmount": null,
+        "warrantNumber": "26-1-00369-21"
+      },
+      {
+        "description": "UNLAW POSS FIREARM 1ST",
+        "arrestDate": "2026-12-03T09:29:00",
+        "arrestingAgency": "JAIL",
+        "court": "SUP",
+        "billingAgency": "LCSC",
+        "bondType": "No Bail",
+        "bondAmount": null,
+        "warrantNumber": "26-1-00369-21"
       }
     ],
     "status": "in_custody",
     "firstSeen": "2026-12-03T12:49:17",
     "releasedAt": null,
-    "baseline": false
+    "baseline": false,
+    "releasedTo": null,
+    "releaseSource": null
   },
   {
     "id": "423974-20261203011000",

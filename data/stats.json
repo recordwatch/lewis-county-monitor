@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-03T12:49:17",
+  "generatedAt": "2026-12-03T13:17:15",
   "monitoringSince": "2026-10-10T15:40:09",
   "totals": {
     "bookingsTracked": 660,
@@ -327,8 +327,8 @@
   "courts": [
     {
       "name": "SUP",
-      "count": 483,
-      "pct": 36.1,
+      "count": 485,
+      "pct": 36.2,
       "label": "Lewis County Superior Court"
     },
     {
@@ -340,7 +340,7 @@
     {
       "name": "CNM",
       "count": 176,
-      "pct": 13.2,
+      "pct": 13.1,
       "label": "Centralia Municipal Court"
     },
     {
@@ -462,8 +462,8 @@
     },
     {
       "name": "Included",
-      "count": 246,
-      "pct": 18.3
+      "count": 247,
+      "pct": 18.4
     },
     {
       "name": "Serving Time",
@@ -472,7 +472,7 @@
     },
     {
       "name": "No Bail",
-      "count": 189,
+      "count": 190,
       "pct": 14.1
     },
     {
@@ -547,7 +547,7 @@
       }
     ],
     "currentMedianDaysHeld": 30.6,
-    "currentLongestDaysHeld": 816.8
+    "currentLongestDaysHeld": 816.9
   },
   "bond": {
     "withBond": 94,
