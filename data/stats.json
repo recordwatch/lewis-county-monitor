@@ -1,11 +1,11 @@
 {
-  "generatedAt": "2026-12-03T01:49:14",
+  "generatedAt": "2026-12-03T02:17:17",
   "monitoringSince": "2026-10-10T15:40:09",
   "totals": {
-    "bookingsTracked": 655,
-    "bookingsObserved": 506,
+    "bookingsTracked": 656,
+    "bookingsObserved": 507,
     "releasesObserved": 515,
-    "inCustody": 140,
+    "inCustody": 141,
     "uniquePeople": 595
   },
   "bookingsByDay": [
@@ -151,7 +151,7 @@
     },
     {
       "date": "2026-12-02",
-      "booked": 8,
+      "booked": 9,
       "released": 11
     },
     {
@@ -164,12 +164,12 @@
     {
       "name": "DUI",
       "count": 112,
-      "pct": 8.3
+      "pct": 8.2
     },
     {
       "name": "DWLS 3RD DEGREE",
-      "count": 75,
-      "pct": 5.5
+      "count": 76,
+      "pct": 5.6
     },
     {
       "name": "OTHER AGENCY HOLD",
@@ -193,8 +193,8 @@
     },
     {
       "name": "Drive w/o req ignition intrlck",
-      "count": 34,
-      "pct": 2.5
+      "count": 35,
+      "pct": 2.6
     },
     {
       "name": "THEFT 3RD DEG",
@@ -266,25 +266,25 @@
     {
       "name": "LCSO",
       "count": 166,
-      "pct": 25.4,
+      "pct": 25.3,
       "label": "Lewis County Sheriff's Office"
     },
     {
       "name": "JAIL",
       "count": 147,
-      "pct": 22.5,
+      "pct": 22.4,
       "label": "Lewis County Jail"
     },
     {
       "name": "CENT",
       "count": 143,
-      "pct": 21.9,
+      "pct": 21.8,
       "label": "Centralia Police"
     },
     {
       "name": "WASH",
-      "count": 81,
-      "pct": 12.4,
+      "count": 82,
+      "pct": 12.5,
       "label": "Washington State Patrol"
     },
     {
@@ -296,7 +296,7 @@
     {
       "name": "WINL",
       "count": 18,
-      "pct": 2.8,
+      "pct": 2.7,
       "label": "Winlock Police"
     },
     {
@@ -328,13 +328,13 @@
     {
       "name": "SUP",
       "count": 481,
-      "pct": 36.2,
+      "pct": 36.1,
       "label": "Lewis County Superior Court"
     },
     {
       "name": "LCD",
-      "count": 450,
-      "pct": 33.9,
+      "count": 453,
+      "pct": 34,
       "label": "Lewis County District Court"
     },
     {
@@ -457,18 +457,18 @@
   "bondTypes": [
     {
       "name": "Cash or Bond",
-      "count": 379,
-      "pct": 28.4
+      "count": 382,
+      "pct": 28.6
     },
     {
       "name": "Included",
       "count": 245,
-      "pct": 18.4
+      "pct": 18.3
     },
     {
       "name": "Serving Time",
       "count": 216,
-      "pct": 16.2
+      "pct": 16.1
     },
     {
       "name": "No Bail",
@@ -546,15 +546,15 @@
         "count": 14
       }
     ],
-    "currentMedianDaysHeld": 31.2,
+    "currentMedianDaysHeld": 30.7,
     "currentLongestDaysHeld": 816.4
   },
   "bond": {
-    "withBond": 91,
+    "withBond": 92,
     "noBond": 49,
-    "medianBond": 45100,
+    "medianBond": 40050,
     "maxBond": 3000000,
-    "totalBond": 19266950
+    "totalBond": 19268950
   },
   "chargesPerBooking": 2.1
 }

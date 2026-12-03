@@ -1,5 +1,49 @@
 [
   {
+    "id": "35051-20261202194000",
+    "inmateNumber": "35051",
+    "name": "NAM, CAMROEUM",
+    "bookedAt": "2026-12-02T19:40:00",
+    "arrestingAgency": "WASH",
+    "bondTotal": 2000,
+    "charges": [
+      {
+        "description": "DWLS 3RD DEGREE",
+        "arrestDate": "2026-12-02T19:40:00",
+        "arrestingAgency": "WASH",
+        "court": "LCD",
+        "billingAgency": "WSP",
+        "bondType": "Cash or Bond",
+        "bondAmount": 500,
+        "warrantNumber": "T01010391"
+      },
+      {
+        "description": "Drive w/o req ignition intrlck",
+        "arrestDate": "2026-12-02T19:40:00",
+        "arrestingAgency": "WASH",
+        "court": "LCD",
+        "billingAgency": "WSP",
+        "bondType": "Cash or Bond",
+        "bondAmount": 1000,
+        "warrantNumber": "T01010391"
+      },
+      {
+        "description": "Fail to Transfer - late penalty",
+        "arrestDate": "2026-12-02T19:40:00",
+        "arrestingAgency": "WASH",
+        "court": "LCD",
+        "billingAgency": "WSP",
+        "bondType": "Cash or Bond",
+        "bondAmount": 500,
+        "warrantNumber": "T01010391"
+      }
+    ],
+    "status": "in_custody",
+    "firstSeen": "2026-12-03T02:17:17",
+    "releasedAt": null,
+    "baseline": false
+  },
+  {
     "id": "290560-20261202160000",
     "inmateNumber": "290560",
     "name": "CONWELL, JORDAN TYLER",
