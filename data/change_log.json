@@ -5802,12 +5802,12 @@
         "warrantNumber": "2510045721"
       }
     ],
-    "status": "in_custody",
+    "status": "released",
     "firstSeen": "2026-11-13T14:49:14",
-    "releasedAt": null,
+    "releasedAt": "2026-12-03T09:30:00",
     "baseline": false,
-    "releasedTo": null,
-    "releaseSource": null
+    "releasedTo": "SELF",
+    "releaseSource": "official"
   },
   {
     "id": "355974-20261112180000",
@@ -8180,12 +8180,12 @@
         "warrantNumber": "2610024621"
       }
     ],
-    "status": "in_custody",
+    "status": "released",
     "firstSeen": "2026-11-04T14:49:17",
-    "releasedAt": null,
+    "releasedAt": "2026-12-03T09:30:00",
     "baseline": false,
-    "releasedTo": null,
-    "releaseSource": null
+    "releasedTo": "ABHS",
+    "releaseSource": "official"
   },
   {
     "id": "14770-20261104094200",
