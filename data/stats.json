@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-03T00:17:16",
+  "generatedAt": "2026-12-03T00:32:17",
   "monitoringSince": "2026-10-10T15:40:09",
   "totals": {
-    "bookingsTracked": 653,
-    "bookingsObserved": 504,
+    "bookingsTracked": 654,
+    "bookingsObserved": 505,
     "releasesObserved": 515,
-    "inCustody": 138,
-    "uniquePeople": 593
+    "inCustody": 139,
+    "uniquePeople": 594
   },
   "bookingsByDay": [
     {
@@ -151,7 +151,7 @@
     },
     {
       "date": "2026-12-02",
-      "booked": 6,
+      "booked": 7,
       "released": 11
     },
     {
@@ -266,7 +266,7 @@
     {
       "name": "LCSO",
       "count": 166,
-      "pct": 25.5,
+      "pct": 25.4,
       "label": "Lewis County Sheriff's Office"
     },
     {
@@ -277,8 +277,8 @@
     },
     {
       "name": "CENT",
-      "count": 141,
-      "pct": 21.6,
+      "count": 142,
+      "pct": 21.7,
       "label": "Centralia Police"
     },
     {
@@ -327,7 +327,7 @@
   "courts": [
     {
       "name": "SUP",
-      "count": 480,
+      "count": 481,
       "pct": 36.2,
       "label": "Lewis County Superior Court"
     },
@@ -472,7 +472,7 @@
     },
     {
       "name": "No Bail",
-      "count": 185,
+      "count": 186,
       "pct": 13.9
     },
     {
@@ -488,7 +488,7 @@
     {
       "name": "Amended",
       "count": 26,
-      "pct": 2
+      "pct": 1.9
     },
     {
       "name": "Dismissed",
@@ -503,12 +503,12 @@
     {
       "name": "Transferred to Prison",
       "count": 22,
-      "pct": 1.7
+      "pct": 1.6
     },
     {
       "name": "Referred",
       "count": 14,
-      "pct": 1.1
+      "pct": 1
     },
     {
       "name": "Released on Bond",
@@ -546,12 +546,12 @@
         "count": 14
       }
     ],
-    "currentMedianDaysHeld": 32,
+    "currentMedianDaysHeld": 31.7,
     "currentLongestDaysHeld": 816.3
   },
   "bond": {
     "withBond": 91,
-    "noBond": 47,
+    "noBond": 48,
     "medianBond": 45100,
     "maxBond": 3000000,
     "totalBond": 19266950

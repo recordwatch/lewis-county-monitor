@@ -21,7 +21,9 @@
     "status": "in_custody",
     "firstSeen": "2026-12-03T00:17:16",
     "releasedAt": null,
-    "baseline": false
+    "baseline": false,
+    "releasedTo": null,
+    "releaseSource": null
   },
   {
     "id": "267769-20261202141400",
@@ -48,6 +50,30 @@
     "baseline": false,
     "releasedTo": null,
     "releaseSource": null
+  },
+  {
+    "id": "325122-20261202140000",
+    "inmateNumber": "325122",
+    "name": "RHODES, JOSIAH JAMES",
+    "bookedAt": "2026-12-02T14:00:00",
+    "arrestingAgency": "CENT",
+    "bondTotal": null,
+    "charges": [
+      {
+        "description": "RAPE OF A CHILD 1",
+        "arrestDate": "2026-12-02T14:00:00",
+        "arrestingAgency": "CENT",
+        "court": "SUP",
+        "billingAgency": "LCSC",
+        "bondType": "No Bail",
+        "bondAmount": null,
+        "warrantNumber": "W"
+      }
+    ],
+    "status": "in_custody",
+    "firstSeen": "2026-12-03T00:32:17",
+    "releasedAt": null,
+    "baseline": false
   },
   {
     "id": "96474-20261202110700",
