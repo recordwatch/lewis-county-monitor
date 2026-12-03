@@ -311,8 +311,8 @@
         "arrestingAgency": "LCSO",
         "court": "SUP",
         "billingAgency": "LCSC",
-        "bondType": "Cash or Bond",
-        "bondAmount": 10000,
+        "bondType": "Released on Bond",
+        "bondAmount": null,
         "warrantNumber": "2610062621"
       },
       {
@@ -352,12 +352,12 @@
         "warrantNumber": "6A0445445"
       }
     ],
-    "status": "in_custody",
+    "status": "released",
     "firstSeen": "2026-12-01T16:49:15",
-    "releasedAt": null,
+    "releasedAt": "2026-12-02T19:30:00",
     "baseline": false,
-    "releasedTo": null,
-    "releaseSource": null
+    "releasedTo": "SELF",
+    "releaseSource": "official"
   },
   {
     "id": "216819-20261201015000",
@@ -1618,12 +1618,12 @@
         "warrantNumber": "4A0369567"
       }
     ],
-    "status": "in_custody",
+    "status": "released",
     "firstSeen": "2026-11-27T13:49:14",
-    "releasedAt": null,
+    "releasedAt": "2026-12-02T19:30:00",
     "baseline": false,
-    "releasedTo": null,
-    "releaseSource": null
+    "releasedTo": "SELF",
+    "releaseSource": "official"
   },
   {
     "id": "422933-20261127040200",
