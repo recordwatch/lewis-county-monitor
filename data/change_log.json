@@ -1,5 +1,29 @@
 [
   {
+    "id": "423974-20261203011000",
+    "inmateNumber": "423974",
+    "name": "BIG HAIR, JOSEPH",
+    "bookedAt": "2026-12-03T01:10:00",
+    "arrestingAgency": "WASH",
+    "bondTotal": null,
+    "charges": [
+      {
+        "description": "PHYSIC CONT W INTOX",
+        "arrestDate": "2026-12-03T01:10:00",
+        "arrestingAgency": "WASH",
+        "court": "LCD",
+        "billingAgency": null,
+        "bondType": "No Bail",
+        "bondAmount": null,
+        "warrantNumber": "T00899639"
+      }
+    ],
+    "status": "in_custody",
+    "firstSeen": "2026-12-03T12:17:18",
+    "releasedAt": null,
+    "baseline": false
+  },
+  {
     "id": "397730-20261202211900",
     "inmateNumber": "397730",
     "name": "WAMBAA, CHRISTOPHER JUNIOR",
