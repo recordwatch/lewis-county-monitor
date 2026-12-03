@@ -273,7 +273,7 @@
         "billingAgency": "LCSC",
         "bondType": "No Bail",
         "bondAmount": null,
-        "warrantNumber": "W"
+        "warrantNumber": "2610062821"
       }
     ],
     "status": "in_custody",
@@ -394,14 +394,24 @@
     "bondTotal": null,
     "charges": [
       {
-        "description": "RAPE 1ST (Forcible compulsion+)",
+        "description": "INDECENT LIBERTIES",
         "arrestDate": "2026-12-02T08:50:00",
         "arrestingAgency": "LCSO",
         "court": "SUP",
         "billingAgency": "LCSC",
         "bondType": "No Bail",
         "bondAmount": null,
-        "warrantNumber": "W"
+        "warrantNumber": "2610062921"
+      },
+      {
+        "description": "RAPE 2ND",
+        "arrestDate": "2026-12-02T08:50:00",
+        "arrestingAgency": "LCSO",
+        "court": "SUP",
+        "billingAgency": "LCSC",
+        "bondType": "No Bail",
+        "bondAmount": null,
+        "warrantNumber": "2610062921"
       }
     ],
     "status": "in_custody",
