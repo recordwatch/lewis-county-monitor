@@ -120,12 +120,12 @@
         "warrantNumber": "PA2600041"
       }
     ],
-    "status": "in_custody",
+    "status": "released",
     "firstSeen": "2026-12-02T00:17:22",
-    "releasedAt": null,
+    "releasedAt": "2026-12-02T20:00:00",
     "baseline": false,
-    "releasedTo": null,
-    "releaseSource": null
+    "releasedTo": "SELF",
+    "releaseSource": "official"
   },
   {
     "id": "423943-20261201202200",
@@ -198,12 +198,12 @@
         "warrantNumber": "6A0439201"
       }
     ],
-    "status": "in_custody",
+    "status": "released",
     "firstSeen": "2026-12-01T22:17:16",
-    "releasedAt": null,
+    "releasedAt": "2026-12-02T19:30:00",
     "baseline": false,
-    "releasedTo": null,
-    "releaseSource": null
+    "releasedTo": "SELF",
+    "releaseSource": "official"
   },
   {
     "id": "419959-20261201144800",
@@ -326,12 +326,12 @@
         "warrantNumber": "2610062621"
       }
     ],
-    "status": "in_custody",
+    "status": "released",
     "firstSeen": "2026-12-01T20:32:15",
-    "releasedAt": null,
+    "releasedAt": "2026-12-02T18:59:07",
     "baseline": false,
-    "releasedTo": null,
-    "releaseSource": null
+    "releasedTo": "SELF",
+    "releaseSource": "official"
   },
   {
     "id": "415290-20261201045000",
