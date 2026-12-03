@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-03T00:32:17",
+  "generatedAt": "2026-12-03T00:49:16",
   "monitoringSince": "2026-10-10T15:40:09",
   "totals": {
-    "bookingsTracked": 654,
-    "bookingsObserved": 505,
+    "bookingsTracked": 655,
+    "bookingsObserved": 506,
     "releasesObserved": 515,
-    "inCustody": 139,
-    "uniquePeople": 594
+    "inCustody": 140,
+    "uniquePeople": 595
   },
   "bookingsByDay": [
     {
@@ -151,7 +151,7 @@
     },
     {
       "date": "2026-12-02",
-      "booked": 7,
+      "booked": 8,
       "released": 11
     },
     {
@@ -218,8 +218,8 @@
     },
     {
       "name": "ASSAULT 4TH DV",
-      "count": 23,
-      "pct": 1.7
+      "count": 24,
+      "pct": 1.8
     },
     {
       "name": "USE PARAPHERNALIA/FTA",
@@ -277,8 +277,8 @@
     },
     {
       "name": "CENT",
-      "count": 142,
-      "pct": 21.7,
+      "count": 143,
+      "pct": 21.9,
       "label": "Centralia Police"
     },
     {
@@ -546,12 +546,12 @@
         "count": 14
       }
     ],
-    "currentMedianDaysHeld": 31.7,
+    "currentMedianDaysHeld": 31.2,
     "currentLongestDaysHeld": 816.3
   },
   "bond": {
     "withBond": 91,
-    "noBond": 48,
+    "noBond": 49,
     "medianBond": 45100,
     "maxBond": 3000000,
     "totalBond": 19266950

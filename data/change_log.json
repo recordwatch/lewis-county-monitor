@@ -1,5 +1,29 @@
 [
   {
+    "id": "290560-20261202160000",
+    "inmateNumber": "290560",
+    "name": "CONWELL, JORDAN TYLER",
+    "bookedAt": "2026-12-02T16:00:00",
+    "arrestingAgency": "CENT",
+    "bondTotal": null,
+    "charges": [
+      {
+        "description": "ASSAULT 4TH DV",
+        "arrestDate": "2026-12-02T16:00:00",
+        "arrestingAgency": "CENT",
+        "court": null,
+        "billingAgency": null,
+        "bondType": null,
+        "bondAmount": null,
+        "warrantNumber": null
+      }
+    ],
+    "status": "in_custody",
+    "firstSeen": "2026-12-03T00:49:16",
+    "releasedAt": null,
+    "baseline": false
+  },
+  {
     "id": "253957-20261202144800",
     "inmateNumber": "253957",
     "name": "LOPEZ, AUBREY REECE",
@@ -73,7 +97,9 @@
     "status": "in_custody",
     "firstSeen": "2026-12-03T00:32:17",
     "releasedAt": null,
-    "baseline": false
+    "baseline": false,
+    "releasedTo": null,
+    "releaseSource": null
   },
   {
     "id": "96474-20261202110700",
