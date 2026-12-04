@@ -54,12 +54,12 @@
         "warrantNumber": "2610054221"
       }
     ],
-    "status": "in_custody",
+    "status": "released",
     "firstSeen": "2026-12-03T19:17:17",
-    "releasedAt": null,
+    "releasedAt": "2026-12-03T19:30:00",
     "baseline": false,
-    "releasedTo": null,
-    "releaseSource": null
+    "releasedTo": "SELF",
+    "releaseSource": "official"
   },
   {
     "id": "63532-20261203115200",
@@ -417,7 +417,7 @@
     "name": "RHODES, JOSIAH JAMES",
     "bookedAt": "2026-12-02T14:00:00",
     "arrestingAgency": "CENT",
-    "bondTotal": null,
+    "bondTotal": 50000,
     "charges": [
       {
         "description": "RAPE OF A CHILD 1",
@@ -425,8 +425,8 @@
         "arrestingAgency": "CENT",
         "court": "SUP",
         "billingAgency": "LCSC",
-        "bondType": "No Bail",
-        "bondAmount": null,
+        "bondType": "Cash or Bond",
+        "bondAmount": 50000,
         "warrantNumber": "2610062821"
       }
     ],
