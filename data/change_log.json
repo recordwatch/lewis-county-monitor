@@ -8,7 +8,7 @@
     "bondTotal": 3600,
     "charges": [
       {
-        "description": "DWLS 2ND DEGREE",
+        "description": "DWLS 2ND DEGREE/FTA",
         "arrestDate": "2026-12-04T08:40:00",
         "arrestingAgency": "JAIL",
         "court": "LCD",
@@ -67,7 +67,7 @@
         "billingAgency": "LCSC",
         "bondType": "No Bail",
         "bondAmount": null,
-        "warrantNumber": "W"
+        "warrantNumber": "2610063121"
       }
     ],
     "status": "in_custody",
