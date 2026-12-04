@@ -46,6 +46,40 @@
     "releaseSource": null
   },
   {
+    "id": "420223-20261203081500",
+    "inmateNumber": "420223",
+    "name": "CASTILLO, TILLA L",
+    "bookedAt": "2026-12-03T08:15:00",
+    "arrestingAgency": "BOND",
+    "bondTotal": null,
+    "charges": [
+      {
+        "description": "Violation Prot. Ord. 2 Prior",
+        "arrestDate": "2026-12-03T08:15:00",
+        "arrestingAgency": "BOND",
+        "court": "SUP",
+        "billingAgency": "LCSC",
+        "bondType": "No Bail",
+        "bondAmount": null,
+        "warrantNumber": "2610036821"
+      },
+      {
+        "description": "OBSTRUCTING A LAW ENFORCE OFCR/FTA",
+        "arrestDate": "2026-12-03T08:15:00",
+        "arrestingAgency": "BOND",
+        "court": "SUP",
+        "billingAgency": null,
+        "bondType": "Included",
+        "bondAmount": null,
+        "warrantNumber": "2610036821"
+      }
+    ],
+    "status": "in_custody",
+    "firstSeen": "2026-12-03T16:17:15",
+    "releasedAt": null,
+    "baseline": false
+  },
+  {
     "id": "423974-20261203011000",
     "inmateNumber": "423974",
     "name": "BIG HAIR, JOSEPH",
