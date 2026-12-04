@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-04T02:49:15",
+  "generatedAt": "2026-12-04T03:17:15",
   "monitoringSince": "2026-10-10T15:40:09",
   "totals": {
-    "bookingsTracked": 671,
-    "bookingsObserved": 522,
+    "bookingsTracked": 672,
+    "bookingsObserved": 523,
     "releasesObserved": 526,
-    "inCustody": 145,
-    "uniquePeople": 608
+    "inCustody": 146,
+    "uniquePeople": 609
   },
   "bookingsByDay": [
     {
@@ -151,7 +151,7 @@
     },
     {
       "date": "2026-12-03",
-      "booked": 13,
+      "booked": 14,
       "released": 8
     },
     {
@@ -178,8 +178,8 @@
     },
     {
       "name": "DWLS 3RD DEGREE/FTA",
-      "count": 61,
-      "pct": 4.4
+      "count": 62,
+      "pct": 4.5
     },
     {
       "name": "POSS of Controlled Substance",
@@ -266,13 +266,13 @@
     {
       "name": "LCSO",
       "count": 168,
-      "pct": 25.1,
+      "pct": 25,
       "label": "Lewis County Sheriff's Office"
     },
     {
       "name": "JAIL",
-      "count": 151,
-      "pct": 22.5,
+      "count": 152,
+      "pct": 22.7,
       "label": "Lewis County Jail"
     },
     {
@@ -333,7 +333,7 @@
     },
     {
       "name": "LCD",
-      "count": 464,
+      "count": 465,
       "pct": 34.1,
       "label": "Lewis County District Court"
     },
@@ -457,7 +457,7 @@
   "bondTypes": [
     {
       "name": "Cash or Bond",
-      "count": 391,
+      "count": 392,
       "pct": 28.6
     },
     {
@@ -546,15 +546,15 @@
         "count": 15
       }
     ],
-    "currentMedianDaysHeld": 29.6,
+    "currentMedianDaysHeld": 29.2,
     "currentLongestDaysHeld": 817.4
   },
   "bond": {
-    "withBond": 99,
+    "withBond": 100,
     "noBond": 46,
     "medianBond": 25000,
     "maxBond": 3000000,
-    "totalBond": 19568000
+    "totalBond": 19573100
   },
   "chargesPerBooking": 2.1
 }

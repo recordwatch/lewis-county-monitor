@@ -1,5 +1,29 @@
 [
   {
+    "id": "271486-20261203222500",
+    "inmateNumber": "271486",
+    "name": "VALLIN, DANIEL ALEXANDRO",
+    "bookedAt": "2026-12-03T22:25:00",
+    "arrestingAgency": "JAIL",
+    "bondTotal": 5100,
+    "charges": [
+      {
+        "description": "DWLS 3RD DEGREE/FTA",
+        "arrestDate": "2026-12-03T22:25:00",
+        "arrestingAgency": "JAIL",
+        "court": "LCD",
+        "billingAgency": "LC",
+        "bondType": "Cash or Bond",
+        "bondAmount": 5100,
+        "warrantNumber": "6A0413585"
+      }
+    ],
+    "status": "in_custody",
+    "firstSeen": "2026-12-04T03:17:15",
+    "releasedAt": null,
+    "baseline": false
+  },
+  {
     "id": "93529-20261203201500",
     "inmateNumber": "93529",
     "name": "ALANIZ, ARNULFO",
