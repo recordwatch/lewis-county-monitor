@@ -19132,12 +19132,12 @@
         "warrantNumber": "MJ26-658"
       }
     ],
-    "status": "in_custody",
+    "status": "released",
     "firstSeen": "2026-10-10T15:40:09",
-    "releasedAt": null,
+    "releasedAt": "2026-12-04T11:00:00",
     "baseline": true,
-    "releasedTo": null,
-    "releaseSource": null
+    "releasedTo": "US MARSHALLS",
+    "releaseSource": "official"
   },
   {
     "id": "422541-20261004232000",
