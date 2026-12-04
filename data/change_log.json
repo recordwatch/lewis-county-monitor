@@ -68,6 +68,26 @@
         "bondType": "No Bail",
         "bondAmount": null,
         "warrantNumber": "2610063121"
+      },
+      {
+        "description": "HARRASSMENT-THREAT TO KILL-DOMESTIC VIOL",
+        "arrestDate": "2026-12-03T20:15:00",
+        "arrestingAgency": "CENT",
+        "court": "SUP",
+        "billingAgency": "LCSC",
+        "bondType": "Included",
+        "bondAmount": null,
+        "warrantNumber": "2610063121"
+      },
+      {
+        "description": "THEFT 2ND DEG>250",
+        "arrestDate": "2026-12-03T20:15:00",
+        "arrestingAgency": "CENT",
+        "court": "SUP",
+        "billingAgency": "LCSC",
+        "bondType": "Included",
+        "bondAmount": null,
+        "warrantNumber": "2610063121"
       }
     ],
     "status": "in_custody",
@@ -541,7 +561,7 @@
         "billingAgency": "LCSC",
         "bondType": "No Bail",
         "bondAmount": null,
-        "warrantNumber": "W"
+        "warrantNumber": "2610063221"
       }
     ],
     "status": "in_custody",

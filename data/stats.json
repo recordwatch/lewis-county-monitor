@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-04T11:49:15",
+  "generatedAt": "2026-12-04T12:17:14",
   "monitoringSince": "2026-10-10T15:40:09",
   "totals": {
     "bookingsTracked": 675,
@@ -174,12 +174,12 @@
     {
       "name": "OTHER AGENCY HOLD",
       "count": 69,
-      "pct": 5
+      "pct": 4.9
     },
     {
       "name": "DWLS 3RD DEGREE/FTA",
       "count": 62,
-      "pct": 4.5
+      "pct": 4.4
     },
     {
       "name": "POSS of Controlled Substance",
@@ -327,8 +327,8 @@
   "courts": [
     {
       "name": "SUP",
-      "count": 496,
-      "pct": 36.3,
+      "count": 498,
+      "pct": 36.4,
       "label": "Lewis County Superior Court"
     },
     {
@@ -462,8 +462,8 @@
     },
     {
       "name": "Included",
-      "count": 252,
-      "pct": 18.4
+      "count": 254,
+      "pct": 18.5
     },
     {
       "name": "Serving Time",
