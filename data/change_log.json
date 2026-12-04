@@ -1,5 +1,107 @@
 [
   {
+    "id": "423996-20261203160000",
+    "inmateNumber": "423996",
+    "name": "BANTA, DYLAN JADE",
+    "bookedAt": "2026-12-03T16:00:00",
+    "arrestingAgency": "WASH",
+    "bondTotal": 500,
+    "charges": [
+      {
+        "description": "FTOBEY OFC-FLAGMAN",
+        "arrestDate": "2026-12-03T16:00:00",
+        "arrestingAgency": "WASH",
+        "court": "LCD",
+        "billingAgency": "WSP",
+        "bondType": "Cash or Bond",
+        "bondAmount": 500,
+        "warrantNumber": "T01034782"
+      }
+    ],
+    "status": "in_custody",
+    "firstSeen": "2026-12-03T19:17:17",
+    "releasedAt": null,
+    "baseline": false
+  },
+  {
+    "id": "287871-20261203132100",
+    "inmateNumber": "287871",
+    "name": "JOHNSON, ALYSSA LYNN",
+    "bookedAt": "2026-12-03T13:21:00",
+    "arrestingAgency": "JAIL",
+    "bondTotal": 100000,
+    "charges": [
+      {
+        "description": "ASSAULT 2ND DV",
+        "arrestDate": "2026-12-03T13:21:00",
+        "arrestingAgency": "JAIL",
+        "court": "SUP",
+        "billingAgency": "LCSC",
+        "bondType": "Cash or Bond",
+        "bondAmount": 100000,
+        "warrantNumber": "2610054221"
+      },
+      {
+        "description": "ASSAULT 4TH DEGREE/DV",
+        "arrestDate": "2026-12-03T13:21:00",
+        "arrestingAgency": "JAIL",
+        "court": "SUP",
+        "billingAgency": "LCSC",
+        "bondType": "Included",
+        "bondAmount": null,
+        "warrantNumber": "2610054221"
+      }
+    ],
+    "status": "in_custody",
+    "firstSeen": "2026-12-03T19:17:17",
+    "releasedAt": null,
+    "baseline": false
+  },
+  {
+    "id": "63532-20261203115200",
+    "inmateNumber": "63532",
+    "name": "GRAB, MARISSA REANNE",
+    "bookedAt": "2026-12-03T11:52:00",
+    "arrestingAgency": "CENT",
+    "bondTotal": 1500,
+    "charges": [
+      {
+        "description": "Drive w/o req ignition intrlck",
+        "arrestDate": "2026-12-03T11:52:00",
+        "arrestingAgency": "CENT",
+        "court": "CNM",
+        "billingAgency": "CENT",
+        "bondType": "Cash or Bond",
+        "bondAmount": 1000,
+        "warrantNumber": "6A0446260"
+      },
+      {
+        "description": "DUI",
+        "arrestDate": "2026-12-03T11:52:00",
+        "arrestingAgency": "CENT",
+        "court": "CNM",
+        "billingAgency": "CENT",
+        "bondType": "No Bail",
+        "bondAmount": null,
+        "warrantNumber": "6A0446260"
+      },
+      {
+        "description": "LEGEND DRUG-POSS NO PRESC",
+        "arrestDate": "2026-12-03T11:52:00",
+        "arrestingAgency": "CENT",
+        "court": "CNM",
+        "billingAgency": "CENT",
+        "bondType": "Cash or Bond",
+        "bondAmount": 500,
+        "warrantNumber": "6A0446261"
+      }
+    ],
+    "status": "in_custody",
+    "firstSeen": "2026-12-03T19:17:17",
+    "releasedAt": null,
+    "baseline": false
+  },
+  {
     "id": "4243-20261203092900",
     "inmateNumber": "4243",
     "name": "OSBORNE, RYAN WESLEY",
@@ -912,12 +1014,12 @@
         "warrantNumber": "5A0518205"
       }
     ],
-    "status": "in_custody",
+    "status": "released",
     "firstSeen": "2026-12-01T14:17:17",
-    "releasedAt": null,
+    "releasedAt": "2026-12-03T19:30:00",
     "baseline": false,
-    "releasedTo": null,
-    "releaseSource": null
+    "releasedTo": "SELF",
+    "releaseSource": "official"
   },
   {
     "id": "401819-20261130214500",
