@@ -26,6 +26,40 @@
     "releaseSource": null
   },
   {
+    "id": "422919-20261203164000",
+    "inmateNumber": "422919",
+    "name": "MENDOZA BALTAZAR, ALEJO NONE",
+    "bookedAt": "2026-12-03T16:40:00",
+    "arrestingAgency": "LCSO",
+    "bondTotal": 1500,
+    "charges": [
+      {
+        "description": "DWLS 3RD DEGREE",
+        "arrestDate": "2026-12-03T16:40:00",
+        "arrestingAgency": "LCSO",
+        "court": "LCD",
+        "billingAgency": "LC",
+        "bondType": "Cash or Bond",
+        "bondAmount": 500,
+        "warrantNumber": "6A0402316"
+      },
+      {
+        "description": "Drive w/o req ignition intrlck",
+        "arrestDate": "2026-12-03T16:40:00",
+        "arrestingAgency": "LCSO",
+        "court": "LCD",
+        "billingAgency": "LC",
+        "bondType": "Cash or Bond",
+        "bondAmount": 1000,
+        "warrantNumber": "6A0402316"
+      }
+    ],
+    "status": "in_custody",
+    "firstSeen": "2026-12-04T02:17:15",
+    "releasedAt": null,
+    "baseline": false
+  },
+  {
     "id": "423996-20261203160000",
     "inmateNumber": "423996",
     "name": "BANTA, DYLAN JADE",
@@ -4228,12 +4262,12 @@
         "warrantNumber": "2610010221"
       }
     ],
-    "status": "in_custody",
+    "status": "released",
     "firstSeen": "2026-11-20T01:32:20",
-    "releasedAt": null,
+    "releasedAt": "2026-12-04T05:30:00",
     "baseline": false,
-    "releasedTo": null,
-    "releaseSource": null
+    "releasedTo": "SELF",
+    "releaseSource": "official"
   },
   {
     "id": "99376-20261119121800",
@@ -6084,12 +6118,12 @@
         "warrantNumber": "26Y220"
       }
     ],
-    "status": "in_custody",
+    "status": "released",
     "firstSeen": "2026-11-13T15:49:18",
-    "releasedAt": null,
+    "releasedAt": "2026-12-04T08:30:00",
     "baseline": false,
-    "releasedTo": null,
-    "releaseSource": null
+    "releasedTo": "CHAIN TO PRISON",
+    "releaseSource": "official"
   },
   {
     "id": "354789-20261113100000",
@@ -21802,12 +21836,12 @@
         "warrantNumber": "2610045621"
       }
     ],
-    "status": "in_custody",
+    "status": "released",
     "firstSeen": "2026-10-10T15:40:09",
-    "releasedAt": null,
+    "releasedAt": "2026-12-04T05:30:00",
     "baseline": true,
-    "releasedTo": null,
-    "releaseSource": null
+    "releasedTo": "SELF",
+    "releaseSource": "official"
   },
   {
     "id": "394849-20260825132000",
