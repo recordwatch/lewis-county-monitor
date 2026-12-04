@@ -1,5 +1,29 @@
 [
   {
+    "id": "303912-20261204084000",
+    "inmateNumber": "303912",
+    "name": "STROM, CURTIS KILE",
+    "bookedAt": "2026-12-04T08:40:00",
+    "arrestingAgency": "JAIL",
+    "bondTotal": 3600,
+    "charges": [
+      {
+        "description": "DWLS 2ND DEGREE",
+        "arrestDate": "2026-12-04T08:40:00",
+        "arrestingAgency": "JAIL",
+        "court": "LCD",
+        "billingAgency": "WSP",
+        "bondType": "Cash or Bond",
+        "bondAmount": 3600,
+        "warrantNumber": "5Z0506188"
+      }
+    ],
+    "status": "in_custody",
+    "firstSeen": "2026-12-04T10:32:15",
+    "releasedAt": null,
+    "baseline": false
+  },
+  {
     "id": "271486-20261203222500",
     "inmateNumber": "271486",
     "name": "VALLIN, DANIEL ALEXANDRO",

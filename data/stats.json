@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-04T10:17:18",
+  "generatedAt": "2026-12-04T10:32:15",
   "monitoringSince": "2026-10-10T15:40:09",
   "totals": {
-    "bookingsTracked": 674,
-    "bookingsObserved": 525,
+    "bookingsTracked": 675,
+    "bookingsObserved": 526,
     "releasesObserved": 527,
-    "inCustody": 147,
-    "uniquePeople": 611
+    "inCustody": 148,
+    "uniquePeople": 612
   },
   "bookingsByDay": [
     {
@@ -156,7 +156,7 @@
     },
     {
       "date": "2026-12-04",
-      "booked": 0,
+      "booked": 1,
       "released": 4
     }
   ],
@@ -237,13 +237,13 @@
       "pct": 1.2
     },
     {
-      "name": "ASSAULT 4TH DEGREE",
+      "name": "DWLS 2ND DEGREE",
       "count": 16,
-      "pct": 1.2
+      "pct": 1.1
     },
     {
-      "name": "DWLS 2ND DEGREE",
-      "count": 15,
+      "name": "ASSAULT 4TH DEGREE",
+      "count": 16,
       "pct": 1.1
     },
     {
@@ -266,13 +266,13 @@
     {
       "name": "LCSO",
       "count": 168,
-      "pct": 25,
+      "pct": 24.9,
       "label": "Lewis County Sheriff's Office"
     },
     {
       "name": "JAIL",
-      "count": 152,
-      "pct": 22.6,
+      "count": 153,
+      "pct": 22.7,
       "label": "Lewis County Jail"
     },
     {
@@ -333,7 +333,7 @@
     },
     {
       "name": "LCD",
-      "count": 465,
+      "count": 466,
       "pct": 34.1,
       "label": "Lewis County District Court"
     },
@@ -457,7 +457,7 @@
   "bondTypes": [
     {
       "name": "Cash or Bond",
-      "count": 392,
+      "count": 393,
       "pct": 28.6
     },
     {
@@ -473,12 +473,12 @@
     {
       "name": "No Bail",
       "count": 194,
-      "pct": 14.2
+      "pct": 14.1
     },
     {
       "name": "Released by Court",
       "count": 142,
-      "pct": 10.4
+      "pct": 10.3
     },
     {
       "name": "Appearance Bond",
@@ -498,7 +498,7 @@
     {
       "name": "Released Time Served",
       "count": 24,
-      "pct": 1.8
+      "pct": 1.7
     },
     {
       "name": "Transferred to Prison",
@@ -546,15 +546,15 @@
         "count": 15
       }
     ],
-    "currentMedianDaysHeld": 29.1,
-    "currentLongestDaysHeld": 817.7
+    "currentMedianDaysHeld": 28.5,
+    "currentLongestDaysHeld": 817.8
   },
   "bond": {
-    "withBond": 100,
+    "withBond": 101,
     "noBond": 47,
     "medianBond": 25000,
     "maxBond": 3000000,
-    "totalBond": 19573100
+    "totalBond": 19576700
   },
   "chargesPerBooking": 2.1
 }
