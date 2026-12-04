@@ -197,17 +197,19 @@
         "description": "ASSAULT 4TH DEGREE/DV",
         "arrestDate": "2026-12-03T14:06:00",
         "arrestingAgency": "CENT",
-        "court": null,
-        "billingAgency": null,
-        "bondType": null,
+        "court": "CNM",
+        "billingAgency": "CENT",
+        "bondType": "No Bail",
         "bondAmount": null,
-        "warrantNumber": null
+        "warrantNumber": "6A0308865"
       }
     ],
     "status": "in_custody",
     "firstSeen": "2026-12-04T03:32:16",
     "releasedAt": null,
-    "baseline": false
+    "baseline": false,
+    "releasedTo": null,
+    "releaseSource": null
   },
   {
     "id": "423987-20261203140000",
