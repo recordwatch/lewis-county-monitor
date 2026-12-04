@@ -5,7 +5,7 @@
     "name": "STROM, CURTIS KILE",
     "bookedAt": "2026-12-04T08:40:00",
     "arrestingAgency": "JAIL",
-    "bondTotal": 3600,
+    "bondTotal": 5000,
     "charges": [
       {
         "description": "DWLS 2ND DEGREE/FTA",
@@ -14,7 +14,7 @@
         "court": "LCD",
         "billingAgency": "WSP",
         "bondType": "Cash or Bond",
-        "bondAmount": 3600,
+        "bondAmount": 5000,
         "warrantNumber": "5Z0506188"
       }
     ],
@@ -57,7 +57,7 @@
     "name": "VALLIN, DANIEL ALEXANDRO",
     "bookedAt": "2026-12-03T22:25:00",
     "arrestingAgency": "JAIL",
-    "bondTotal": 5100,
+    "bondTotal": 1000,
     "charges": [
       {
         "description": "DWLS 3RD DEGREE/FTA",
@@ -66,7 +66,7 @@
         "court": "LCD",
         "billingAgency": "LC",
         "bondType": "Cash or Bond",
-        "bondAmount": 5100,
+        "bondAmount": 1000,
         "warrantNumber": "6A0413585"
       }
     ],
@@ -549,7 +549,7 @@
         "arrestingAgency": "WASH",
         "court": "LCD",
         "billingAgency": "WSP",
-        "bondType": "No Bail",
+        "bondType": "Released by Court",
         "bondAmount": null,
         "warrantNumber": "T00899639"
       },
@@ -559,8 +559,8 @@
         "arrestingAgency": "WASH",
         "court": "LCD",
         "billingAgency": "WSP",
-        "bondType": "Cash or Bond",
-        "bondAmount": 1000,
+        "bondType": "Released by Court",
+        "bondAmount": null,
         "warrantNumber": "T00899640"
       }
     ],
