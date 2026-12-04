@@ -67,7 +67,7 @@
     "name": "GRAB, MARISSA REANNE",
     "bookedAt": "2026-12-03T11:52:00",
     "arrestingAgency": "CENT",
-    "bondTotal": 1500,
+    "bondTotal": 11000,
     "charges": [
       {
         "description": "Drive w/o req ignition intrlck",
@@ -85,8 +85,8 @@
         "arrestingAgency": "CENT",
         "court": "CNM",
         "billingAgency": "CENT",
-        "bondType": "No Bail",
-        "bondAmount": null,
+        "bondType": "Appearance Bond",
+        "bondAmount": 5000,
         "warrantNumber": "6A0446260"
       },
       {
@@ -95,8 +95,8 @@
         "arrestingAgency": "CENT",
         "court": "CNM",
         "billingAgency": "CENT",
-        "bondType": "Cash or Bond",
-        "bondAmount": 500,
+        "bondType": "Appearance Bond",
+        "bondAmount": 5000,
         "warrantNumber": "6A0446261"
       }
     ],
