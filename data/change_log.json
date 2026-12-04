@@ -21,7 +21,9 @@
     "status": "in_custody",
     "firstSeen": "2026-12-03T19:17:17",
     "releasedAt": null,
-    "baseline": false
+    "baseline": false,
+    "releasedTo": null,
+    "releaseSource": null
   },
   {
     "id": "287871-20261203132100",
@@ -55,7 +57,9 @@
     "status": "in_custody",
     "firstSeen": "2026-12-03T19:17:17",
     "releasedAt": null,
-    "baseline": false
+    "baseline": false,
+    "releasedTo": null,
+    "releaseSource": null
   },
   {
     "id": "63532-20261203115200",
@@ -99,7 +103,9 @@
     "status": "in_custody",
     "firstSeen": "2026-12-03T19:17:17",
     "releasedAt": null,
-    "baseline": false
+    "baseline": false,
+    "releasedTo": null,
+    "releaseSource": null
   },
   {
     "id": "4243-20261203092900",
