@@ -302,12 +302,12 @@
         "warrantNumber": "6A0308865"
       }
     ],
-    "status": "in_custody",
+    "status": "released",
     "firstSeen": "2026-12-04T03:32:16",
-    "releasedAt": null,
+    "releasedAt": "2026-12-04T15:30:00",
     "baseline": false,
-    "releasedTo": null,
-    "releaseSource": null
+    "releasedTo": "TRUBLOOD",
+    "releaseSource": "official"
   },
   {
     "id": "423987-20261203140000",
