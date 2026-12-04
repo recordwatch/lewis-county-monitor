@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-03T20:49:15",
+  "generatedAt": "2026-12-03T21:17:20",
   "monitoringSince": "2026-10-10T15:40:09",
   "totals": {
-    "bookingsTracked": 664,
-    "bookingsObserved": 515,
+    "bookingsTracked": 665,
+    "bookingsObserved": 516,
     "releasesObserved": 522,
-    "inCustody": 142,
-    "uniquePeople": 603
+    "inCustody": 143,
+    "uniquePeople": 604
   },
   "bookingsByDay": [
     {
@@ -156,7 +156,7 @@
     },
     {
       "date": "2026-12-03",
-      "booked": 6,
+      "booked": 7,
       "released": 7
     }
   ],
@@ -173,8 +173,8 @@
     },
     {
       "name": "OTHER AGENCY HOLD",
-      "count": 68,
-      "pct": 4.9
+      "count": 69,
+      "pct": 5
     },
     {
       "name": "DWLS 3RD DEGREE/FTA",
@@ -289,8 +289,8 @@
     },
     {
       "name": "CHEH",
-      "count": 76,
-      "pct": 11.5,
+      "count": 77,
+      "pct": 11.6,
       "label": "Chehalis Police"
     },
     {
@@ -375,7 +375,7 @@
     },
     {
       "name": "OSC",
-      "count": 9,
+      "count": 10,
       "pct": 0.7,
       "label": "OSC"
     },
@@ -462,7 +462,7 @@
     },
     {
       "name": "Included",
-      "count": 251,
+      "count": 252,
       "pct": 18.5
     },
     {
@@ -478,7 +478,7 @@
     {
       "name": "Released by Court",
       "count": 142,
-      "pct": 10.5
+      "pct": 10.4
     },
     {
       "name": "Appearance Bond",
@@ -546,15 +546,15 @@
         "count": 14
       }
     ],
-    "currentMedianDaysHeld": 31,
+    "currentMedianDaysHeld": 30.5,
     "currentLongestDaysHeld": 817.2
   },
   "bond": {
-    "withBond": 97,
+    "withBond": 98,
     "noBond": 45,
-    "medianBond": 35000,
+    "medianBond": 30000,
     "maxBond": 3000000,
-    "totalBond": 19579950
+    "totalBond": 19584000
   },
   "chargesPerBooking": 2.1
 }

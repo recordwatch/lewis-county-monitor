@@ -26,6 +26,30 @@
     "releaseSource": null
   },
   {
+    "id": "423987-20261203140000",
+    "inmateNumber": "423987",
+    "name": "URIOSTEGUI, JESUS LUIS",
+    "bookedAt": "2026-12-03T14:00:00",
+    "arrestingAgency": "CHEH",
+    "bondTotal": 5050,
+    "charges": [
+      {
+        "description": "OTHER AGENCY HOLD",
+        "arrestDate": "2026-12-03T14:00:00",
+        "arrestingAgency": "CHEH",
+        "court": "OSC",
+        "billingAgency": "OTAG",
+        "bondType": "Cash or Bond",
+        "bondAmount": 5050,
+        "warrantNumber": "261065591"
+      }
+    ],
+    "status": "in_custody",
+    "firstSeen": "2026-12-03T21:17:20",
+    "releasedAt": null,
+    "baseline": false
+  },
+  {
     "id": "287871-20261203132100",
     "inmateNumber": "287871",
     "name": "JOHNSON, ALYSSA LYNN",
@@ -67,7 +91,7 @@
     "name": "GRAB, MARISSA REANNE",
     "bookedAt": "2026-12-03T11:52:00",
     "arrestingAgency": "CENT",
-    "bondTotal": 11000,
+    "bondTotal": 10000,
     "charges": [
       {
         "description": "Drive w/o req ignition intrlck",
@@ -75,8 +99,8 @@
         "arrestingAgency": "CENT",
         "court": "CNM",
         "billingAgency": "CENT",
-        "bondType": "Cash or Bond",
-        "bondAmount": 1000,
+        "bondType": "Appearance Bond",
+        "bondAmount": 5000,
         "warrantNumber": "6A0446260"
       },
       {
@@ -85,8 +109,8 @@
         "arrestingAgency": "CENT",
         "court": "CNM",
         "billingAgency": "CENT",
-        "bondType": "Appearance Bond",
-        "bondAmount": 5000,
+        "bondType": "Included",
+        "bondAmount": null,
         "warrantNumber": "6A0446260"
       },
       {
