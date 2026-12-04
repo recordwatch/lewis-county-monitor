@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-04T02:17:15",
+  "generatedAt": "2026-12-04T02:32:20",
   "monitoringSince": "2026-10-10T15:40:09",
   "totals": {
-    "bookingsTracked": 670,
-    "bookingsObserved": 521,
+    "bookingsTracked": 671,
+    "bookingsObserved": 522,
     "releasesObserved": 526,
-    "inCustody": 144,
-    "uniquePeople": 607
+    "inCustody": 145,
+    "uniquePeople": 608
   },
   "bookingsByDay": [
     {
@@ -151,7 +151,7 @@
     },
     {
       "date": "2026-12-03",
-      "booked": 12,
+      "booked": 13,
       "released": 8
     },
     {
@@ -164,11 +164,11 @@
     {
       "name": "DUI",
       "count": 113,
-      "pct": 8.2
+      "pct": 8.1
     },
     {
       "name": "DWLS 3RD DEGREE",
-      "count": 77,
+      "count": 78,
       "pct": 5.6
     },
     {
@@ -272,25 +272,25 @@
     {
       "name": "JAIL",
       "count": 151,
-      "pct": 22.6,
+      "pct": 22.5,
       "label": "Lewis County Jail"
     },
     {
       "name": "CENT",
       "count": 145,
-      "pct": 21.7,
+      "pct": 21.6,
       "label": "Centralia Police"
     },
     {
       "name": "WASH",
-      "count": 84,
-      "pct": 12.6,
+      "count": 85,
+      "pct": 12.7,
       "label": "Washington State Patrol"
     },
     {
       "name": "CHEH",
       "count": 78,
-      "pct": 11.7,
+      "pct": 11.6,
       "label": "Chehalis Police"
     },
     {
@@ -328,19 +328,19 @@
     {
       "name": "SUP",
       "count": 495,
-      "pct": 36.4,
+      "pct": 36.3,
       "label": "Lewis County Superior Court"
     },
     {
       "name": "LCD",
-      "count": 462,
-      "pct": 34,
+      "count": 464,
+      "pct": 34.1,
       "label": "Lewis County District Court"
     },
     {
       "name": "CNM",
       "count": 179,
-      "pct": 13.2,
+      "pct": 13.1,
       "label": "Centralia Municipal Court"
     },
     {
@@ -457,8 +457,8 @@
   "bondTypes": [
     {
       "name": "Cash or Bond",
-      "count": 389,
-      "pct": 28.5
+      "count": 391,
+      "pct": 28.6
     },
     {
       "name": "Included",
@@ -473,7 +473,7 @@
     {
       "name": "No Bail",
       "count": 192,
-      "pct": 14.1
+      "pct": 14
     },
     {
       "name": "Released by Court",
@@ -550,11 +550,11 @@
     "currentLongestDaysHeld": 817.4
   },
   "bond": {
-    "withBond": 98,
+    "withBond": 99,
     "noBond": 46,
-    "medianBond": 30000,
+    "medianBond": 25000,
     "maxBond": 3000000,
-    "totalBond": 19566500
+    "totalBond": 19568000
   },
   "chargesPerBooking": 2.1
 }

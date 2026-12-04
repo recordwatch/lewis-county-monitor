@@ -26,6 +26,40 @@
     "releaseSource": null
   },
   {
+    "id": "41048-20261203172400",
+    "inmateNumber": "41048",
+    "name": "SALTS, JOHN OTIS",
+    "bookedAt": "2026-12-03T17:24:00",
+    "arrestingAgency": "WASH",
+    "bondTotal": 1500,
+    "charges": [
+      {
+        "description": "DWLS 3RD DEGREE",
+        "arrestDate": "2026-12-03T17:24:00",
+        "arrestingAgency": "WASH",
+        "court": "LCD",
+        "billingAgency": "WSP",
+        "bondType": "Cash or Bond",
+        "bondAmount": 500,
+        "warrantNumber": "T0100939"
+      },
+      {
+        "description": "Trip Permit Violation",
+        "arrestDate": "2026-12-03T17:24:00",
+        "arrestingAgency": "WASH",
+        "court": "LCD",
+        "billingAgency": "WSP",
+        "bondType": "Cash or Bond",
+        "bondAmount": 1000,
+        "warrantNumber": "T01010939"
+      }
+    ],
+    "status": "in_custody",
+    "firstSeen": "2026-12-04T02:32:20",
+    "releasedAt": null,
+    "baseline": false
+  },
+  {
     "id": "422919-20261203164000",
     "inmateNumber": "422919",
     "name": "MENDOZA BALTAZAR, ALEJO NONE",
@@ -57,7 +91,9 @@
     "status": "in_custody",
     "firstSeen": "2026-12-04T02:17:15",
     "releasedAt": null,
-    "baseline": false
+    "baseline": false,
+    "releasedTo": null,
+    "releaseSource": null
   },
   {
     "id": "423996-20261203160000",
