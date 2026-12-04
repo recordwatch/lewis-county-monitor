@@ -68,7 +68,17 @@
         "arrestDate": "2026-12-03T08:15:00",
         "arrestingAgency": "BOND",
         "court": "SUP",
-        "billingAgency": null,
+        "billingAgency": "LCSC",
+        "bondType": "Included",
+        "bondAmount": null,
+        "warrantNumber": "2610036821"
+      },
+      {
+        "description": "FTOBEY OFC-FLAGMAN/FTA",
+        "arrestDate": "2026-12-03T08:15:00",
+        "arrestingAgency": "BOND",
+        "court": "SUP",
+        "billingAgency": "LCSC",
         "bondType": "Included",
         "bondAmount": null,
         "warrantNumber": "2610036821"
@@ -77,7 +87,9 @@
     "status": "in_custody",
     "firstSeen": "2026-12-03T16:17:15",
     "releasedAt": null,
-    "baseline": false
+    "baseline": false,
+    "releasedTo": null,
+    "releaseSource": null
   },
   {
     "id": "423974-20261203011000",

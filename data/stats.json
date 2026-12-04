@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-03T16:17:15",
+  "generatedAt": "2026-12-03T16:32:15",
   "monitoringSince": "2026-10-10T15:40:09",
   "totals": {
     "bookingsTracked": 661,
@@ -179,7 +179,7 @@
     {
       "name": "DWLS 3RD DEGREE/FTA",
       "count": 61,
-      "pct": 4.5
+      "pct": 4.4
     },
     {
       "name": "POSS of Controlled Substance",
@@ -327,8 +327,8 @@
   "courts": [
     {
       "name": "SUP",
-      "count": 488,
-      "pct": 36.3,
+      "count": 489,
+      "pct": 36.4,
       "label": "Lewis County Superior Court"
     },
     {
@@ -462,7 +462,7 @@
     },
     {
       "name": "Included",
-      "count": 248,
+      "count": 249,
       "pct": 18.4
     },
     {
