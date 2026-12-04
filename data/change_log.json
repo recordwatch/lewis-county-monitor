@@ -21,7 +21,9 @@
     "status": "in_custody",
     "firstSeen": "2026-12-04T03:17:15",
     "releasedAt": null,
-    "baseline": false
+    "baseline": false,
+    "releasedTo": null,
+    "releaseSource": null
   },
   {
     "id": "93529-20261203201500",
@@ -182,6 +184,30 @@
     "baseline": false,
     "releasedTo": null,
     "releaseSource": null
+  },
+  {
+    "id": "34207-20261203140600",
+    "inmateNumber": "34207",
+    "name": "LOWERY, ALLEN WAYNE",
+    "bookedAt": "2026-12-03T14:06:00",
+    "arrestingAgency": "CENT",
+    "bondTotal": null,
+    "charges": [
+      {
+        "description": "ASSAULT 4TH DEGREE/DV",
+        "arrestDate": "2026-12-03T14:06:00",
+        "arrestingAgency": "CENT",
+        "court": null,
+        "billingAgency": null,
+        "bondType": null,
+        "bondAmount": null,
+        "warrantNumber": null
+      }
+    ],
+    "status": "in_custody",
+    "firstSeen": "2026-12-04T03:32:16",
+    "releasedAt": null,
+    "baseline": false
   },
   {
     "id": "423987-20261203140000",
