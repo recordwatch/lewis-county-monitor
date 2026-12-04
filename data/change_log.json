@@ -1,5 +1,29 @@
 [
   {
+    "id": "93529-20261203201500",
+    "inmateNumber": "93529",
+    "name": "ALANIZ, ARNULFO",
+    "bookedAt": "2026-12-03T20:15:00",
+    "arrestingAgency": "CENT",
+    "bondTotal": null,
+    "charges": [
+      {
+        "description": "ASSAULT 2ND DV",
+        "arrestDate": "2026-12-03T20:15:00",
+        "arrestingAgency": "CENT",
+        "court": "SUP",
+        "billingAgency": "LCSC",
+        "bondType": "No Bail",
+        "bondAmount": null,
+        "warrantNumber": "W"
+      }
+    ],
+    "status": "in_custody",
+    "firstSeen": "2026-12-04T00:17:15",
+    "releasedAt": null,
+    "baseline": false
+  },
+  {
     "id": "423996-20261203160000",
     "inmateNumber": "423996",
     "name": "BANTA, DYLAN JADE",
@@ -168,6 +192,30 @@
     "baseline": false,
     "releasedTo": "SELF",
     "releaseSource": "official"
+  },
+  {
+    "id": "204347-20261203112800",
+    "inmateNumber": "204347",
+    "name": "MADRIGAL, CAMERON ALLEN",
+    "bookedAt": "2026-12-03T11:28:00",
+    "arrestingAgency": "JAIL",
+    "bondTotal": null,
+    "charges": [
+      {
+        "description": "Mental Health Sanctions",
+        "arrestDate": "2026-12-03T11:28:00",
+        "arrestingAgency": "JAIL",
+        "court": "SUP",
+        "billingAgency": "LCSC",
+        "bondType": "Serving Time",
+        "bondAmount": null,
+        "warrantNumber": "2610045721"
+      }
+    ],
+    "status": "in_custody",
+    "firstSeen": "2026-12-04T00:17:15",
+    "releasedAt": null,
+    "baseline": false
   },
   {
     "id": "4243-20261203092900",
