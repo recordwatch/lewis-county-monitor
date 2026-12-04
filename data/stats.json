@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-04T12:49:15",
+  "generatedAt": "2026-12-04T13:17:14",
   "monitoringSince": "2026-10-10T15:40:09",
   "totals": {
-    "bookingsTracked": 675,
-    "bookingsObserved": 526,
+    "bookingsTracked": 676,
+    "bookingsObserved": 527,
     "releasesObserved": 528,
-    "inCustody": 147,
-    "uniquePeople": 612
+    "inCustody": 148,
+    "uniquePeople": 613
   },
   "bookingsByDay": [
     {
@@ -156,7 +156,7 @@
     },
     {
       "date": "2026-12-04",
-      "booked": 1,
+      "booked": 2,
       "released": 5
     }
   ],
@@ -277,8 +277,8 @@
     },
     {
       "name": "CENT",
-      "count": 147,
-      "pct": 21.8,
+      "count": 148,
+      "pct": 21.9,
       "label": "Centralia Police"
     },
     {
@@ -546,12 +546,12 @@
         "count": 15
       }
     ],
-    "currentMedianDaysHeld": 28,
-    "currentLongestDaysHeld": 817.8
+    "currentMedianDaysHeld": 26.8,
+    "currentLongestDaysHeld": 817.9
   },
   "bond": {
     "withBond": 101,
-    "noBond": 46,
+    "noBond": 47,
     "medianBond": 25000,
     "maxBond": 3000000,
     "totalBond": 19576700
