@@ -26,6 +26,40 @@
     "releaseSource": null
   },
   {
+    "id": "402261-20261203150700",
+    "inmateNumber": "402261",
+    "name": "VERDECIA-ROMERO, EULOGIO",
+    "bookedAt": "2026-12-03T15:07:00",
+    "arrestingAgency": "LCSO",
+    "bondTotal": null,
+    "charges": [
+      {
+        "description": "Protection Order Violation",
+        "arrestDate": "2026-12-03T15:07:00",
+        "arrestingAgency": "LCSO",
+        "court": null,
+        "billingAgency": null,
+        "bondType": null,
+        "bondAmount": null,
+        "warrantNumber": null
+      },
+      {
+        "description": "POSS of Controlled Substance",
+        "arrestDate": "2026-12-03T15:07:00",
+        "arrestingAgency": "LCSO",
+        "court": null,
+        "billingAgency": null,
+        "bondType": null,
+        "bondAmount": null,
+        "warrantNumber": null
+      }
+    ],
+    "status": "in_custody",
+    "firstSeen": "2026-12-03T22:32:18",
+    "releasedAt": null,
+    "baseline": false
+  },
+  {
     "id": "423987-20261203140000",
     "inmateNumber": "423987",
     "name": "URIOSTEGUI, JESUS LUIS",
