@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-05T14:17:15",
+  "generatedAt": "2026-12-05T14:32:17",
   "monitoringSince": "2026-10-10T15:40:09",
   "totals": {
-    "bookingsTracked": 680,
-    "bookingsObserved": 531,
+    "bookingsTracked": 681,
+    "bookingsObserved": 532,
     "releasesObserved": 535,
-    "inCustody": 145,
-    "uniquePeople": 617
+    "inCustody": 146,
+    "uniquePeople": 618
   },
   "bookingsByDay": [
     {
@@ -156,7 +156,7 @@
     },
     {
       "date": "2026-12-05",
-      "booked": 2,
+      "booked": 3,
       "released": 1
     }
   ],
@@ -212,14 +212,14 @@
       "pct": 1.9
     },
     {
-      "name": "RESISTING ARREST",
+      "name": "ASSAULT 4TH DV",
       "count": 25,
       "pct": 1.8
     },
     {
-      "name": "ASSAULT 4TH DV",
-      "count": 24,
-      "pct": 1.7
+      "name": "RESISTING ARREST",
+      "count": 25,
+      "pct": 1.8
     },
     {
       "name": "USE PARAPHERNALIA/FTA",
@@ -265,8 +265,8 @@
   "topAgencies": [
     {
       "name": "LCSO",
-      "count": 169,
-      "pct": 24.9,
+      "count": 170,
+      "pct": 25,
       "label": "Lewis County Sheriff's Office"
     },
     {
@@ -284,7 +284,7 @@
     {
       "name": "WASH",
       "count": 86,
-      "pct": 12.7,
+      "pct": 12.6,
       "label": "Washington State Patrol"
     },
     {
@@ -296,7 +296,7 @@
     {
       "name": "WINL",
       "count": 18,
-      "pct": 2.7,
+      "pct": 2.6,
       "label": "Winlock Police"
     },
     {
@@ -333,8 +333,8 @@
     },
     {
       "name": "LCD",
-      "count": 469,
-      "pct": 34,
+      "count": 470,
+      "pct": 34.1,
       "label": "Lewis County District Court"
     },
     {
@@ -546,12 +546,12 @@
         "count": 15
       }
     ],
-    "currentMedianDaysHeld": 30.3,
+    "currentMedianDaysHeld": 29.7,
     "currentLongestDaysHeld": 818.9
   },
   "bond": {
     "withBond": 102,
-    "noBond": 43,
+    "noBond": 44,
     "medianBond": 30000,
     "maxBond": 3000000,
     "totalBond": 19680000
