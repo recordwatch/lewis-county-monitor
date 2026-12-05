@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-05T08:32:17",
+  "generatedAt": "2026-12-05T08:49:14",
   "monitoringSince": "2026-10-10T15:40:09",
   "totals": {
     "bookingsTracked": 678,
@@ -208,7 +208,7 @@
     },
     {
       "name": "Protection Order Violation",
-      "count": 26,
+      "count": 27,
       "pct": 1.9
     },
     {
@@ -546,7 +546,7 @@
         "count": 15
       }
     ],
-    "currentMedianDaysHeld": 30.8,
+    "currentMedianDaysHeld": 30.9,
     "currentLongestDaysHeld": 818.7
   },
   "bond": {

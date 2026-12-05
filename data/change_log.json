@@ -880,7 +880,7 @@
     "bondTotal": 250000,
     "charges": [
       {
-        "description": "NO CONTACT/PROTECT RESTRAINT V",
+        "description": "Protection Order Violation",
         "arrestDate": "2026-12-02T11:07:00",
         "arrestingAgency": "LCSO",
         "court": "LCD",
