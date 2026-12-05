@@ -1,5 +1,39 @@
 [
   {
+    "id": "312162-20261205035400",
+    "inmateNumber": "312162",
+    "name": "BAILEY, NICHOLAS WAYNE",
+    "bookedAt": "2026-12-05T03:54:00",
+    "arrestingAgency": "LCSO",
+    "bondTotal": 50000,
+    "charges": [
+      {
+        "description": "Felony DUI - Expired 7/23/2017",
+        "arrestDate": "2026-12-05T03:54:00",
+        "arrestingAgency": "LCSO",
+        "court": "SUP",
+        "billingAgency": "LC",
+        "bondType": "Cash or Bond",
+        "bondAmount": 50000,
+        "warrantNumber": "26-1-00478-21"
+      },
+      {
+        "description": "Drive w/o req ignition intrlck",
+        "arrestDate": "2026-12-05T03:54:00",
+        "arrestingAgency": "LCSO",
+        "court": "SUP",
+        "billingAgency": "LC",
+        "bondType": "Included",
+        "bondAmount": null,
+        "warrantNumber": "26-1-00478-21"
+      }
+    ],
+    "status": "in_custody",
+    "firstSeen": "2026-12-05T09:17:15",
+    "releasedAt": null,
+    "baseline": false
+  },
+  {
     "id": "163158-20261204214000",
     "inmateNumber": "163158",
     "name": "RYAN, MICHAEL ANDREW",
