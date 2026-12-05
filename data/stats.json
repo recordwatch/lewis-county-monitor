@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-04T19:49:16",
+  "generatedAt": "2026-12-04T20:17:15",
   "monitoringSince": "2026-10-10T15:40:09",
   "totals": {
-    "bookingsTracked": 676,
-    "bookingsObserved": 527,
+    "bookingsTracked": 677,
+    "bookingsObserved": 528,
     "releasesObserved": 534,
-    "inCustody": 142,
-    "uniquePeople": 613
+    "inCustody": 143,
+    "uniquePeople": 614
   },
   "bookingsByDay": [
     {
@@ -156,7 +156,7 @@
     },
     {
       "date": "2026-12-04",
-      "booked": 2,
+      "booked": 3,
       "released": 11
     }
   ],
@@ -178,13 +178,13 @@
     },
     {
       "name": "DWLS 3RD DEGREE/FTA",
-      "count": 62,
-      "pct": 4.4
+      "count": 64,
+      "pct": 4.6
     },
     {
       "name": "POSS of Controlled Substance",
       "count": 58,
-      "pct": 4.2
+      "pct": 4.1
     },
     {
       "name": "POSS of Controlled Substance-Gross Misdemeanor/FTA",
@@ -194,7 +194,7 @@
     {
       "name": "Drive w/o req ignition intrlck",
       "count": 37,
-      "pct": 2.7
+      "pct": 2.6
     },
     {
       "name": "ASSAULT 4TH DEGREE/DV",
@@ -272,7 +272,7 @@
     {
       "name": "JAIL",
       "count": 153,
-      "pct": 22.7,
+      "pct": 22.6,
       "label": "Lewis County Jail"
     },
     {
@@ -290,7 +290,7 @@
     {
       "name": "CHEH",
       "count": 78,
-      "pct": 11.6,
+      "pct": 11.5,
       "label": "Chehalis Police"
     },
     {
@@ -313,8 +313,8 @@
     },
     {
       "name": "NAPA",
-      "count": 4,
-      "pct": 0.6,
+      "count": 5,
+      "pct": 0.7,
       "label": "Napavine Police"
     },
     {
@@ -334,7 +334,7 @@
     {
       "name": "LCD",
       "count": 467,
-      "pct": 34.1,
+      "pct": 34,
       "label": "Lewis County District Court"
     },
     {
@@ -346,7 +346,7 @@
     {
       "name": "CSM",
       "count": 98,
-      "pct": 7.2,
+      "pct": 7.1,
       "label": "Chehalis Municipal Court"
     },
     {
@@ -363,8 +363,8 @@
     },
     {
       "name": "NMC",
-      "count": 20,
-      "pct": 1.5,
+      "count": 22,
+      "pct": 1.6,
       "label": "Napavine Municipal Court"
     },
     {
@@ -457,8 +457,8 @@
   "bondTypes": [
     {
       "name": "Cash or Bond",
-      "count": 391,
-      "pct": 28.4
+      "count": 393,
+      "pct": 28.5
     },
     {
       "name": "Included",
@@ -547,14 +547,14 @@
       }
     ],
     "currentMedianDaysHeld": 30.3,
-    "currentLongestDaysHeld": 818.1
+    "currentLongestDaysHeld": 818.2
   },
   "bond": {
-    "withBond": 99,
+    "withBond": 100,
     "noBond": 43,
-    "medianBond": 35000,
+    "medianBond": 30000,
     "maxBond": 3000000,
-    "totalBond": 19624000
+    "totalBond": 19629000
   },
   "chargesPerBooking": 2.1
 }

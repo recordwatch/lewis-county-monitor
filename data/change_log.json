@@ -1,5 +1,39 @@
 [
   {
+    "id": "150908-20261204162100",
+    "inmateNumber": "150908",
+    "name": "GROVES, WESLEY DEAN",
+    "bookedAt": "2026-12-04T16:21:00",
+    "arrestingAgency": "NAPA",
+    "bondTotal": 5000,
+    "charges": [
+      {
+        "description": "DWLS 3RD DEGREE/FTA",
+        "arrestDate": "2026-12-04T16:21:00",
+        "arrestingAgency": "NAPA",
+        "court": "NMC",
+        "billingAgency": "NAPA",
+        "bondType": "Cash or Bond",
+        "bondAmount": 2500,
+        "warrantNumber": "6A0389618"
+      },
+      {
+        "description": "DWLS 3RD DEGREE/FTA",
+        "arrestDate": "2026-12-04T16:21:00",
+        "arrestingAgency": "NAPA",
+        "court": "NMC",
+        "billingAgency": "NAPA",
+        "bondType": "Cash or Bond",
+        "bondAmount": 2500,
+        "warrantNumber": "6A0324639"
+      }
+    ],
+    "status": "in_custody",
+    "firstSeen": "2026-12-04T20:17:15",
+    "releasedAt": null,
+    "baseline": false
+  },
+  {
     "id": "303912-20261204084000",
     "inmateNumber": "303912",
     "name": "STROM, CURTIS KILE",
