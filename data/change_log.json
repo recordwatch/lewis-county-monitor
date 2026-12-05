@@ -1,5 +1,39 @@
 [
   {
+    "id": "424033-20261205074600",
+    "inmateNumber": "424033",
+    "name": "VELASCO-HERNANDEZ, MARTIN",
+    "bookedAt": "2026-12-05T07:46:00",
+    "arrestingAgency": "WASH",
+    "bondTotal": 1500,
+    "charges": [
+      {
+        "description": "DWLS 3RD DEGREE",
+        "arrestDate": "2026-12-05T07:46:00",
+        "arrestingAgency": "WASH",
+        "court": "LCD",
+        "billingAgency": "WSP",
+        "bondType": "Cash or Bond",
+        "bondAmount": 500,
+        "warrantNumber": "T01045587"
+      },
+      {
+        "description": "Drive w/o req ignition intrlck",
+        "arrestDate": "2026-12-05T07:46:00",
+        "arrestingAgency": "WASH",
+        "court": "LCD",
+        "billingAgency": "WSP",
+        "bondType": "Cash or Bond",
+        "bondAmount": 1000,
+        "warrantNumber": "T01045587"
+      }
+    ],
+    "status": "in_custody",
+    "firstSeen": "2026-12-05T12:17:15",
+    "releasedAt": null,
+    "baseline": false
+  },
+  {
     "id": "312162-20261205035400",
     "inmateNumber": "312162",
     "name": "BAILEY, NICHOLAS WAYNE",
