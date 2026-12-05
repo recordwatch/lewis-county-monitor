@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-04T22:32:15",
+  "generatedAt": "2026-12-04T22:49:14",
   "monitoringSince": "2026-10-10T15:40:09",
   "totals": {
-    "bookingsTracked": 677,
-    "bookingsObserved": 528,
+    "bookingsTracked": 678,
+    "bookingsObserved": 529,
     "releasesObserved": 534,
-    "inCustody": 143,
-    "uniquePeople": 614
+    "inCustody": 144,
+    "uniquePeople": 615
   },
   "bookingsByDay": [
     {
@@ -156,7 +156,7 @@
     },
     {
       "date": "2026-12-04",
-      "booked": 3,
+      "booked": 4,
       "released": 11
     }
   ],
@@ -183,8 +183,8 @@
     },
     {
       "name": "POSS of Controlled Substance",
-      "count": 58,
-      "pct": 4.1
+      "count": 59,
+      "pct": 4.2
     },
     {
       "name": "POSS of Controlled Substance-Gross Misdemeanor/FTA",
@@ -266,7 +266,7 @@
     {
       "name": "LCSO",
       "count": 168,
-      "pct": 24.9,
+      "pct": 24.8,
       "label": "Lewis County Sheriff's Office"
     },
     {
@@ -277,8 +277,8 @@
     },
     {
       "name": "CENT",
-      "count": 148,
-      "pct": 21.9,
+      "count": 149,
+      "pct": 22,
       "label": "Centralia Police"
     },
     {
@@ -546,12 +546,12 @@
         "count": 15
       }
     ],
-    "currentMedianDaysHeld": 30.4,
+    "currentMedianDaysHeld": 30,
     "currentLongestDaysHeld": 818.3
   },
   "bond": {
     "withBond": 100,
-    "noBond": 43,
+    "noBond": 44,
     "medianBond": 30000,
     "maxBond": 3000000,
     "totalBond": 19629000

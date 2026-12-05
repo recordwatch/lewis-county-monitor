@@ -1,5 +1,39 @@
 [
   {
+    "id": "163158-20261204214000",
+    "inmateNumber": "163158",
+    "name": "RYAN, MICHAEL ANDREW",
+    "bookedAt": "2026-12-04T21:40:00",
+    "arrestingAgency": "CENT",
+    "bondTotal": null,
+    "charges": [
+      {
+        "description": "USE PARAPHERNALIA",
+        "arrestDate": "2026-12-04T21:40:00",
+        "arrestingAgency": "CENT",
+        "court": null,
+        "billingAgency": null,
+        "bondType": null,
+        "bondAmount": null,
+        "warrantNumber": null
+      },
+      {
+        "description": "POSS of Controlled Substance",
+        "arrestDate": "2026-12-04T21:40:00",
+        "arrestingAgency": "CENT",
+        "court": null,
+        "billingAgency": null,
+        "bondType": null,
+        "bondAmount": null,
+        "warrantNumber": null
+      }
+    ],
+    "status": "in_custody",
+    "firstSeen": "2026-12-04T22:49:14",
+    "releasedAt": null,
+    "baseline": false
+  },
+  {
     "id": "150908-20261204162100",
     "inmateNumber": "150908",
     "name": "GROVES, WESLEY DEAN",
