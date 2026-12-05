@@ -13,7 +13,7 @@
         "arrestingAgency": "LCSO",
         "court": "LCD",
         "billingAgency": "LC",
-        "bondType": null,
+        "bondType": "No Bail",
         "bondAmount": null,
         "warrantNumber": "6a0446227"
       }
@@ -21,7 +21,9 @@
     "status": "in_custody",
     "firstSeen": "2026-12-05T14:32:17",
     "releasedAt": null,
-    "baseline": false
+    "baseline": false,
+    "releasedTo": null,
+    "releaseSource": null
   },
   {
     "id": "424033-20261205074600",

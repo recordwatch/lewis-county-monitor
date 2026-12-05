@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-05T14:32:17",
+  "generatedAt": "2026-12-05T14:49:15",
   "monitoringSince": "2026-10-10T15:40:09",
   "totals": {
     "bookingsTracked": 681,
@@ -472,8 +472,8 @@
     },
     {
       "name": "No Bail",
-      "count": 193,
-      "pct": 13.9
+      "count": 194,
+      "pct": 14
     },
     {
       "name": "Released by Court",
