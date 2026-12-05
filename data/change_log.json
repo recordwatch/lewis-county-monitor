@@ -20502,6 +20502,16 @@
     "bondTotal": 25000,
     "charges": [
       {
+        "description": "CONTEMPT OF COURT",
+        "arrestDate": "2026-09-23T14:30:00",
+        "arrestingAgency": "JAIL",
+        "court": "SUP",
+        "billingAgency": "LCSC",
+        "bondType": "Serving Time",
+        "bondAmount": null,
+        "warrantNumber": "26117821"
+      },
+      {
         "description": "FUGITIVE FRM JUSTICE",
         "arrestDate": "2026-09-23T14:30:00",
         "arrestingAgency": "JAIL",
