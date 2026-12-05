@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-04T22:49:14",
+  "generatedAt": "2026-12-04T23:17:16",
   "monitoringSince": "2026-10-10T15:40:09",
   "totals": {
     "bookingsTracked": 678,
@@ -328,7 +328,7 @@
     {
       "name": "SUP",
       "count": 499,
-      "pct": 36.4,
+      "pct": 36.3,
       "label": "Lewis County Superior Court"
     },
     {
@@ -339,8 +339,8 @@
     },
     {
       "name": "CNM",
-      "count": 180,
-      "pct": 13.1,
+      "count": 182,
+      "pct": 13.2,
       "label": "Centralia Municipal Court"
     },
     {
@@ -457,8 +457,8 @@
   "bondTypes": [
     {
       "name": "Cash or Bond",
-      "count": 393,
-      "pct": 28.5
+      "count": 395,
+      "pct": 28.6
     },
     {
       "name": "Included",
@@ -467,8 +467,8 @@
     },
     {
       "name": "Serving Time",
-      "count": 220,
-      "pct": 16
+      "count": 219,
+      "pct": 15.9
     },
     {
       "name": "No Bail",
@@ -491,14 +491,14 @@
       "pct": 2
     },
     {
-      "name": "Dismissed",
+      "name": "Released Time Served",
       "count": 25,
       "pct": 1.8
     },
     {
-      "name": "Released Time Served",
-      "count": 24,
-      "pct": 1.7
+      "name": "Dismissed",
+      "count": 25,
+      "pct": 1.8
     },
     {
       "name": "Transferred to Prison",
@@ -546,15 +546,15 @@
         "count": 15
       }
     ],
-    "currentMedianDaysHeld": 30,
+    "currentMedianDaysHeld": 30.1,
     "currentLongestDaysHeld": 818.3
   },
   "bond": {
-    "withBond": 100,
-    "noBond": 44,
-    "medianBond": 30000,
+    "withBond": 101,
+    "noBond": 43,
+    "medianBond": 25000,
     "maxBond": 3000000,
-    "totalBond": 19629000
+    "totalBond": 19630500
   },
   "chargesPerBooking": 2.1
 }
