@@ -1,5 +1,39 @@
 [
   {
+    "id": "423871-20261206091100",
+    "inmateNumber": "423871",
+    "name": "TIKKA, CLAYTON JOHN",
+    "bookedAt": "2026-12-06T09:11:00",
+    "arrestingAgency": "LCSO",
+    "bondTotal": null,
+    "charges": [
+      {
+        "description": "RESIDENTIAL BURGLARY",
+        "arrestDate": "2026-12-06T09:11:00",
+        "arrestingAgency": "LCSO",
+        "court": "SUP",
+        "billingAgency": "LCSC",
+        "bondType": "No Bail",
+        "bondAmount": null,
+        "warrantNumber": "w"
+      },
+      {
+        "description": "Protection Order Violation",
+        "arrestDate": "2026-12-06T09:11:00",
+        "arrestingAgency": "LCSO",
+        "court": null,
+        "billingAgency": null,
+        "bondType": null,
+        "bondAmount": null,
+        "warrantNumber": null
+      }
+    ],
+    "status": "in_custody",
+    "firstSeen": "2026-12-06T15:17:14",
+    "releasedAt": null,
+    "baseline": false
+  },
+  {
     "id": "399519-20261206041000",
     "inmateNumber": "399519",
     "name": "CALLIES, GUNNAR MAC",
