@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-06T03:49:14",
+  "generatedAt": "2026-12-06T04:17:16",
   "monitoringSince": "2026-10-10T15:40:09",
   "totals": {
-    "bookingsTracked": 684,
-    "bookingsObserved": 535,
+    "bookingsTracked": 685,
+    "bookingsObserved": 536,
     "releasesObserved": 538,
-    "inCustody": 146,
-    "uniquePeople": 620
+    "inCustody": 147,
+    "uniquePeople": 621
   },
   "bookingsByDay": [
     {
@@ -156,7 +156,7 @@
     },
     {
       "date": "2026-12-06",
-      "booked": 0,
+      "booked": 1,
       "released": 0
     }
   ],
@@ -266,7 +266,7 @@
     {
       "name": "LCSO",
       "count": 172,
-      "pct": 25.2,
+      "pct": 25.1,
       "label": "Lewis County Sheriff's Office"
     },
     {
@@ -278,7 +278,7 @@
     {
       "name": "CENT",
       "count": 150,
-      "pct": 22,
+      "pct": 21.9,
       "label": "Centralia Police"
     },
     {
@@ -306,16 +306,16 @@
       "label": "Dept. of Corrections"
     },
     {
+      "name": "NAPA",
+      "count": 6,
+      "pct": 0.9,
+      "label": "Napavine Police"
+    },
+    {
       "name": "MORT",
       "count": 6,
       "pct": 0.9,
       "label": "Morton Police"
-    },
-    {
-      "name": "NAPA",
-      "count": 5,
-      "pct": 0.7,
-      "label": "Napavine Police"
     },
     {
       "name": "TOLE",
@@ -327,7 +327,7 @@
   "courts": [
     {
       "name": "SUP",
-      "count": 503,
+      "count": 504,
       "pct": 36.4,
       "label": "Lewis County Superior Court"
     },
@@ -458,7 +458,7 @@
     {
       "name": "Cash or Bond",
       "count": 398,
-      "pct": 28.7
+      "pct": 28.6
     },
     {
       "name": "Included",
@@ -472,8 +472,8 @@
     },
     {
       "name": "No Bail",
-      "count": 196,
-      "pct": 14.1
+      "count": 197,
+      "pct": 14.2
     },
     {
       "name": "Released by Court",
@@ -546,12 +546,12 @@
         "count": 15
       }
     ],
-    "currentMedianDaysHeld": 30.3,
+    "currentMedianDaysHeld": 29.7,
     "currentLongestDaysHeld": 819.5
   },
   "bond": {
     "withBond": 100,
-    "noBond": 46,
+    "noBond": 47,
     "medianBond": 40050,
     "maxBond": 3000000,
     "totalBond": 19653500

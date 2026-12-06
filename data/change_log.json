@@ -1,5 +1,29 @@
 [
   {
+    "id": "424049-20261206021500",
+    "inmateNumber": "424049",
+    "name": "JONES, COREY NICHOLAS",
+    "bookedAt": "2026-12-06T02:15:00",
+    "arrestingAgency": "NAPA",
+    "bondTotal": null,
+    "charges": [
+      {
+        "description": "FUGITIVE FRM JUSTICE",
+        "arrestDate": "2026-12-06T02:15:00",
+        "arrestingAgency": "NAPA",
+        "court": "SUP",
+        "billingAgency": "LCSC",
+        "bondType": "No Bail",
+        "bondAmount": null,
+        "warrantNumber": "W"
+      }
+    ],
+    "status": "in_custody",
+    "firstSeen": "2026-12-06T04:17:16",
+    "releasedAt": null,
+    "baseline": false
+  },
+  {
     "id": "420831-20261205204200",
     "inmateNumber": "420831",
     "name": "PORTER, TRIUMPH WILLIAM",
