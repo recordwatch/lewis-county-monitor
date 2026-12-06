@@ -26,6 +26,30 @@
     "releaseSource": null
   },
   {
+    "id": "46380-20261205121500",
+    "inmateNumber": "46380",
+    "name": "REID, KEVIN PAUL",
+    "bookedAt": "2026-12-05T12:15:00",
+    "arrestingAgency": "CENT",
+    "bondTotal": null,
+    "charges": [
+      {
+        "description": "MAL MISCH 2ND/risk of pub service interu",
+        "arrestDate": "2026-12-05T12:15:00",
+        "arrestingAgency": "CENT",
+        "court": null,
+        "billingAgency": null,
+        "bondType": null,
+        "bondAmount": null,
+        "warrantNumber": "W"
+      }
+    ],
+    "status": "in_custody",
+    "firstSeen": "2026-12-05T20:32:14",
+    "releasedAt": null,
+    "baseline": false
+  },
+  {
     "id": "78525-20261205112500",
     "inmateNumber": "78525",
     "name": "ROWLAND, MICHAEL ANDREW",
