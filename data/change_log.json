@@ -1,5 +1,29 @@
 [
   {
+    "id": "393588-20261206130400",
+    "inmateNumber": "393588",
+    "name": "PRICE, JEROME",
+    "bookedAt": "2026-12-06T13:04:00",
+    "arrestingAgency": "CENT",
+    "bondTotal": null,
+    "charges": [
+      {
+        "description": "BURGLARY 2ND",
+        "arrestDate": "2026-12-06T13:04:00",
+        "arrestingAgency": "CENT",
+        "court": "SUP",
+        "billingAgency": "LCSC",
+        "bondType": "No Bail",
+        "bondAmount": null,
+        "warrantNumber": "W"
+      }
+    ],
+    "status": "in_custody",
+    "firstSeen": "2026-12-06T15:32:15",
+    "releasedAt": null,
+    "baseline": false
+  },
+  {
     "id": "423871-20261206091100",
     "inmateNumber": "423871",
     "name": "TIKKA, CLAYTON JOHN",
@@ -31,7 +55,9 @@
     "status": "in_custody",
     "firstSeen": "2026-12-06T15:17:14",
     "releasedAt": null,
-    "baseline": false
+    "baseline": false,
+    "releasedTo": null,
+    "releaseSource": null
   },
   {
     "id": "399519-20261206041000",

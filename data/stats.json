@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-06T15:17:14",
+  "generatedAt": "2026-12-06T15:32:15",
   "monitoringSince": "2026-10-10T15:40:09",
   "totals": {
-    "bookingsTracked": 689,
-    "bookingsObserved": 540,
+    "bookingsTracked": 690,
+    "bookingsObserved": 541,
     "releasesObserved": 539,
-    "inCustody": 150,
-    "uniquePeople": 625
+    "inCustody": 151,
+    "uniquePeople": 626
   },
   "bookingsByDay": [
     {
@@ -156,7 +156,7 @@
     },
     {
       "date": "2026-12-06",
-      "booked": 5,
+      "booked": 6,
       "released": 1
     }
   ],
@@ -277,8 +277,8 @@
     },
     {
       "name": "CENT",
-      "count": 150,
-      "pct": 21.8,
+      "count": 151,
+      "pct": 21.9,
       "label": "Centralia Police"
     },
     {
@@ -327,7 +327,7 @@
   "courts": [
     {
       "name": "SUP",
-      "count": 505,
+      "count": 506,
       "pct": 36.4,
       "label": "Lewis County Superior Court"
     },
@@ -472,7 +472,7 @@
     },
     {
       "name": "No Bail",
-      "count": 199,
+      "count": 200,
       "pct": 14.3
     },
     {
@@ -546,12 +546,12 @@
         "count": 15
       }
     ],
-    "currentMedianDaysHeld": 27.3,
-    "currentLongestDaysHeld": 819.9
+    "currentMedianDaysHeld": 26.9,
+    "currentLongestDaysHeld": 820
   },
   "bond": {
     "withBond": 101,
-    "noBond": 49,
+    "noBond": 50,
     "medianBond": 35000,
     "maxBond": 3000000,
     "totalBond": 19658500
