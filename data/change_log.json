@@ -21,7 +21,9 @@
     "status": "in_custody",
     "firstSeen": "2026-12-06T08:49:15",
     "releasedAt": null,
-    "baseline": false
+    "baseline": false,
+    "releasedTo": null,
+    "releaseSource": null
   },
   {
     "id": "424048-20261206022400",
@@ -143,7 +145,7 @@
     "name": "REID, KEVIN PAUL",
     "bookedAt": "2026-12-05T12:15:00",
     "arrestingAgency": "CENT",
-    "bondTotal": null,
+    "bondTotal": 5000,
     "charges": [
       {
         "description": "MAL MISCH 2ND/risk of pub service interu",
@@ -151,8 +153,8 @@
         "arrestingAgency": "CENT",
         "court": "SUP",
         "billingAgency": "LCSC",
-        "bondType": "No Bail",
-        "bondAmount": null,
+        "bondType": "Cash or Bond",
+        "bondAmount": 5000,
         "warrantNumber": "W"
       }
     ],
