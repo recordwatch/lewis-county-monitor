@@ -3522,12 +3522,12 @@
         "warrantNumber": "2610061721"
       }
     ],
-    "status": "in_custody",
+    "status": "released",
     "firstSeen": "2026-11-24T01:17:14",
-    "releasedAt": null,
+    "releasedAt": "2026-12-05T15:55:33",
     "baseline": false,
-    "releasedTo": null,
-    "releaseSource": null
+    "releasedTo": "SELF",
+    "releaseSource": "official"
   },
   {
     "id": "422544-20261123190000",
