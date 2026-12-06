@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-06T04:49:16",
+  "generatedAt": "2026-12-06T05:17:15",
   "monitoringSince": "2026-10-10T15:40:09",
   "totals": {
-    "bookingsTracked": 685,
-    "bookingsObserved": 536,
+    "bookingsTracked": 686,
+    "bookingsObserved": 537,
     "releasesObserved": 538,
-    "inCustody": 147,
-    "uniquePeople": 621
+    "inCustody": 148,
+    "uniquePeople": 622
   },
   "bookingsByDay": [
     {
@@ -156,7 +156,7 @@
     },
     {
       "date": "2026-12-06",
-      "booked": 1,
+      "booked": 2,
       "released": 0
     }
   ],
@@ -173,7 +173,7 @@
     },
     {
       "name": "OTHER AGENCY HOLD",
-      "count": 70,
+      "count": 71,
       "pct": 5
     },
     {
@@ -272,7 +272,7 @@
     {
       "name": "JAIL",
       "count": 153,
-      "pct": 22.4,
+      "pct": 22.3,
       "label": "Lewis County Jail"
     },
     {
@@ -307,8 +307,8 @@
     },
     {
       "name": "NAPA",
-      "count": 6,
-      "pct": 0.9,
+      "count": 7,
+      "pct": 1,
       "label": "Napavine Police"
     },
     {
@@ -334,13 +334,13 @@
     {
       "name": "LCD",
       "count": 470,
-      "pct": 34,
+      "pct": 33.9,
       "label": "Lewis County District Court"
     },
     {
       "name": "CNM",
       "count": 182,
-      "pct": 13.2,
+      "pct": 13.1,
       "label": "Centralia Municipal Court"
     },
     {
@@ -375,7 +375,7 @@
     },
     {
       "name": "OSC",
-      "count": 12,
+      "count": 13,
       "pct": 0.9,
       "label": "OSC"
     },
@@ -472,7 +472,7 @@
     },
     {
       "name": "No Bail",
-      "count": 197,
+      "count": 198,
       "pct": 14.2
     },
     {
@@ -546,12 +546,12 @@
         "count": 15
       }
     ],
-    "currentMedianDaysHeld": 29.7,
+    "currentMedianDaysHeld": 28.5,
     "currentLongestDaysHeld": 819.5
   },
   "bond": {
     "withBond": 100,
-    "noBond": 47,
+    "noBond": 48,
     "medianBond": 40050,
     "maxBond": 3000000,
     "totalBond": 19653500

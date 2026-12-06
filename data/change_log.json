@@ -1,5 +1,29 @@
 [
   {
+    "id": "424048-20261206022400",
+    "inmateNumber": "424048",
+    "name": "HENRY, JOSHUA",
+    "bookedAt": "2026-12-06T02:24:00",
+    "arrestingAgency": "NAPA",
+    "bondTotal": null,
+    "charges": [
+      {
+        "description": "OTHER AGENCY HOLD",
+        "arrestDate": "2026-12-06T02:24:00",
+        "arrestingAgency": "NAPA",
+        "court": "OSC",
+        "billingAgency": "OTAG",
+        "bondType": "No Bail",
+        "bondAmount": null,
+        "warrantNumber": "261032302"
+      }
+    ],
+    "status": "in_custody",
+    "firstSeen": "2026-12-06T05:17:15",
+    "releasedAt": null,
+    "baseline": false
+  },
+  {
     "id": "424049-20261206021500",
     "inmateNumber": "424049",
     "name": "JONES, COREY NICHOLAS",
