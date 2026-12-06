@@ -1,11 +1,11 @@
 {
-  "generatedAt": "2026-12-05T21:17:15",
+  "generatedAt": "2026-12-05T21:25:12",
   "monitoringSince": "2026-10-10T15:40:09",
   "totals": {
     "bookingsTracked": 683,
     "bookingsObserved": 534,
-    "releasesObserved": 537,
-    "inCustody": 146,
+    "releasesObserved": 538,
+    "inCustody": 145,
     "uniquePeople": 620
   },
   "bookingsByDay": [
@@ -157,7 +157,7 @@
     {
       "date": "2026-12-05",
       "booked": 5,
-      "released": 3
+      "released": 4
     }
   ],
   "topCharges": [
@@ -327,7 +327,7 @@
   "courts": [
     {
       "name": "SUP",
-      "count": 502,
+      "count": 503,
       "pct": 36.4,
       "label": "Lewis County Superior Court"
     },
@@ -395,8 +395,8 @@
   "releasedTo": [
     {
       "name": "SELF",
-      "count": 412,
-      "pct": 78.9
+      "count": 413,
+      "pct": 79
     },
     {
       "name": "DOC",
@@ -463,7 +463,7 @@
     {
       "name": "Included",
       "count": 256,
-      "pct": 18.5
+      "pct": 18.4
     },
     {
       "name": "Serving Time",
@@ -472,7 +472,7 @@
     },
     {
       "name": "No Bail",
-      "count": 194,
+      "count": 195,
       "pct": 14
     },
     {
@@ -517,13 +517,13 @@
     }
   ],
   "stay": {
-    "releasedCount": 532,
+    "releasedCount": 533,
     "medianDays": 2.2,
     "meanDays": 13.3,
     "buckets": [
       {
         "label": "< 1 day",
-        "count": 142
+        "count": 143
       },
       {
         "label": "1–3 days",
@@ -546,15 +546,15 @@
         "count": 15
       }
     ],
-    "currentMedianDaysHeld": 30,
+    "currentMedianDaysHeld": 30.6,
     "currentLongestDaysHeld": 819.2
   },
   "bond": {
-    "withBond": 101,
+    "withBond": 100,
     "noBond": 45,
-    "medianBond": 35000,
+    "medianBond": 40050,
     "maxBond": 3000000,
-    "totalBond": 19654218
+    "totalBond": 19653500
   },
   "chargesPerBooking": 2.1
 }

@@ -18,12 +18,12 @@
         "warrantNumber": "2530090934"
       }
     ],
-    "status": "in_custody",
+    "status": "released",
     "firstSeen": "2026-12-05T19:32:16",
-    "releasedAt": null,
+    "releasedAt": "2026-12-05T21:00:35",
     "baseline": false,
-    "releasedTo": null,
-    "releaseSource": null
+    "releasedTo": "SELF",
+    "releaseSource": "official"
   },
   {
     "id": "46380-20261205121500",
@@ -37,9 +37,9 @@
         "description": "MAL MISCH 2ND/risk of pub service interu",
         "arrestDate": "2026-12-05T12:15:00",
         "arrestingAgency": "CENT",
-        "court": null,
-        "billingAgency": null,
-        "bondType": null,
+        "court": "SUP",
+        "billingAgency": "LCSC",
+        "bondType": "No Bail",
         "bondAmount": null,
         "warrantNumber": "W"
       }
