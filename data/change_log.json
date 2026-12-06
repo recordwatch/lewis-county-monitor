@@ -74,7 +74,7 @@
         "arrestDate": "2026-12-05T03:54:00",
         "arrestingAgency": "LCSO",
         "court": "SUP",
-        "billingAgency": "LC",
+        "billingAgency": "LCSC",
         "bondType": "Cash or Bond",
         "bondAmount": 50000,
         "warrantNumber": "26-1-00478-21"
@@ -84,7 +84,7 @@
         "arrestDate": "2026-12-05T03:54:00",
         "arrestingAgency": "LCSO",
         "court": "SUP",
-        "billingAgency": "LC",
+        "billingAgency": "LCSC",
         "bondType": "Included",
         "bondAmount": null,
         "warrantNumber": "26-1-00478-21"
