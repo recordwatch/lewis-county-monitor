@@ -1,5 +1,39 @@
 [
   {
+    "id": "420831-20261205204200",
+    "inmateNumber": "420831",
+    "name": "PORTER, TRIUMPH WILLIAM",
+    "bookedAt": "2026-12-05T20:42:00",
+    "arrestingAgency": "LCSO",
+    "bondTotal": null,
+    "charges": [
+      {
+        "description": "OTHER AGENCY HOLD",
+        "arrestDate": "2026-12-05T20:42:00",
+        "arrestingAgency": "LCSO",
+        "court": "OSC",
+        "billingAgency": "OTAG",
+        "bondType": "No Bail",
+        "bondAmount": null,
+        "warrantNumber": "261026361"
+      },
+      {
+        "description": "THEFT 3RD DEG",
+        "arrestDate": "2026-12-05T20:42:00",
+        "arrestingAgency": "LCSO",
+        "court": null,
+        "billingAgency": null,
+        "bondType": null,
+        "bondAmount": null,
+        "warrantNumber": null
+      }
+    ],
+    "status": "in_custody",
+    "firstSeen": "2026-12-05T22:49:17",
+    "releasedAt": null,
+    "baseline": false
+  },
+  {
     "id": "252079-20261205153000",
     "inmateNumber": "252079",
     "name": "LOPEMAN, ERNEST LEE",

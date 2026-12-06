@@ -1,11 +1,11 @@
 {
-  "generatedAt": "2026-12-05T22:32:15",
+  "generatedAt": "2026-12-05T22:49:17",
   "monitoringSince": "2026-10-10T15:40:09",
   "totals": {
-    "bookingsTracked": 683,
-    "bookingsObserved": 534,
+    "bookingsTracked": 684,
+    "bookingsObserved": 535,
     "releasesObserved": 538,
-    "inCustody": 145,
+    "inCustody": 146,
     "uniquePeople": 620
   },
   "bookingsByDay": [
@@ -156,7 +156,7 @@
     },
     {
       "date": "2026-12-05",
-      "booked": 5,
+      "booked": 6,
       "released": 4
     }
   ],
@@ -173,8 +173,8 @@
     },
     {
       "name": "OTHER AGENCY HOLD",
-      "count": 69,
-      "pct": 4.9
+      "count": 70,
+      "pct": 5
     },
     {
       "name": "DWLS 3RD DEGREE/FTA",
@@ -197,14 +197,14 @@
       "pct": 2.8
     },
     {
-      "name": "ASSAULT 4TH DEGREE/DV",
+      "name": "THEFT 3RD DEG",
       "count": 32,
       "pct": 2.3
     },
     {
-      "name": "THEFT 3RD DEG",
-      "count": 31,
-      "pct": 2.2
+      "name": "ASSAULT 4TH DEGREE/DV",
+      "count": 32,
+      "pct": 2.3
     },
     {
       "name": "Protection Order Violation",
@@ -265,8 +265,8 @@
   "topAgencies": [
     {
       "name": "LCSO",
-      "count": 171,
-      "pct": 25.1,
+      "count": 172,
+      "pct": 25.2,
       "label": "Lewis County Sheriff's Office"
     },
     {
@@ -375,8 +375,8 @@
     },
     {
       "name": "OSC",
-      "count": 11,
-      "pct": 0.8,
+      "count": 12,
+      "pct": 0.9,
       "label": "OSC"
     },
     {
@@ -468,12 +468,12 @@
     {
       "name": "Serving Time",
       "count": 220,
-      "pct": 15.9
+      "pct": 15.8
     },
     {
       "name": "No Bail",
-      "count": 195,
-      "pct": 14
+      "count": 196,
+      "pct": 14.1
     },
     {
       "name": "Released by Court",
@@ -546,12 +546,12 @@
         "count": 15
       }
     ],
-    "currentMedianDaysHeld": 30.6,
+    "currentMedianDaysHeld": 30.1,
     "currentLongestDaysHeld": 819.3
   },
   "bond": {
     "withBond": 100,
-    "noBond": 45,
+    "noBond": 46,
     "medianBond": 40050,
     "maxBond": 3000000,
     "totalBond": 19653500
