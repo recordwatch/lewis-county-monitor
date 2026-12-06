@@ -1,5 +1,29 @@
 [
   {
+    "id": "252079-20261205153000",
+    "inmateNumber": "252079",
+    "name": "LOPEMAN, ERNEST LEE",
+    "bookedAt": "2026-12-05T15:30:00",
+    "arrestingAgency": "LCSO",
+    "bondTotal": 718,
+    "charges": [
+      {
+        "description": "CONTEMPT OF COURT",
+        "arrestDate": "2026-12-05T15:30:00",
+        "arrestingAgency": "LCSO",
+        "court": "OSC",
+        "billingAgency": "OTAG",
+        "bondType": "Cash Only",
+        "bondAmount": 718,
+        "warrantNumber": "2530090934"
+      }
+    ],
+    "status": "in_custody",
+    "firstSeen": "2026-12-05T19:32:16",
+    "releasedAt": null,
+    "baseline": false
+  },
+  {
     "id": "78525-20261205112500",
     "inmateNumber": "78525",
     "name": "ROWLAND, MICHAEL ANDREW",
