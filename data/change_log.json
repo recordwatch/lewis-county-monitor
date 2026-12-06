@@ -21,7 +21,9 @@
     "status": "in_custody",
     "firstSeen": "2026-12-06T15:32:15",
     "releasedAt": null,
-    "baseline": false
+    "baseline": false,
+    "releasedTo": null,
+    "releaseSource": null
   },
   {
     "id": "423871-20261206091100",
@@ -39,7 +41,7 @@
         "billingAgency": "LCSC",
         "bondType": "No Bail",
         "bondAmount": null,
-        "warrantNumber": "w"
+        "warrantNumber": "W"
       },
       {
         "description": "Protection Order Violation",
@@ -47,7 +49,7 @@
         "arrestingAgency": "LCSO",
         "court": null,
         "billingAgency": null,
-        "bondType": null,
+        "bondType": "Referred",
         "bondAmount": null,
         "warrantNumber": null
       }
