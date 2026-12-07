@@ -1,5 +1,29 @@
 [
   {
+    "id": "423987-20261207090000",
+    "inmateNumber": "423987",
+    "name": "URIOSTEGUI, JESUS LUIS",
+    "bookedAt": "2026-12-07T09:00:00",
+    "arrestingAgency": "CHEH",
+    "bondTotal": 5050,
+    "charges": [
+      {
+        "description": "OTHER AGENCY HOLD",
+        "arrestDate": "2026-12-07T09:00:00",
+        "arrestingAgency": "CHEH",
+        "court": "OSC",
+        "billingAgency": "OTAG",
+        "bondType": "Cash or Bond",
+        "bondAmount": 5050,
+        "warrantNumber": "261065591"
+      }
+    ],
+    "status": "in_custody",
+    "firstSeen": "2026-12-07T08:49:17",
+    "releasedAt": null,
+    "baseline": false
+  },
+  {
     "id": "412955-20261207025800",
     "inmateNumber": "412955",
     "name": "RATHBUN, SHERIDAN KANE",
