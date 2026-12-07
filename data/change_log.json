@@ -112,7 +112,7 @@
         "court": "LCD",
         "billingAgency": "LC",
         "bondType": "Cash or Bond",
-        "bondAmount": 500,
+        "bondAmount": null,
         "warrantNumber": "6a0426351"
       },
       {
@@ -122,7 +122,7 @@
         "court": "LCD",
         "billingAgency": "LC",
         "bondType": "Cash or Bond",
-        "bondAmount": 1000,
+        "bondAmount": null,
         "warrantNumber": "6a0426351"
       }
     ],
@@ -345,7 +345,7 @@
     "name": "CALLIES, GUNNAR MAC",
     "bookedAt": "2026-12-06T04:10:00",
     "arrestingAgency": "LCSO",
-    "bondTotal": 3500,
+    "bondTotal": 2500,
     "charges": [
       {
         "description": "Minor drives DUI",
@@ -354,7 +354,7 @@
         "court": "LCD",
         "billingAgency": "LC",
         "bondType": "Cash or Bond",
-        "bondAmount": 2500,
+        "bondAmount": 1250,
         "warrantNumber": "6A0390653"
       },
       {
@@ -364,7 +364,7 @@
         "court": "LCD",
         "billingAgency": "LC",
         "bondType": "Cash or Bond",
-        "bondAmount": 1000,
+        "bondAmount": 1250,
         "warrantNumber": "6A0449668"
       }
     ],
@@ -402,7 +402,7 @@
     "releaseSource": "official"
   },
   {
-    "id": "424049-20261206024100",
+    "id": "424049-20261206021500",
     "inmateNumber": "424049",
     "name": "JONES, COREY NICHOLAS",
     "bookedAt": "2026-12-06T02:41:00",
@@ -421,7 +421,7 @@
       }
     ],
     "status": "in_custody",
-    "firstSeen": "2026-12-06T19:17:15",
+    "firstSeen": "2026-12-06T04:17:16",
     "releasedAt": null,
     "baseline": false,
     "releasedTo": null,
@@ -452,32 +452,6 @@
     "baseline": false,
     "releasedTo": "RELAY NORTH",
     "releaseSource": "official"
-  },
-  {
-    "id": "424049-20261206021500",
-    "inmateNumber": "424049",
-    "name": "JONES, COREY NICHOLAS",
-    "bookedAt": "2026-12-06T02:15:00",
-    "arrestingAgency": "NAPA",
-    "bondTotal": null,
-    "charges": [
-      {
-        "description": "FUGITIVE FRM JUSTICE",
-        "arrestDate": "2026-12-06T02:15:00",
-        "arrestingAgency": "NAPA",
-        "court": "SUP",
-        "billingAgency": "LCSC",
-        "bondType": "No Bail",
-        "bondAmount": null,
-        "warrantNumber": "W"
-      }
-    ],
-    "status": "released",
-    "firstSeen": "2026-12-06T04:17:16",
-    "releasedAt": "2026-12-06T19:17:15",
-    "baseline": false,
-    "releasedTo": null,
-    "releaseSource": "observed"
   },
   {
     "id": "420831-20261205204200",
@@ -1543,7 +1517,7 @@
     "name": "HADALLER, JACOB IVAN",
     "bookedAt": "2026-12-02T11:07:00",
     "arrestingAgency": "LCSO",
-    "bondTotal": 250000,
+    "bondTotal": 255000,
     "charges": [
       {
         "description": "Protection Order Violation",
@@ -1551,8 +1525,8 @@
         "arrestingAgency": "LCSO",
         "court": "LCD",
         "billingAgency": "LC",
-        "bondType": "Released by Court",
-        "bondAmount": null,
+        "bondType": "Cash or Bond",
+        "bondAmount": 5000,
         "warrantNumber": "6A0175840"
       },
       {
@@ -1730,72 +1704,6 @@
     "baseline": false,
     "releasedTo": "SELF",
     "releaseSource": "official"
-  },
-  {
-    "id": "367853-20261201234300",
-    "inmateNumber": "367853",
-    "name": "KNUDSEN, CRYSTAL LYNN",
-    "bookedAt": "2026-12-01T23:43:00",
-    "arrestingAgency": "CHEH",
-    "bondTotal": 6500,
-    "charges": [
-      {
-        "description": "POSS of Controlled Substance-Gross Misdemeanor/FTA",
-        "arrestDate": "2026-12-01T23:43:00",
-        "arrestingAgency": "CHEH",
-        "court": "CSM",
-        "billingAgency": "CHEH",
-        "bondType": "Cash or Bond",
-        "bondAmount": 2500,
-        "warrantNumber": "3A0782885"
-      },
-      {
-        "description": "POSS of Controlled Substance-Gross Misdemeanor/FTA",
-        "arrestDate": "2026-12-01T23:43:00",
-        "arrestingAgency": "CHEH",
-        "court": "NMC",
-        "billingAgency": "NAPA",
-        "bondType": "Cash or Bond",
-        "bondAmount": 4000,
-        "warrantNumber": "24F000295"
-      },
-      {
-        "description": "DUI/FTA",
-        "arrestDate": "2026-12-01T23:43:00",
-        "arrestingAgency": "CHEH",
-        "court": "NMC",
-        "billingAgency": "NAPA",
-        "bondType": "Included",
-        "bondAmount": null,
-        "warrantNumber": "24F000295"
-      },
-      {
-        "description": "POSS of Controlled Substance-Gross Misdemeanor/FTA",
-        "arrestDate": "2026-12-01T23:43:00",
-        "arrestingAgency": "CHEH",
-        "court": "CNM",
-        "billingAgency": "CENT",
-        "bondType": "Released by Court",
-        "bondAmount": null,
-        "warrantNumber": "3A0717933"
-      },
-      {
-        "description": "USE PARAPHERNALIA/FTA",
-        "arrestDate": "2026-12-01T23:43:00",
-        "arrestingAgency": "CHEH",
-        "court": "CNM",
-        "billingAgency": "CENT",
-        "bondType": "Released by Court",
-        "bondAmount": null,
-        "warrantNumber": "5A0518205"
-      }
-    ],
-    "status": "released",
-    "firstSeen": "2026-12-01T04:17:14",
-    "releasedAt": "2026-12-01T14:17:17",
-    "baseline": false,
-    "releasedTo": null,
-    "releaseSource": "observed"
   },
   {
     "id": "307011-20261201220900",
@@ -2082,7 +1990,7 @@
     "releaseSource": null
   },
   {
-    "id": "367853-20261130234300",
+    "id": "367853-20261201234300",
     "inmateNumber": "367853",
     "name": "KNUDSEN, CRYSTAL LYNN",
     "bookedAt": "2026-11-30T23:43:00",
@@ -2141,7 +2049,7 @@
       }
     ],
     "status": "released",
-    "firstSeen": "2026-12-01T14:17:17",
+    "firstSeen": "2026-12-01T04:17:14",
     "releasedAt": "2026-12-03T19:30:00",
     "baseline": false,
     "releasedTo": "SELF",
@@ -6892,32 +6800,6 @@
     "releaseSource": null
   },
   {
-    "id": "56712-20261113213340",
-    "inmateNumber": "56712",
-    "name": "MAURER, ZACHARY JESS",
-    "bookedAt": "2026-11-13T21:33:40",
-    "arrestingAgency": "JAIL",
-    "bondTotal": null,
-    "charges": [
-      {
-        "description": "POSS of Controlled Substance",
-        "arrestDate": "2026-11-13T21:33:40",
-        "arrestingAgency": "JAIL",
-        "court": "CSM",
-        "billingAgency": "CHEH",
-        "bondType": "Serving Time",
-        "bondAmount": null,
-        "warrantNumber": "6A0177816"
-      }
-    ],
-    "status": "released",
-    "firstSeen": "2026-11-13T22:49:14",
-    "releasedAt": "2026-11-14T04:17:14",
-    "baseline": false,
-    "releasedTo": null,
-    "releaseSource": "observed"
-  },
-  {
     "id": "401550-20261113192100",
     "inmateNumber": "401550",
     "name": "MCKNIGHT, JOSHUA TORRES",
@@ -6984,7 +6866,7 @@
     "releaseSource": "official"
   },
   {
-    "id": "56712-20261113181000",
+    "id": "56712-20261113213340",
     "inmateNumber": "56712",
     "name": "MAURER, ZACHARY JESS",
     "bookedAt": "2026-11-13T18:10:00",
@@ -7003,7 +6885,7 @@
       }
     ],
     "status": "released",
-    "firstSeen": "2026-11-14T04:17:14",
+    "firstSeen": "2026-11-13T22:49:14",
     "releasedAt": "2026-11-19T10:30:00",
     "baseline": false,
     "releasedTo": "EHM WA",
@@ -7287,42 +7169,6 @@
     "id": "386801-20261112133000",
     "inmateNumber": "386801",
     "name": "HUGHES, LARRY DELBERT",
-    "bookedAt": "2026-11-12T13:30:00",
-    "arrestingAgency": "JAIL",
-    "bondTotal": 12500,
-    "charges": [
-      {
-        "description": "ASSAULT 4TH DEGREE",
-        "arrestDate": "2026-11-12T13:30:00",
-        "arrestingAgency": "JAIL",
-        "court": "LCD",
-        "billingAgency": "LC",
-        "bondType": "Cash or Bond",
-        "bondAmount": 10000,
-        "warrantNumber": "3A0093392"
-      },
-      {
-        "description": "OTHER AGENCY HOLD",
-        "arrestDate": "2026-11-12T13:30:00",
-        "arrestingAgency": "JAIL",
-        "court": "ODC",
-        "billingAgency": "OTAG",
-        "bondType": "Cash or Bond",
-        "bondAmount": 2500,
-        "warrantNumber": "26DV1011TCP"
-      }
-    ],
-    "status": "released",
-    "firstSeen": "2026-11-12T20:17:15",
-    "releasedAt": "2026-11-13T00:17:15",
-    "baseline": false,
-    "releasedTo": null,
-    "releaseSource": "observed"
-  },
-  {
-    "id": "386801-20261112130000",
-    "inmateNumber": "386801",
-    "name": "HUGHES, LARRY DELBERT",
     "bookedAt": "2026-11-12T13:00:00",
     "arrestingAgency": "JAIL",
     "bondTotal": 2500,
@@ -7349,7 +7195,7 @@
       }
     ],
     "status": "released",
-    "firstSeen": "2026-11-13T00:17:15",
+    "firstSeen": "2026-11-12T20:17:15",
     "releasedAt": "2026-11-25T08:30:00",
     "baseline": false,
     "releasedTo": "RELAY TO THURSTON",
@@ -9616,42 +9462,6 @@
     "releaseSource": "official"
   },
   {
-    "id": "408688-20261103220000",
-    "inmateNumber": "408688",
-    "name": "RAMIREZ DE LA CRUZ, ARTURO",
-    "bookedAt": "2026-11-03T22:00:00",
-    "arrestingAgency": "JAIL",
-    "bondTotal": 10200,
-    "charges": [
-      {
-        "description": "LICENSE PLATE FLIPPING DEVICE - Unlawful use /display/sale",
-        "arrestDate": "2026-11-03T22:00:00",
-        "arrestingAgency": "JAIL",
-        "court": "LCD",
-        "billingAgency": "LC",
-        "bondType": "Cash or Bond",
-        "bondAmount": 5100,
-        "warrantNumber": "5A0928281"
-      },
-      {
-        "description": "DWLS 3RD DEGREE/FTA",
-        "arrestDate": "2026-11-03T22:00:00",
-        "arrestingAgency": "JAIL",
-        "court": "LCD",
-        "billingAgency": "LC",
-        "bondType": "Cash or Bond",
-        "bondAmount": 5100,
-        "warrantNumber": "5A0928280"
-      }
-    ],
-    "status": "released",
-    "firstSeen": "2026-11-03T03:10:57",
-    "releasedAt": "2026-11-03T04:49:17",
-    "baseline": false,
-    "releasedTo": null,
-    "releaseSource": "observed"
-  },
-  {
     "id": "330892-20261103194000",
     "inmateNumber": "330892",
     "name": "STREIGHT, CHRISTOPHER VOHNSON",
@@ -10012,7 +9822,7 @@
     "releaseSource": "official"
   },
   {
-    "id": "408688-20261102220000",
+    "id": "408688-20261103220000",
     "inmateNumber": "408688",
     "name": "RAMIREZ DE LA CRUZ, ARTURO",
     "bookedAt": "2026-11-02T22:00:00",
@@ -10041,7 +9851,7 @@
       }
     ],
     "status": "released",
-    "firstSeen": "2026-11-03T04:49:17",
+    "firstSeen": "2026-11-03T03:10:57",
     "releasedAt": "2026-11-25T11:00:00",
     "baseline": false,
     "releasedTo": "SELF",
@@ -10976,72 +10786,6 @@
     "releaseSource": "official"
   },
   {
-    "id": "239226-20261031235900",
-    "inmateNumber": "239226",
-    "name": "PORTER, ALISHA ANN",
-    "bookedAt": "2026-10-31T23:59:00",
-    "arrestingAgency": "LCSO",
-    "bondTotal": null,
-    "charges": [
-      {
-        "description": "DWLS 3RD DEGREE/FTA",
-        "arrestDate": "2026-10-31T23:59:00",
-        "arrestingAgency": "LCSO",
-        "court": "LCD",
-        "billingAgency": "LC",
-        "bondType": "No Bail",
-        "bondAmount": null,
-        "warrantNumber": "4A0770873"
-      },
-      {
-        "description": "ASLT 4TH/FTA",
-        "arrestDate": "2026-10-31T23:59:00",
-        "arrestingAgency": "LCSO",
-        "court": "LCD",
-        "billingAgency": "LC",
-        "bondType": "No Bail",
-        "bondAmount": null,
-        "warrantNumber": "4A0502296"
-      },
-      {
-        "description": "DWLS 3RD DEGREE/FTA",
-        "arrestDate": "2026-10-31T23:59:00",
-        "arrestingAgency": "LCSO",
-        "court": "LCD",
-        "billingAgency": "LC",
-        "bondType": "No Bail",
-        "bondAmount": null,
-        "warrantNumber": "4A0674063"
-      },
-      {
-        "description": "DWLS 3RD DEGREE/FTA",
-        "arrestDate": "2026-10-31T23:59:00",
-        "arrestingAgency": "LCSO",
-        "court": "LCD",
-        "billingAgency": "LC",
-        "bondType": "No Bail",
-        "bondAmount": null,
-        "warrantNumber": "4A0770883"
-      },
-      {
-        "description": "DWLS 3RD DEGREE/FTA",
-        "arrestDate": "2026-10-31T23:59:00",
-        "arrestingAgency": "LCSO",
-        "court": "LCD",
-        "billingAgency": "LC",
-        "bondType": "No Bail",
-        "bondAmount": null,
-        "warrantNumber": "3A0833974"
-      }
-    ],
-    "status": "released",
-    "firstSeen": "2026-10-31T00:32:16",
-    "releasedAt": "2026-10-31T02:11:52",
-    "baseline": false,
-    "releasedTo": null,
-    "releaseSource": "observed"
-  },
-  {
     "id": "62703-20261031230500",
     "inmateNumber": "62703",
     "name": "HOUSE, DONALD CRAIG",
@@ -11372,7 +11116,7 @@
     "releaseSource": "official"
   },
   {
-    "id": "239226-20261030235900",
+    "id": "239226-20261031235900",
     "inmateNumber": "239226",
     "name": "PORTER, ALISHA ANN",
     "bookedAt": "2026-10-30T23:59:00",
@@ -11431,7 +11175,7 @@
       }
     ],
     "status": "released",
-    "firstSeen": "2026-10-31T02:11:52",
+    "firstSeen": "2026-10-31T00:32:16",
     "releasedAt": "2026-11-09T05:30:00",
     "baseline": false,
     "releasedTo": "SELF",
@@ -16174,42 +15918,6 @@
     "releaseSource": "official"
   },
   {
-    "id": "422822-20261016193900",
-    "inmateNumber": "422822",
-    "name": "UNDERWOOD, KERRY LEE",
-    "bookedAt": "2026-10-16T19:39:00",
-    "arrestingAgency": "CHEH",
-    "bondTotal": 1000,
-    "charges": [
-      {
-        "description": "OTHER AGENCY HOLD",
-        "arrestDate": "2026-10-16T19:39:00",
-        "arrestingAgency": "CHEH",
-        "court": "ODC",
-        "billingAgency": "OTAG",
-        "bondType": "Cash or Bond",
-        "bondAmount": 1000,
-        "warrantNumber": "1A0679493"
-      },
-      {
-        "description": "Trip Permit Vio/FTA",
-        "arrestDate": "2026-10-16T19:39:00",
-        "arrestingAgency": "CHEH",
-        "court": "ODC",
-        "billingAgency": "OTAG",
-        "bondType": "Included",
-        "bondAmount": null,
-        "warrantNumber": "1A0679493"
-      }
-    ],
-    "status": "released",
-    "firstSeen": "2026-10-16T01:17:14",
-    "releasedAt": "2026-10-16T05:49:15",
-    "baseline": false,
-    "releasedTo": null,
-    "releaseSource": "observed"
-  },
-  {
     "id": "133477-20261016171500",
     "inmateNumber": "133477",
     "name": "DIBBLE, DENISE MICHELLE",
@@ -16304,78 +16012,6 @@
     "baseline": false,
     "releasedTo": null,
     "releaseSource": null
-  },
-  {
-    "id": "289751-20261016165300",
-    "inmateNumber": "289751",
-    "name": "MEDINA SANCHEZ, MIGUEL ANGEL",
-    "bookedAt": "2026-10-16T16:53:00",
-    "arrestingAgency": "CENT",
-    "bondTotal": null,
-    "charges": [
-      {
-        "description": "DWLS 3RD DEGREE/FTA",
-        "arrestDate": "2026-10-16T16:53:00",
-        "arrestingAgency": "CENT",
-        "court": null,
-        "billingAgency": null,
-        "bondType": null,
-        "bondAmount": null,
-        "warrantNumber": null
-      },
-      {
-        "description": "Poss Drug Paraphernalia/FTA",
-        "arrestDate": "2026-10-16T16:53:00",
-        "arrestingAgency": "CENT",
-        "court": null,
-        "billingAgency": null,
-        "bondType": null,
-        "bondAmount": null,
-        "warrantNumber": null
-      },
-      {
-        "description": "USE PARAPHERNALIA",
-        "arrestDate": "2026-10-16T16:53:00",
-        "arrestingAgency": "CENT",
-        "court": null,
-        "billingAgency": null,
-        "bondType": null,
-        "bondAmount": null,
-        "warrantNumber": null
-      }
-    ],
-    "status": "released",
-    "firstSeen": "2026-10-16T01:17:14",
-    "releasedAt": "2026-10-16T01:49:17",
-    "baseline": false,
-    "releasedTo": null,
-    "releaseSource": "observed"
-  },
-  {
-    "id": "143503-20261016162342",
-    "inmateNumber": "143503",
-    "name": "HYLTON, GARRETT ALLEN",
-    "bookedAt": "2026-10-16T16:23:42",
-    "arrestingAgency": "CENT",
-    "bondTotal": null,
-    "charges": [
-      {
-        "description": "OTHER AGENCY HOLD",
-        "arrestDate": "2026-10-16T16:23:42",
-        "arrestingAgency": "CENT",
-        "court": "DOC",
-        "billingAgency": null,
-        "bondType": null,
-        "bondAmount": null,
-        "warrantNumber": "361178"
-      }
-    ],
-    "status": "released",
-    "firstSeen": "2026-10-16T16:49:14",
-    "releasedAt": "2026-10-16T17:06:30",
-    "baseline": false,
-    "releasedTo": null,
-    "releaseSource": "observed"
   },
   {
     "id": "263001-20261016142000",
@@ -16578,7 +16214,7 @@
     "releaseSource": "official"
   },
   {
-    "id": "143503-20261016001900",
+    "id": "143503-20261016162342",
     "inmateNumber": "143503",
     "name": "HYLTON, GARRETT ALLEN",
     "bookedAt": "2026-10-16T00:19:00",
@@ -16597,7 +16233,7 @@
       }
     ],
     "status": "released",
-    "firstSeen": "2026-10-16T17:06:30",
+    "firstSeen": "2026-10-16T16:49:14",
     "releasedAt": "2026-10-21T09:30:00",
     "baseline": false,
     "releasedTo": "DOC",
@@ -16630,7 +16266,7 @@
     "releaseSource": "official"
   },
   {
-    "id": "422822-20261015193900",
+    "id": "422822-20261016193900",
     "inmateNumber": "422822",
     "name": "UNDERWOOD, KERRY LEE",
     "bookedAt": "2026-10-15T19:39:00",
@@ -16649,7 +16285,7 @@
       }
     ],
     "status": "released",
-    "firstSeen": "2026-10-16T05:49:15",
+    "firstSeen": "2026-10-16T01:17:14",
     "releasedAt": "2026-10-19T09:00:00",
     "baseline": false,
     "releasedTo": "THURSTON COUNTY JAIL",
@@ -16764,7 +16400,7 @@
     "releaseSource": "official"
   },
   {
-    "id": "289751-20261015165300",
+    "id": "289751-20261016165300",
     "inmateNumber": "289751",
     "name": "MEDINA SANCHEZ, MIGUEL ANGEL",
     "bookedAt": "2026-10-15T16:53:00",
@@ -16803,7 +16439,7 @@
       }
     ],
     "status": "released",
-    "firstSeen": "2026-10-16T01:49:17",
+    "firstSeen": "2026-10-16T01:17:14",
     "releasedAt": "2026-10-19T11:30:00",
     "baseline": false,
     "releasedTo": "CHEHALIS TRIBAL",
