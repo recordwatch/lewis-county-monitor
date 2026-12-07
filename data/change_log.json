@@ -21,17 +21,19 @@
         "description": "ASSAULT 4TH DEGREE/DV",
         "arrestDate": "2026-12-07T14:20:25",
         "arrestingAgency": "CENT",
-        "court": null,
-        "billingAgency": null,
-        "bondType": "Referred",
+        "court": "CNM",
+        "billingAgency": "CENT",
+        "bondType": "No Bail",
         "bondAmount": null,
-        "warrantNumber": null
+        "warrantNumber": "6A0391604"
       }
     ],
     "status": "in_custody",
     "firstSeen": "2026-12-07T14:32:16",
     "releasedAt": null,
-    "baseline": false
+    "baseline": false,
+    "releasedTo": null,
+    "releaseSource": null
   },
   {
     "id": "384024-20261207100000",
@@ -269,7 +271,7 @@
         "arrestingAgency": "CENT",
         "court": "SUP",
         "billingAgency": "LCSC",
-        "bondType": null,
+        "bondType": "Included",
         "bondAmount": null,
         "warrantNumber": "2610063921"
       },
@@ -297,7 +299,7 @@
     "name": "TIKKA, CLAYTON JOHN",
     "bookedAt": "2026-12-06T09:11:00",
     "arrestingAgency": "LCSO",
-    "bondTotal": null,
+    "bondTotal": 2500,
     "charges": [
       {
         "description": "RESIDENTIAL BURGLARY",
@@ -318,6 +320,16 @@
         "bondType": "Included",
         "bondAmount": null,
         "warrantNumber": "2610063721"
+      },
+      {
+        "description": "Protection Order Violation",
+        "arrestDate": "2026-12-06T09:11:00",
+        "arrestingAgency": "LCSO",
+        "court": "LCD",
+        "billingAgency": "LC",
+        "bondType": "Cash or Bond",
+        "bondAmount": 2500,
+        "warrantNumber": "6A0447131"
       }
     ],
     "status": "in_custody",
