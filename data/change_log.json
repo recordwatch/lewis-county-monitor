@@ -31,7 +31,9 @@
     "status": "in_custody",
     "firstSeen": "2026-12-07T13:49:16",
     "releasedAt": null,
-    "baseline": false
+    "baseline": false,
+    "releasedTo": null,
+    "releaseSource": null
   },
   {
     "id": "423987-20261207090000",
@@ -499,7 +501,7 @@
         "billingAgency": "LCSC",
         "bondType": "Cash or Bond",
         "bondAmount": 5000,
-        "warrantNumber": "W"
+        "warrantNumber": "2610063621"
       }
     ],
     "status": "in_custody",
