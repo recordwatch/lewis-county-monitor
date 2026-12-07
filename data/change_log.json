@@ -67,7 +67,7 @@
     "name": "CALLIES, GUNNAR MAC",
     "bookedAt": "2026-12-06T04:10:00",
     "arrestingAgency": "LCSO",
-    "bondTotal": null,
+    "bondTotal": 1000,
     "charges": [
       {
         "description": "Minor drives DUI",
@@ -83,11 +83,11 @@
         "description": "MINOR POSS &-O CONSU",
         "arrestDate": "2026-12-06T04:10:00",
         "arrestingAgency": "LCSO",
-        "court": null,
-        "billingAgency": null,
-        "bondType": null,
-        "bondAmount": null,
-        "warrantNumber": null
+        "court": "LCD",
+        "billingAgency": "LC",
+        "bondType": "Cash or Bond",
+        "bondAmount": 1000,
+        "warrantNumber": "6A0449668"
       }
     ],
     "status": "in_custody",
