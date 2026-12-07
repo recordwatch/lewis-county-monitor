@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-06T23:49:14",
+  "generatedAt": "2026-12-07T00:17:16",
   "monitoringSince": "2026-10-10T15:40:09",
   "totals": {
     "bookingsTracked": 693,
@@ -9,11 +9,6 @@
     "uniquePeople": 628
   },
   "bookingsByDay": [
-    {
-      "date": "2026-11-07",
-      "booked": 7,
-      "released": 4
-    },
     {
       "date": "2026-11-08",
       "booked": 8,
@@ -158,6 +153,11 @@
       "date": "2026-12-06",
       "booked": 9,
       "released": 3
+    },
+    {
+      "date": "2026-12-07",
+      "booked": 0,
+      "released": 4
     }
   ],
   "topCharges": [
@@ -546,7 +546,7 @@
         "count": 15
       }
     ],
-    "currentMedianDaysHeld": 27.6,
+    "currentMedianDaysHeld": 27.7,
     "currentLongestDaysHeld": 820.3
   },
   "bond": {
