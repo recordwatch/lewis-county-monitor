@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-07T13:32:15",
+  "generatedAt": "2026-12-07T13:49:16",
   "monitoringSince": "2026-10-10T15:40:09",
   "totals": {
-    "bookingsTracked": 697,
-    "bookingsObserved": 548,
-    "releasesObserved": 548,
-    "inCustody": 149,
-    "uniquePeople": 631
+    "bookingsTracked": 698,
+    "bookingsObserved": 549,
+    "releasesObserved": 550,
+    "inCustody": 148,
+    "uniquePeople": 632
   },
   "bookingsByDay": [
     {
@@ -156,8 +156,8 @@
     },
     {
       "date": "2026-12-07",
-      "booked": 4,
-      "released": 7
+      "booked": 5,
+      "released": 9
     }
   ],
   "topCharges": [
@@ -242,6 +242,11 @@
       "pct": 1.1
     },
     {
+      "name": "DUI/FTA",
+      "count": 15,
+      "pct": 1
+    },
+    {
       "name": "HARRASSMENT-DEATH THREAT",
       "count": 15,
       "pct": 1
@@ -249,11 +254,6 @@
     {
       "name": "DWLS 2ND DEGREE",
       "count": 15,
-      "pct": 1
-    },
-    {
-      "name": "DUI/FTA",
-      "count": 14,
       "pct": 1
     },
     {
@@ -270,27 +270,27 @@
       "label": "Lewis County Sheriff's Office"
     },
     {
+      "name": "JAIL",
+      "count": 154,
+      "pct": 22.1,
+      "label": "Lewis County Jail"
+    },
+    {
       "name": "CENT",
       "count": 154,
       "pct": 22.1,
       "label": "Centralia Police"
     },
     {
-      "name": "JAIL",
-      "count": 153,
-      "pct": 22,
-      "label": "Lewis County Jail"
-    },
-    {
       "name": "WASH",
       "count": 86,
-      "pct": 12.4,
+      "pct": 12.3,
       "label": "Washington State Patrol"
     },
     {
       "name": "CHEH",
       "count": 79,
-      "pct": 11.4,
+      "pct": 11.3,
       "label": "Chehalis Police"
     },
     {
@@ -333,8 +333,8 @@
     },
     {
       "name": "LCD",
-      "count": 475,
-      "pct": 33.9,
+      "count": 477,
+      "pct": 34,
       "label": "Lewis County District Court"
     },
     {
@@ -395,8 +395,8 @@
   "releasedTo": [
     {
       "name": "SELF",
-      "count": 419,
-      "pct": 78.9
+      "count": 420,
+      "pct": 78.8
     },
     {
       "name": "DOC",
@@ -457,12 +457,12 @@
   "bondTypes": [
     {
       "name": "Cash or Bond",
-      "count": 406,
-      "pct": 28.8
+      "count": 407,
+      "pct": 28.9
     },
     {
       "name": "Included",
-      "count": 257,
+      "count": 258,
       "pct": 18.3
     },
     {
@@ -517,13 +517,13 @@
     }
   ],
   "stay": {
-    "releasedCount": 543,
+    "releasedCount": 545,
     "medianDays": 2.2,
-    "meanDays": 13.6,
+    "meanDays": 13.5,
     "buckets": [
       {
         "label": "< 1 day",
-        "count": 146
+        "count": 148
       },
       {
         "label": "1–3 days",
@@ -546,15 +546,15 @@
         "count": 16
       }
     ],
-    "currentMedianDaysHeld": 27.1,
+    "currentMedianDaysHeld": 27.4,
     "currentLongestDaysHeld": 820.9
   },
   "bond": {
-    "withBond": 101,
-    "noBond": 48,
+    "withBond": 102,
+    "noBond": 46,
     "medianBond": 25000,
     "maxBond": 3000000,
-    "totalBond": 19156000
+    "totalBond": 19166100
   },
   "chargesPerBooking": 2.1
 }

@@ -1,5 +1,39 @@
 [
   {
+    "id": "384024-20261207100000",
+    "inmateNumber": "384024",
+    "name": "CASTELLANOS, SELENA VICTORIA",
+    "bookedAt": "2026-12-07T10:00:00",
+    "arrestingAgency": "JAIL",
+    "bondTotal": 10100,
+    "charges": [
+      {
+        "description": "DUI/FTA",
+        "arrestDate": "2026-12-07T10:00:00",
+        "arrestingAgency": "JAIL",
+        "court": "LCD",
+        "billingAgency": "LC",
+        "bondType": "Cash or Bond",
+        "bondAmount": 10100,
+        "warrantNumber": "22Y000499"
+      },
+      {
+        "description": "OBSTRUCTING A LAW ENFORCE OFCR/FTA",
+        "arrestDate": "2026-12-07T10:00:00",
+        "arrestingAgency": "JAIL",
+        "court": "LCD",
+        "billingAgency": "LC",
+        "bondType": "Included",
+        "bondAmount": null,
+        "warrantNumber": "22Y000499"
+      }
+    ],
+    "status": "in_custody",
+    "firstSeen": "2026-12-07T13:49:16",
+    "releasedAt": null,
+    "baseline": false
+  },
+  {
     "id": "423987-20261207090000",
     "inmateNumber": "423987",
     "name": "URIOSTEGUI, JESUS LUIS",
@@ -80,12 +114,12 @@
         "warrantNumber": "6A0445587"
       }
     ],
-    "status": "in_custody",
+    "status": "released",
     "firstSeen": "2026-12-07T04:32:17",
-    "releasedAt": null,
+    "releasedAt": "2026-12-07T13:29:00",
     "baseline": false,
-    "releasedTo": null,
-    "releaseSource": null
+    "releasedTo": "CENTRALIA PD TO CHEH",
+    "releaseSource": "official"
   },
   {
     "id": "323169-20261207023500",
@@ -116,12 +150,12 @@
         "warrantNumber": null
       }
     ],
-    "status": "in_custody",
+    "status": "released",
     "firstSeen": "2026-12-07T09:32:17",
-    "releasedAt": null,
+    "releasedAt": "2026-12-07T12:58:22",
     "baseline": false,
-    "releasedTo": null,
-    "releaseSource": null
+    "releasedTo": "SELF",
+    "releaseSource": "official"
   },
   {
     "id": "382109-20261206195000",
@@ -139,7 +173,7 @@
         "billingAgency": "LCSC",
         "bondType": "No Bail",
         "bondAmount": null,
-        "warrantNumber": "W"
+        "warrantNumber": "2610063821"
       }
     ],
     "status": "in_custody",
