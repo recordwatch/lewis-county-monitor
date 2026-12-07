@@ -1,11 +1,11 @@
 {
-  "generatedAt": "2026-12-06T22:49:15",
+  "generatedAt": "2026-12-06T23:17:17",
   "monitoringSince": "2026-10-10T15:40:09",
   "totals": {
     "bookingsTracked": 693,
     "bookingsObserved": 544,
-    "releasesObserved": 541,
-    "inCustody": 152,
+    "releasesObserved": 545,
+    "inCustody": 148,
     "uniquePeople": 628
   },
   "bookingsByDay": [
@@ -395,13 +395,13 @@
   "releasedTo": [
     {
       "name": "SELF",
-      "count": 415,
-      "pct": 79
+      "count": 417,
+      "pct": 78.8
     },
     {
       "name": "DOC",
       "count": 14,
-      "pct": 2.7
+      "pct": 2.6
     },
     {
       "name": "FRIENDSHIP DIVERSON",
@@ -444,12 +444,12 @@
       "pct": 0.6
     },
     {
-      "name": "CSO, TRIBAL XFER",
+      "name": "RELAY NORTH",
       "count": 2,
       "pct": 0.4
     },
     {
-      "name": "CASCADE MH",
+      "name": "CSO, TRIBAL XFER",
       "count": 2,
       "pct": 0.4
     }
@@ -517,7 +517,7 @@
     }
   ],
   "stay": {
-    "releasedCount": 536,
+    "releasedCount": 540,
     "medianDays": 2.2,
     "meanDays": 13.3,
     "buckets": [
@@ -527,11 +527,11 @@
       },
       {
         "label": "1–3 days",
-        "count": 169
+        "count": 171
       },
       {
         "label": "3–7 days",
-        "count": 62
+        "count": 63
       },
       {
         "label": "1–4 weeks",
@@ -539,22 +539,22 @@
       },
       {
         "label": "1–3 months",
-        "count": 49
+        "count": 50
       },
       {
         "label": "3+ months",
         "count": 15
       }
     ],
-    "currentMedianDaysHeld": 26.8,
+    "currentMedianDaysHeld": 27.6,
     "currentLongestDaysHeld": 820.3
   },
   "bond": {
-    "withBond": 102,
-    "noBond": 50,
-    "medianBond": 30000,
+    "withBond": 101,
+    "noBond": 47,
+    "medianBond": 35000,
     "maxBond": 3000000,
-    "totalBond": 19656000
+    "totalBond": 19650950
   },
   "chargesPerBooking": 2.1
 }

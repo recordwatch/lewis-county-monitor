@@ -230,12 +230,12 @@
         "warrantNumber": "261032302"
       }
     ],
-    "status": "in_custody",
+    "status": "released",
     "firstSeen": "2026-12-06T05:17:15",
-    "releasedAt": null,
+    "releasedAt": "2026-12-07T09:00:00",
     "baseline": false,
-    "releasedTo": null,
-    "releaseSource": null
+    "releasedTo": "RELAY NORTH",
+    "releaseSource": "official"
   },
   {
     "id": "424049-20261206021500",
@@ -292,12 +292,12 @@
         "warrantNumber": null
       }
     ],
-    "status": "in_custody",
+    "status": "released",
     "firstSeen": "2026-12-05T22:49:17",
-    "releasedAt": null,
+    "releasedAt": "2026-12-07T09:00:00",
     "baseline": false,
-    "releasedTo": null,
-    "releaseSource": null
+    "releasedTo": "RELAY NORTH",
+    "releaseSource": "official"
   },
   {
     "id": "252079-20261205153000",
@@ -850,12 +850,12 @@
         "warrantNumber": "261065591"
       }
     ],
-    "status": "in_custody",
+    "status": "released",
     "firstSeen": "2026-12-03T21:17:20",
-    "releasedAt": null,
+    "releasedAt": "2026-12-07T09:00:00",
     "baseline": false,
-    "releasedTo": null,
-    "releaseSource": null
+    "releasedTo": "SELF",
+    "releaseSource": "official"
   },
   {
     "id": "287871-20261203132100",
@@ -20614,12 +20614,12 @@
         "warrantNumber": "3A0314087"
       }
     ],
-    "status": "in_custody",
+    "status": "released",
     "firstSeen": "2026-10-10T15:40:09",
-    "releasedAt": null,
+    "releasedAt": "2026-12-07T05:30:00",
     "baseline": true,
-    "releasedTo": null,
-    "releaseSource": null
+    "releasedTo": "SELF",
+    "releaseSource": "official"
   },
   {
     "id": "259492-20260928162300",
