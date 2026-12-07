@@ -23,6 +23,16 @@ releases, and serves a static site.
 ## Key facts / gotchas
 - "Number" is a **per-person** inmate number reused across bookings. A
   booking's `id` is `<inmateNumber>-<bookedAt digits>`.
+- The county sometimes corrects a booking time after posting it, often a time
+  posted a day in the future. People already in custody are also matched by
+  inmate number: a new time is a correction (update `bookedAt` in place, the
+  `id` keeps the original time) when it is at or before the previous run
+  (`status.json` `lastUpdated`), or when the stored time was impossible
+  (later than that booking's `firstSeen`). Otherwise it's a new booking and
+  the old one is released. A blank or unparseable time keeps the booking and
+  its last good time. Before this (fixed 2026-12-07) a correction logged a
+  false release plus a duplicate; the 9 existing pairs are merged by
+  `repairCorrectedBookings()` in `scrape.js`.
 - Release time: when someone leaves the roster we look for exactly one
   same-name entry on the releases page released after their booking time.
   Found → `releaseSource: 'official'` with `releasedTo`. Not found or
