@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-07T13:17:17",
+  "generatedAt": "2026-12-07T13:32:15",
   "monitoringSince": "2026-10-10T15:40:09",
   "totals": {
     "bookingsTracked": 697,
@@ -173,8 +173,8 @@
     },
     {
       "name": "OTHER AGENCY HOLD",
-      "count": 72,
-      "pct": 5
+      "count": 73,
+      "pct": 5.1
     },
     {
       "name": "DWLS 3RD DEGREE/FTA",
@@ -219,7 +219,7 @@
     {
       "name": "RESISTING ARREST",
       "count": 25,
-      "pct": 1.8
+      "pct": 1.7
     },
     {
       "name": "USE PARAPHERNALIA/FTA",
@@ -244,12 +244,12 @@
     {
       "name": "HARRASSMENT-DEATH THREAT",
       "count": 15,
-      "pct": 1.1
+      "pct": 1
     },
     {
       "name": "DWLS 2ND DEGREE",
       "count": 15,
-      "pct": 1.1
+      "pct": 1
     },
     {
       "name": "DUI/FTA",
@@ -327,14 +327,14 @@
   "courts": [
     {
       "name": "SUP",
-      "count": 509,
+      "count": 510,
       "pct": 36.4,
       "label": "Lewis County Superior Court"
     },
     {
       "name": "LCD",
       "count": 475,
-      "pct": 34,
+      "pct": 33.9,
       "label": "Lewis County District Court"
     },
     {
@@ -357,8 +357,8 @@
     },
     {
       "name": "DOC",
-      "count": 34,
-      "pct": 2.4,
+      "count": 35,
+      "pct": 2.5,
       "label": "Dept. of Corrections"
     },
     {
@@ -458,16 +458,16 @@
     {
       "name": "Cash or Bond",
       "count": 406,
-      "pct": 28.9
+      "pct": 28.8
     },
     {
       "name": "Included",
-      "count": 256,
-      "pct": 18.2
+      "count": 257,
+      "pct": 18.3
     },
     {
       "name": "Serving Time",
-      "count": 219,
+      "count": 220,
       "pct": 15.6
     },
     {
@@ -507,7 +507,7 @@
     },
     {
       "name": "Referred",
-      "count": 16,
+      "count": 15,
       "pct": 1.1
     },
     {
@@ -556,5 +556,5 @@
     "maxBond": 3000000,
     "totalBond": 19156000
   },
-  "chargesPerBooking": 2
+  "chargesPerBooking": 2.1
 }
