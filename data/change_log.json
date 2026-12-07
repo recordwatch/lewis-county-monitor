@@ -1,5 +1,39 @@
 [
   {
+    "id": "21702-20261206141200",
+    "inmateNumber": "21702",
+    "name": "GRIFFITH, TANYA RAE",
+    "bookedAt": "2026-12-06T14:12:00",
+    "arrestingAgency": "CENT",
+    "bondTotal": 1500,
+    "charges": [
+      {
+        "description": "POSS of Controlled Substance",
+        "arrestDate": "2026-12-06T14:12:00",
+        "arrestingAgency": "CENT",
+        "court": "CNM",
+        "billingAgency": "CENT",
+        "bondType": "Cash or Bond",
+        "bondAmount": 1000,
+        "warrantNumber": "6A0447492"
+      },
+      {
+        "description": "POSS DRUG PARAPHERNALIA USED",
+        "arrestDate": "2026-12-06T14:12:00",
+        "arrestingAgency": "CENT",
+        "court": "CNM",
+        "billingAgency": "CENT",
+        "bondType": "Cash or Bond",
+        "bondAmount": 500,
+        "warrantNumber": "6A0447492"
+      }
+    ],
+    "status": "in_custody",
+    "firstSeen": "2026-12-06T19:17:15",
+    "releasedAt": null,
+    "baseline": false
+  },
+  {
     "id": "393588-20261206130400",
     "inmateNumber": "393588",
     "name": "PRICE, JEROME",
@@ -124,6 +158,30 @@
     "releaseSource": "official"
   },
   {
+    "id": "424049-20261206024100",
+    "inmateNumber": "424049",
+    "name": "JONES, COREY NICHOLAS",
+    "bookedAt": "2026-12-06T02:41:00",
+    "arrestingAgency": "NAPA",
+    "bondTotal": null,
+    "charges": [
+      {
+        "description": "FUGITIVE FRM JUSTICE",
+        "arrestDate": "2026-12-06T02:41:00",
+        "arrestingAgency": "NAPA",
+        "court": "SUP",
+        "billingAgency": "LCSC",
+        "bondType": "No Bail",
+        "bondAmount": null,
+        "warrantNumber": "W"
+      }
+    ],
+    "status": "in_custody",
+    "firstSeen": "2026-12-06T19:17:15",
+    "releasedAt": null,
+    "baseline": false
+  },
+  {
     "id": "424048-20261206022400",
     "inmateNumber": "424048",
     "name": "HENRY, JOSHUA",
@@ -168,12 +226,12 @@
         "warrantNumber": "W"
       }
     ],
-    "status": "in_custody",
+    "status": "released",
     "firstSeen": "2026-12-06T04:17:16",
-    "releasedAt": null,
+    "releasedAt": "2026-12-06T19:17:15",
     "baseline": false,
     "releasedTo": null,
-    "releaseSource": null
+    "releaseSource": "observed"
   },
   {
     "id": "420831-20261205204200",
@@ -9021,7 +9079,7 @@
         "arrestingAgency": "CHEH",
         "court": "LCD",
         "billingAgency": "LC",
-        "bondType": "Serving Time",
+        "bondType": "Released Time Served",
         "bondAmount": null,
         "warrantNumber": "6A0300429"
       },
