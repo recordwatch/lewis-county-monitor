@@ -1,5 +1,29 @@
 [
   {
+    "id": "382109-20261206195000",
+    "inmateNumber": "382109",
+    "name": "YARBROUGH-HALL, AVANTI M",
+    "bookedAt": "2026-12-06T19:50:00",
+    "arrestingAgency": "NAPA",
+    "bondTotal": null,
+    "charges": [
+      {
+        "description": "ASSAULT 2(Strangulation)",
+        "arrestDate": "2026-12-06T19:50:00",
+        "arrestingAgency": "NAPA",
+        "court": "SUP",
+        "billingAgency": "LCSC",
+        "bondType": null,
+        "bondAmount": null,
+        "warrantNumber": "W"
+      }
+    ],
+    "status": "in_custody",
+    "firstSeen": "2026-12-06T21:49:15",
+    "releasedAt": null,
+    "baseline": false
+  },
+  {
     "id": "21702-20261206141200",
     "inmateNumber": "21702",
     "name": "GRIFFITH, TANYA RAE",

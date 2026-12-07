@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-06T21:32:17",
+  "generatedAt": "2026-12-06T21:49:15",
   "monitoringSince": "2026-10-10T15:40:09",
   "totals": {
-    "bookingsTracked": 692,
-    "bookingsObserved": 543,
+    "bookingsTracked": 693,
+    "bookingsObserved": 544,
     "releasesObserved": 541,
-    "inCustody": 151,
-    "uniquePeople": 627
+    "inCustody": 152,
+    "uniquePeople": 628
   },
   "bookingsByDay": [
     {
@@ -156,7 +156,7 @@
     },
     {
       "date": "2026-12-06",
-      "booked": 8,
+      "booked": 9,
       "released": 3
     }
   ],
@@ -164,7 +164,7 @@
     {
       "name": "DUI",
       "count": 113,
-      "pct": 8
+      "pct": 7.9
     },
     {
       "name": "DWLS 3RD DEGREE",
@@ -300,16 +300,16 @@
       "label": "Winlock Police"
     },
     {
+      "name": "NAPA",
+      "count": 9,
+      "pct": 1.3,
+      "label": "Napavine Police"
+    },
+    {
       "name": "DOC",
       "count": 9,
       "pct": 1.3,
       "label": "Dept. of Corrections"
-    },
-    {
-      "name": "NAPA",
-      "count": 8,
-      "pct": 1.2,
-      "label": "Napavine Police"
     },
     {
       "name": "MORT",
@@ -327,14 +327,14 @@
   "courts": [
     {
       "name": "SUP",
-      "count": 507,
+      "count": 508,
       "pct": 36.4,
       "label": "Lewis County Superior Court"
     },
     {
       "name": "LCD",
       "count": 473,
-      "pct": 34,
+      "pct": 33.9,
       "label": "Lewis County District Court"
     },
     {
@@ -546,12 +546,12 @@
         "count": 15
       }
     ],
-    "currentMedianDaysHeld": 27.1,
+    "currentMedianDaysHeld": 26.8,
     "currentLongestDaysHeld": 820.2
   },
   "bond": {
     "withBond": 102,
-    "noBond": 49,
+    "noBond": 50,
     "medianBond": 30000,
     "maxBond": 3000000,
     "totalBond": 19656000
