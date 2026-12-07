@@ -63,11 +63,11 @@
         "description": "HARRASSMENT-DEATH THREAT",
         "arrestDate": "2026-12-07T02:35:00",
         "arrestingAgency": "CENT",
-        "court": null,
-        "billingAgency": null,
-        "bondType": null,
+        "court": "SUP",
+        "billingAgency": "LCSC",
+        "bondType": "No Bail",
         "bondAmount": null,
-        "warrantNumber": null
+        "warrantNumber": "W"
       },
       {
         "description": "ASSAULT 4TH DEGREE/DV",
@@ -75,7 +75,7 @@
         "arrestingAgency": "CENT",
         "court": null,
         "billingAgency": null,
-        "bondType": null,
+        "bondType": "Referred",
         "bondAmount": null,
         "warrantNumber": null
       }

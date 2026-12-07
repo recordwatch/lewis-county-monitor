@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-07T09:49:17",
+  "generatedAt": "2026-12-07T10:17:17",
   "monitoringSince": "2026-10-10T15:40:09",
   "totals": {
     "bookingsTracked": 696,
@@ -327,7 +327,7 @@
   "courts": [
     {
       "name": "SUP",
-      "count": 508,
+      "count": 509,
       "pct": 36.4,
       "label": "Lewis County Superior Court"
     },
@@ -340,7 +340,7 @@
     {
       "name": "CNM",
       "count": 185,
-      "pct": 13.3,
+      "pct": 13.2,
       "label": "Centralia Municipal Court"
     },
     {
@@ -352,7 +352,7 @@
     {
       "name": "WLM",
       "count": 37,
-      "pct": 2.7,
+      "pct": 2.6,
       "label": "Winlock Municipal Court"
     },
     {
@@ -472,7 +472,7 @@
     },
     {
       "name": "No Bail",
-      "count": 203,
+      "count": 204,
       "pct": 14.5
     },
     {
@@ -507,7 +507,7 @@
     },
     {
       "name": "Referred",
-      "count": 15,
+      "count": 16,
       "pct": 1.1
     },
     {
