@@ -52,6 +52,40 @@
     "releaseSource": null
   },
   {
+    "id": "323169-20261207023500",
+    "inmateNumber": "323169",
+    "name": "MACCARTNEY, JUSTIN MATTHEW",
+    "bookedAt": "2026-12-07T02:35:00",
+    "arrestingAgency": "CENT",
+    "bondTotal": null,
+    "charges": [
+      {
+        "description": "HARRASSMENT-DEATH THREAT",
+        "arrestDate": "2026-12-07T02:35:00",
+        "arrestingAgency": "CENT",
+        "court": null,
+        "billingAgency": null,
+        "bondType": null,
+        "bondAmount": null,
+        "warrantNumber": null
+      },
+      {
+        "description": "ASSAULT 4TH DEGREE/DV",
+        "arrestDate": "2026-12-07T02:35:00",
+        "arrestingAgency": "CENT",
+        "court": null,
+        "billingAgency": null,
+        "bondType": null,
+        "bondAmount": null,
+        "warrantNumber": null
+      }
+    ],
+    "status": "in_custody",
+    "firstSeen": "2026-12-07T09:32:17",
+    "releasedAt": null,
+    "baseline": false
+  },
+  {
     "id": "382109-20261206195000",
     "inmateNumber": "382109",
     "name": "YARBROUGH-HALL, AVANTI M",
