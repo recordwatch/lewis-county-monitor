@@ -1,11 +1,11 @@
 {
-  "generatedAt": "2026-12-08T10:49:15",
+  "generatedAt": "2026-12-08T11:17:16",
   "monitoringSince": "2026-10-10T15:40:09",
   "totals": {
-    "bookingsTracked": 693,
-    "bookingsObserved": 544,
+    "bookingsTracked": 694,
+    "bookingsObserved": 545,
     "releasesObserved": 549,
-    "inCustody": 144,
+    "inCustody": 145,
     "uniquePeople": 635
   },
   "bookingsByDay": [
@@ -156,7 +156,7 @@
     },
     {
       "date": "2026-12-08",
-      "booked": 0,
+      "booked": 1,
       "released": 4
     }
   ],
@@ -177,14 +177,14 @@
       "pct": 4.9
     },
     {
-      "name": "POSS of Controlled Substance",
+      "name": "DWLS 3RD DEGREE/FTA",
       "count": 59,
       "pct": 4.2
     },
     {
-      "name": "DWLS 3RD DEGREE/FTA",
-      "count": 58,
-      "pct": 4.1
+      "name": "POSS of Controlled Substance",
+      "count": 59,
+      "pct": 4.2
     },
     {
       "name": "Drive w/o req ignition intrlck",
@@ -270,16 +270,16 @@
       "label": "Lewis County Sheriff's Office"
     },
     {
-      "name": "CENT",
+      "name": "JAIL",
       "count": 154,
-      "pct": 22.3,
-      "label": "Centralia Police"
+      "pct": 22.2,
+      "label": "Lewis County Jail"
     },
     {
-      "name": "JAIL",
-      "count": 153,
-      "pct": 22.1,
-      "label": "Lewis County Jail"
+      "name": "CENT",
+      "count": 154,
+      "pct": 22.2,
+      "label": "Centralia Police"
     },
     {
       "name": "WASH",
@@ -333,7 +333,7 @@
     },
     {
       "name": "LCD",
-      "count": 470,
+      "count": 471,
       "pct": 33.8,
       "label": "Lewis County District Court"
     },
@@ -370,7 +370,7 @@
     {
       "name": "ODC",
       "count": 16,
-      "pct": 1.2,
+      "pct": 1.1,
       "label": "ODC"
     },
     {
@@ -472,7 +472,7 @@
     },
     {
       "name": "No Bail",
-      "count": 194,
+      "count": 195,
       "pct": 13.9
     },
     {
@@ -546,12 +546,12 @@
         "count": 16
       }
     ],
-    "currentMedianDaysHeld": 28.3,
+    "currentMedianDaysHeld": 28,
     "currentLongestDaysHeld": 821.8
   },
   "bond": {
     "withBond": 101,
-    "noBond": 43,
+    "noBond": 44,
     "medianBond": 32500,
     "maxBond": 3000000,
     "totalBond": 19259600

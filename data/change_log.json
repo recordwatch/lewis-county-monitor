@@ -1,5 +1,29 @@
 [
   {
+    "id": "258533-20261208051600",
+    "inmateNumber": "258533",
+    "name": "SMITH, MEGAN ROSE LOUISE",
+    "bookedAt": "2026-12-08T05:16:00",
+    "arrestingAgency": "JAIL",
+    "bondTotal": null,
+    "charges": [
+      {
+        "description": "DWLS 3RD DEGREE/FTA",
+        "arrestDate": "2026-12-08T05:16:00",
+        "arrestingAgency": "JAIL",
+        "court": "LCD",
+        "billingAgency": "LC",
+        "bondType": "No Bail",
+        "bondAmount": null,
+        "warrantNumber": "6A0289217"
+      }
+    ],
+    "status": "in_custody",
+    "firstSeen": "2026-12-08T11:17:16",
+    "releasedAt": null,
+    "baseline": false
+  },
+  {
     "id": "272545-20261207215300",
     "inmateNumber": "272545",
     "name": "GARIBAY, JOSE EFRAIN",
