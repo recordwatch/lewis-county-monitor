@@ -704,12 +704,12 @@
         "warrantNumber": "6A0324639"
       }
     ],
-    "status": "in_custody",
+    "status": "released",
     "firstSeen": "2026-12-04T20:17:15",
-    "releasedAt": null,
+    "releasedAt": "2026-12-07T16:00:00",
     "baseline": false,
-    "releasedTo": null,
-    "releaseSource": null
+    "releasedTo": "SELF",
+    "releaseSource": "official"
   },
   {
     "id": "303912-20261204084000",
