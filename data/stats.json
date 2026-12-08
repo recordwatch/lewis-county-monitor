@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-07T20:49:14",
+  "generatedAt": "2026-12-07T21:17:16",
   "monitoringSince": "2026-10-10T15:40:09",
   "totals": {
-    "bookingsTracked": 690,
-    "bookingsObserved": 541,
+    "bookingsTracked": 691,
+    "bookingsObserved": 542,
     "releasesObserved": 544,
-    "inCustody": 146,
-    "uniquePeople": 632
+    "inCustody": 147,
+    "uniquePeople": 633
   },
   "bookingsByDay": [
     {
@@ -156,7 +156,7 @@
     },
     {
       "date": "2026-12-07",
-      "booked": 6,
+      "booked": 7,
       "released": 12
     }
   ],
@@ -242,6 +242,11 @@
       "pct": 1.1
     },
     {
+      "name": "DRUG COURT SANCTIONS",
+      "count": 15,
+      "pct": 1.1
+    },
+    {
       "name": "ASSAULT 4TH DEGREE",
       "count": 15,
       "pct": 1.1
@@ -253,11 +258,6 @@
     },
     {
       "name": "DUI/FTA",
-      "count": 14,
-      "pct": 1
-    },
-    {
-      "name": "CRIM TRESPASS 2ND/FTA",
       "count": 14,
       "pct": 1
     }
@@ -277,8 +277,8 @@
     },
     {
       "name": "JAIL",
-      "count": 151,
-      "pct": 21.9,
+      "count": 152,
+      "pct": 22,
       "label": "Lewis County Jail"
     },
     {
@@ -327,20 +327,20 @@
   "courts": [
     {
       "name": "SUP",
-      "count": 511,
-      "pct": 36.8,
+      "count": 512,
+      "pct": 36.9,
       "label": "Lewis County Superior Court"
     },
     {
       "name": "LCD",
       "count": 470,
-      "pct": 33.9,
+      "pct": 33.8,
       "label": "Lewis County District Court"
     },
     {
       "name": "CNM",
       "count": 184,
-      "pct": 13.3,
+      "pct": 13.2,
       "label": "Centralia Municipal Court"
     },
     {
@@ -467,7 +467,7 @@
     },
     {
       "name": "Serving Time",
-      "count": 219,
+      "count": 220,
       "pct": 15.7
     },
     {
@@ -546,12 +546,12 @@
         "count": 16
       }
     ],
-    "currentMedianDaysHeld": 28.5,
+    "currentMedianDaysHeld": 28.1,
     "currentLongestDaysHeld": 821.2
   },
   "bond": {
     "withBond": 103,
-    "noBond": 43,
+    "noBond": 44,
     "medianBond": 25000,
     "maxBond": 3000000,
     "totalBond": 19269600

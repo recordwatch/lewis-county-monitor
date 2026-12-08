@@ -1,5 +1,29 @@
 [
   {
+    "id": "310261-20261207164400",
+    "inmateNumber": "310261",
+    "name": "DENTREMONT, LUKE ANTHONY",
+    "bookedAt": "2026-12-07T16:44:00",
+    "arrestingAgency": "JAIL",
+    "bondTotal": null,
+    "charges": [
+      {
+        "description": "DRUG COURT SANCTIONS",
+        "arrestDate": "2026-12-07T16:44:00",
+        "arrestingAgency": "JAIL",
+        "court": "SUP",
+        "billingAgency": "DRC",
+        "bondType": "Serving Time",
+        "bondAmount": null,
+        "warrantNumber": "2310076021"
+      }
+    ],
+    "status": "in_custody",
+    "firstSeen": "2026-12-07T21:17:16",
+    "releasedAt": null,
+    "baseline": false
+  },
+  {
     "id": "323169-20261207142025",
     "inmateNumber": "323169",
     "name": "MACCARTNEY, JUSTIN MATTHEW",
