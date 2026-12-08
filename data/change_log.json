@@ -1426,12 +1426,12 @@
         "warrantNumber": "T00899640"
       }
     ],
-    "status": "in_custody",
+    "status": "released",
     "firstSeen": "2026-12-03T12:17:18",
-    "releasedAt": null,
+    "releasedAt": "2026-12-08T14:45:38",
     "baseline": false,
-    "releasedTo": null,
-    "releaseSource": null
+    "releasedTo": "SELF",
+    "releaseSource": "official"
   },
   {
     "id": "83809-20261203010500",
