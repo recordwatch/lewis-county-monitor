@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-07T17:17:15",
+  "generatedAt": "2026-12-07T17:32:15",
   "monitoringSince": "2026-10-10T15:40:09",
   "totals": {
     "bookingsTracked": 690,
@@ -472,13 +472,13 @@
     },
     {
       "name": "No Bail",
-      "count": 196,
+      "count": 195,
       "pct": 14
     },
     {
       "name": "Released by Court",
-      "count": 144,
-      "pct": 10.3
+      "count": 145,
+      "pct": 10.4
     },
     {
       "name": "Appearance Bond",
@@ -546,7 +546,7 @@
         "count": 16
       }
     ],
-    "currentMedianDaysHeld": 27.9,
+    "currentMedianDaysHeld": 28,
     "currentLongestDaysHeld": 821
   },
   "bond": {

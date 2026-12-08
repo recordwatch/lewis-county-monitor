@@ -13,9 +13,9 @@
         "arrestingAgency": "CENT",
         "court": "SUP",
         "billingAgency": "LCSC",
-        "bondType": "No Bail",
+        "bondType": "Released by Court",
         "bondAmount": null,
-        "warrantNumber": "W"
+        "warrantNumber": "PINV"
       },
       {
         "description": "ASSAULT 4TH DEGREE/DV",
