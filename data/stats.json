@@ -1,11 +1,11 @@
 {
-  "generatedAt": "2026-12-07T23:17:15",
+  "generatedAt": "2026-12-07T23:32:16",
   "monitoringSince": "2026-10-10T15:40:09",
   "totals": {
     "bookingsTracked": 693,
     "bookingsObserved": 544,
-    "releasesObserved": 544,
-    "inCustody": 149,
+    "releasesObserved": 546,
+    "inCustody": 147,
     "uniquePeople": 635
   },
   "bookingsByDay": [
@@ -395,8 +395,8 @@
   "releasedTo": [
     {
       "name": "SELF",
-      "count": 423,
-      "pct": 78.9
+      "count": 425,
+      "pct": 79
     },
     {
       "name": "DOC",
@@ -406,7 +406,7 @@
     {
       "name": "FRIENDSHIP DIVERSON",
       "count": 11,
-      "pct": 2.1
+      "pct": 2
     },
     {
       "name": "ABHS",
@@ -517,9 +517,9 @@
     }
   ],
   "stay": {
-    "releasedCount": 544,
+    "releasedCount": 546,
     "medianDays": 2.2,
-    "meanDays": 13.6,
+    "meanDays": 13.7,
     "buckets": [
       {
         "label": "< 1 day",
@@ -539,22 +539,22 @@
       },
       {
         "label": "1–3 months",
-        "count": 50
+        "count": 52
       },
       {
         "label": "3+ months",
         "count": 16
       }
     ],
-    "currentMedianDaysHeld": 27.5,
+    "currentMedianDaysHeld": 27.2,
     "currentLongestDaysHeld": 821.3
   },
   "bond": {
-    "withBond": 104,
-    "noBond": 45,
+    "withBond": 103,
+    "noBond": 44,
     "medianBond": 25000,
     "maxBond": 3000000,
-    "totalBond": 19270600
+    "totalBond": 19269600
   },
   "chargesPerBooking": 2
 }
