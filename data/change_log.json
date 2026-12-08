@@ -1,5 +1,53 @@
 [
   {
+    "id": "272545-20261207215300",
+    "inmateNumber": "272545",
+    "name": "GARIBAY, JOSE EFRAIN",
+    "bookedAt": "2026-12-07T21:53:00",
+    "arrestingAgency": "CENT",
+    "bondTotal": null,
+    "charges": [
+      {
+        "description": "DWLS 2ND DEGREE",
+        "arrestDate": "2026-12-07T21:53:00",
+        "arrestingAgency": "CENT",
+        "court": null,
+        "billingAgency": null,
+        "bondType": null,
+        "bondAmount": null,
+        "warrantNumber": null
+      }
+    ],
+    "status": "in_custody",
+    "firstSeen": "2026-12-07T22:17:16",
+    "releasedAt": null,
+    "baseline": false
+  },
+  {
+    "id": "409505-20261207164500",
+    "inmateNumber": "409505",
+    "name": "HUMPHREY, MEGAN NICOLE",
+    "bookedAt": "2026-12-07T16:45:00",
+    "arrestingAgency": "JAIL",
+    "bondTotal": null,
+    "charges": [
+      {
+        "description": "CONSP TO VUCSA/FTA",
+        "arrestDate": "2026-12-07T16:45:00",
+        "arrestingAgency": "JAIL",
+        "court": "SUP",
+        "billingAgency": "LCSC",
+        "bondType": "No Bail",
+        "bondAmount": null,
+        "warrantNumber": "2610045321"
+      }
+    ],
+    "status": "in_custody",
+    "firstSeen": "2026-12-07T22:17:16",
+    "releasedAt": null,
+    "baseline": false
+  },
+  {
     "id": "310261-20261207164400",
     "inmateNumber": "310261",
     "name": "DENTREMONT, LUKE ANTHONY",
