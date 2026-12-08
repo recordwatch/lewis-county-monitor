@@ -2598,12 +2598,12 @@
         "warrantNumber": "2A0455779"
       }
     ],
-    "status": "in_custody",
+    "status": "released",
     "firstSeen": "2026-11-29T15:32:15",
-    "releasedAt": null,
+    "releasedAt": "2026-12-08T10:31:30",
     "baseline": false,
-    "releasedTo": null,
-    "releaseSource": null
+    "releasedTo": "SELF",
+    "releaseSource": "official"
   },
   {
     "id": "279568-20261129130000",
