@@ -1,5 +1,39 @@
 [
   {
+    "id": "53617-20261208080600",
+    "inmateNumber": "53617",
+    "name": "STILLER, APRIL MARIE",
+    "bookedAt": "2026-12-08T08:06:00",
+    "arrestingAgency": "CENT",
+    "bondTotal": 1500,
+    "charges": [
+      {
+        "description": "RESISTING ARREST",
+        "arrestDate": "2026-12-08T08:06:00",
+        "arrestingAgency": "CENT",
+        "court": "CNM",
+        "billingAgency": "CENT",
+        "bondType": "Cash or Bond",
+        "bondAmount": 500,
+        "warrantNumber": "6A0308866"
+      },
+      {
+        "description": "CRIM TRESPASS 1ST",
+        "arrestDate": "2026-12-08T08:06:00",
+        "arrestingAgency": "CENT",
+        "court": "CNM",
+        "billingAgency": "CENT",
+        "bondType": "Cash or Bond",
+        "bondAmount": 1000,
+        "warrantNumber": "6A0308866"
+      }
+    ],
+    "status": "in_custody",
+    "firstSeen": "2026-12-08T12:17:15",
+    "releasedAt": null,
+    "baseline": false
+  },
+  {
     "id": "258533-20261208051600",
     "inmateNumber": "258533",
     "name": "SMITH, MEGAN ROSE LOUISE",
@@ -413,7 +447,7 @@
     "name": "TIKKA, CLAYTON JOHN",
     "bookedAt": "2026-12-06T09:11:00",
     "arrestingAgency": "LCSO",
-    "bondTotal": 32500,
+    "bondTotal": 30000,
     "charges": [
       {
         "description": "RESIDENTIAL BURGLARY",
@@ -441,8 +475,8 @@
         "arrestingAgency": "LCSO",
         "court": "LCD",
         "billingAgency": "LC",
-        "bondType": "Cash or Bond",
-        "bondAmount": 2500,
+        "bondType": "Dismissed",
+        "bondAmount": null,
         "warrantNumber": "6A0447131"
       }
     ],
@@ -3763,7 +3797,7 @@
     "name": "DURHAM, TREVOR KEITH",
     "bookedAt": "2026-11-25T10:40:00",
     "arrestingAgency": "JAIL",
-    "bondTotal": null,
+    "bondTotal": 25000,
     "charges": [
       {
         "description": "MAL MISCH 2ND/risk of pub service interu",
@@ -3771,8 +3805,8 @@
         "arrestingAgency": "JAIL",
         "court": "SUP",
         "billingAgency": "LCSC",
-        "bondType": "No Bail",
-        "bondAmount": null,
+        "bondType": "Cash or Bond",
+        "bondAmount": 25000,
         "warrantNumber": "2610018021"
       }
     ],
