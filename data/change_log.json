@@ -18,12 +18,12 @@
         "warrantNumber": "6A0446686"
       }
     ],
-    "status": "in_custody",
+    "status": "released",
     "firstSeen": "2026-12-07T22:17:16",
-    "releasedAt": null,
+    "releasedAt": "2026-12-07T23:21:19",
     "baseline": false,
-    "releasedTo": null,
-    "releaseSource": null
+    "releasedTo": "SELF",
+    "releaseSource": "official"
   },
   {
     "id": "409505-20261207164500",
