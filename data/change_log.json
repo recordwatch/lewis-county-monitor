@@ -201,7 +201,7 @@
     "name": "YARBROUGH-HALL, AVANTI M",
     "bookedAt": "2026-12-06T19:50:00",
     "arrestingAgency": "NAPA",
-    "bondTotal": null,
+    "bondTotal": 15000,
     "charges": [
       {
         "description": "ASSAULT 2(Strangulation)",
@@ -209,8 +209,8 @@
         "arrestingAgency": "NAPA",
         "court": "SUP",
         "billingAgency": "LCSC",
-        "bondType": "No Bail",
-        "bondAmount": null,
+        "bondType": "Cash or Bond",
+        "bondAmount": 15000,
         "warrantNumber": "2610063821"
       }
     ],
@@ -299,7 +299,7 @@
     "name": "TIKKA, CLAYTON JOHN",
     "bookedAt": "2026-12-06T09:11:00",
     "arrestingAgency": "LCSO",
-    "bondTotal": 2500,
+    "bondTotal": 32500,
     "charges": [
       {
         "description": "RESIDENTIAL BURGLARY",
@@ -307,8 +307,8 @@
         "arrestingAgency": "LCSO",
         "court": "SUP",
         "billingAgency": "LCSC",
-        "bondType": "No Bail",
-        "bondAmount": null,
+        "bondType": "Cash or Bond",
+        "bondAmount": 30000,
         "warrantNumber": "2610063721"
       },
       {
@@ -521,7 +521,7 @@
     "name": "REID, KEVIN PAUL",
     "bookedAt": "2026-12-05T12:15:00",
     "arrestingAgency": "CENT",
-    "bondTotal": 5000,
+    "bondTotal": 25000,
     "charges": [
       {
         "description": "MAL MISCH 2ND/risk of pub service interu",
@@ -530,7 +530,7 @@
         "court": "SUP",
         "billingAgency": "LCSC",
         "bondType": "Cash or Bond",
-        "bondAmount": 5000,
+        "bondAmount": 25000,
         "warrantNumber": "2610063621"
       }
     ],
