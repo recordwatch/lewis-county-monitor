@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-07T22:17:16",
+  "generatedAt": "2026-12-07T22:32:19",
   "monitoringSince": "2026-10-10T15:40:09",
   "totals": {
     "bookingsTracked": 693,
@@ -339,8 +339,8 @@
     },
     {
       "name": "CNM",
-      "count": 184,
-      "pct": 13.2,
+      "count": 185,
+      "pct": 13.3,
       "label": "Centralia Municipal Court"
     },
     {
@@ -457,13 +457,13 @@
   "bondTypes": [
     {
       "name": "Cash or Bond",
-      "count": 406,
-      "pct": 29
+      "count": 407,
+      "pct": 29.1
     },
     {
       "name": "Included",
       "count": 258,
-      "pct": 18.5
+      "pct": 18.4
     },
     {
       "name": "Serving Time",
@@ -547,14 +547,14 @@
       }
     ],
     "currentMedianDaysHeld": 27.4,
-    "currentLongestDaysHeld": 821.2
+    "currentLongestDaysHeld": 821.3
   },
   "bond": {
-    "withBond": 103,
-    "noBond": 46,
+    "withBond": 104,
+    "noBond": 45,
     "medianBond": 25000,
     "maxBond": 3000000,
-    "totalBond": 19269600
+    "totalBond": 19270600
   },
   "chargesPerBooking": 2
 }

@@ -5,23 +5,25 @@
     "name": "GARIBAY, JOSE EFRAIN",
     "bookedAt": "2026-12-07T21:53:00",
     "arrestingAgency": "CENT",
-    "bondTotal": null,
+    "bondTotal": 1000,
     "charges": [
       {
         "description": "DWLS 2ND DEGREE",
         "arrestDate": "2026-12-07T21:53:00",
         "arrestingAgency": "CENT",
-        "court": null,
-        "billingAgency": null,
-        "bondType": null,
-        "bondAmount": null,
-        "warrantNumber": null
+        "court": "CNM",
+        "billingAgency": "CENT",
+        "bondType": "Cash or Bond",
+        "bondAmount": 1000,
+        "warrantNumber": "6A0446686"
       }
     ],
     "status": "in_custody",
     "firstSeen": "2026-12-07T22:17:16",
     "releasedAt": null,
-    "baseline": false
+    "baseline": false,
+    "releasedTo": null,
+    "releaseSource": null
   },
   {
     "id": "409505-20261207164500",
@@ -45,7 +47,9 @@
     "status": "in_custody",
     "firstSeen": "2026-12-07T22:17:16",
     "releasedAt": null,
-    "baseline": false
+    "baseline": false,
+    "releasedTo": null,
+    "releaseSource": null
   },
   {
     "id": "310261-20261207164400",
