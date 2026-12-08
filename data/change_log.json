@@ -1602,12 +1602,12 @@
         "warrantNumber": "6A0252677"
       }
     ],
-    "status": "in_custody",
+    "status": "released",
     "firstSeen": "2026-12-03T00:17:16",
-    "releasedAt": null,
+    "releasedAt": "2026-12-08T15:00:00",
     "baseline": false,
-    "releasedTo": null,
-    "releaseSource": null
+    "releasedTo": "SELF",
+    "releaseSource": "official"
   },
   {
     "id": "267769-20261202141400",
