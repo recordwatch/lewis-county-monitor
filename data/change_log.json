@@ -410,12 +410,12 @@
         "warrantNumber": "261065591"
       }
     ],
-    "status": "in_custody",
+    "status": "released",
     "firstSeen": "2026-12-07T08:49:17",
-    "releasedAt": null,
+    "releasedAt": "2026-12-09T08:00:00",
     "baseline": false,
-    "releasedTo": null,
-    "releaseSource": null
+    "releasedTo": "SELF",
+    "releaseSource": "official"
   },
   {
     "id": "380580-20261207044300",
