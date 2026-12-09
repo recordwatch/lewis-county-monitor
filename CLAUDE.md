@@ -17,13 +17,15 @@
 ## Pending verification
 Built and merged but not yet seen in production. Remove an item once it's
 confirmed, noting the date and evidence.
-1. **Upgraded-split repair** (`repairUpgradedSplits()`, merged 2026-12-09):
-   the first run after the merge should log 6 `REPAIRED` lines and go from
-   702 rows to 696 plus that run's new bookings; the run after it should log
-   none.
-2. **Reappearance** (added 2026-12-09): the first real `REAPPEARED` line in a
+1. **Reappearance** (added 2026-12-09): the first real `REAPPEARED` line in a
    run log. Check that booking keeps its earlier release in
    `releaseReversals` and has no duplicate record.
+
+**Verified:**
+- 2026-12-09: Upgraded-split repair (`repairUpgradedSplits()`, PR #4). First
+  run after the merge (run 48378404927, 18:49 UTC) logged 6 `REPAIRED` lines
+  and went from 702 rows to 696 (no new bookings that run), 142 in custody.
+  The next run (48378492391) logged none.
 
 ## What it is
 A public jail roster monitor for Lewis County, WA, built from the same
