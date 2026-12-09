@@ -16133,7 +16133,7 @@
         "arrestingAgency": "LCSO",
         "court": "SUP",
         "billingAgency": "LCSC",
-        "bondType": "Included",
+        "bondType": "Dismissed",
         "bondAmount": null,
         "warrantNumber": "2610055921"
       },
@@ -16173,8 +16173,8 @@
         "arrestingAgency": "LCSO",
         "court": "SUP",
         "billingAgency": "LCSC",
-        "bondType": "Cash or Bond",
-        "bondAmount": 500000,
+        "bondType": "Transferred to Prison",
+        "bondAmount": null,
         "warrantNumber": "2610055921"
       },
       {
@@ -16183,7 +16183,7 @@
         "arrestingAgency": "LCSO",
         "court": "SUP",
         "billingAgency": "LCSC",
-        "bondType": "Included",
+        "bondType": "Transferred to Prison",
         "bondAmount": null,
         "warrantNumber": "2610055921"
       },
@@ -16193,7 +16193,7 @@
         "arrestingAgency": "LCSO",
         "court": "SUP",
         "billingAgency": "LCSC",
-        "bondType": "Included",
+        "bondType": "Transferred to Prison",
         "bondAmount": null,
         "warrantNumber": "2610055921"
       },
@@ -16203,7 +16203,7 @@
         "arrestingAgency": "LCSO",
         "court": "SUP",
         "billingAgency": "LCSC",
-        "bondType": "Included",
+        "bondType": "Transferred to Prison",
         "bondAmount": null,
         "warrantNumber": "2610055921"
       }
@@ -19633,7 +19633,7 @@
     "name": "NAHINU, PUNIKAILANI K",
     "bookedAt": "2026-10-05T11:11:00",
     "arrestingAgency": "LCSO",
-    "bondTotal": 260000,
+    "bondTotal": 255000,
     "charges": [
       {
         "description": "SEX-FAIL TO REG AS SEX OFFENDER <2 prior",
@@ -19641,8 +19641,8 @@
         "arrestingAgency": "LCSO",
         "court": "SUP",
         "billingAgency": "LCSC",
-        "bondType": "Cash or Bond",
-        "bondAmount": 5000,
+        "bondType": "Released by Court",
+        "bondAmount": null,
         "warrantNumber": "2610054121"
       },
       {
