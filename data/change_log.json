@@ -96,7 +96,7 @@
         "court": "WLM",
         "billingAgency": "TOL",
         "bondType": "Cash or Bond",
-        "bondAmount": 500,
+        "bondAmount": null,
         "warrantNumber": "6A0448744"
       },
       {
@@ -106,7 +106,7 @@
         "court": "WLM",
         "billingAgency": "TOL",
         "bondType": "Cash or Bond",
-        "bondAmount": 1000,
+        "bondAmount": null,
         "warrantNumber": "6A0448744"
       }
     ],
