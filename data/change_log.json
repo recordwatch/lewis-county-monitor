@@ -1798,12 +1798,12 @@
         "warrantNumber": "447961 12/02"
       }
     ],
-    "status": "in_custody",
+    "status": "released",
     "firstSeen": "2026-12-02T22:49:17",
-    "releasedAt": null,
+    "releasedAt": "2026-12-09T08:30:00",
     "baseline": false,
-    "releasedTo": null,
-    "releaseSource": null
+    "releasedTo": "DOC TRANSFER",
+    "releaseSource": "official"
   },
   {
     "id": "325122-20261202140000",
@@ -2302,12 +2302,12 @@
         "warrantNumber": "426050 12012026"
       }
     ],
-    "status": "in_custody",
+    "status": "released",
     "firstSeen": "2026-12-01T14:17:17",
-    "releasedAt": null,
+    "releasedAt": "2026-12-09T08:30:00",
     "baseline": false,
-    "releasedTo": null,
-    "releaseSource": null
+    "releasedTo": "DOC TRANSFER",
+    "releaseSource": "official"
   },
   {
     "id": "367853-20261201234300",
@@ -3712,12 +3712,12 @@
         "warrantNumber": "6A0385217"
       }
     ],
-    "status": "in_custody",
+    "status": "released",
     "firstSeen": "2026-11-26T14:30:21",
-    "releasedAt": null,
+    "releasedAt": "2026-12-09T08:30:00",
     "baseline": false,
-    "releasedTo": null,
-    "releaseSource": null
+    "releasedTo": "DOC TRANSFER",
+    "releaseSource": "official"
   },
   {
     "id": "145690-20261126090700",
