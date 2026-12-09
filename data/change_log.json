@@ -1,5 +1,77 @@
 [
   {
+    "id": "424111-20261209085200",
+    "inmateNumber": "424111",
+    "name": "HOWARD, ZYAIR HIARIO",
+    "bookedAt": "2026-12-09T08:52:00",
+    "arrestingAgency": "CHEH",
+    "bondTotal": null,
+    "charges": [
+      {
+        "description": "DUI",
+        "arrestDate": "2026-12-09T08:52:00",
+        "arrestingAgency": "CHEH",
+        "court": "LCD",
+        "billingAgency": "LC",
+        "bondType": "No Bail",
+        "bondAmount": null,
+        "warrantNumber": "6A0442361"
+      }
+    ],
+    "status": "in_custody",
+    "firstSeen": "2026-12-09T09:17:15",
+    "releasedAt": null,
+    "baseline": false,
+    "releasedTo": null,
+    "releaseSource": null
+  },
+  {
+    "id": "332471-20261209084700",
+    "inmateNumber": "332471",
+    "name": "DUFFIN, ASHLEY NICOLE",
+    "bookedAt": "2026-12-09T08:47:00",
+    "arrestingAgency": "WASH",
+    "bondTotal": 2500,
+    "charges": [
+      {
+        "description": "HIT AND RUN/ATTENDED VEHICLE",
+        "arrestDate": "2026-12-09T08:47:00",
+        "arrestingAgency": "WASH",
+        "court": "LCD",
+        "billingAgency": "WSP",
+        "bondType": "Cash or Bond",
+        "bondAmount": 1000,
+        "warrantNumber": "T01034739"
+      },
+      {
+        "description": "Drive w/o req ignition intrlck",
+        "arrestDate": "2026-12-09T08:47:00",
+        "arrestingAgency": "WASH",
+        "court": "LCD",
+        "billingAgency": "WSP",
+        "bondType": "Cash or Bond",
+        "bondAmount": 1000,
+        "warrantNumber": "T01034739"
+      },
+      {
+        "description": "DWLS 3RD DEGREE",
+        "arrestDate": "2026-12-09T08:47:00",
+        "arrestingAgency": "WASH",
+        "court": "LCD",
+        "billingAgency": "WSP",
+        "bondType": "Cash or Bond",
+        "bondAmount": 500,
+        "warrantNumber": "T01034739"
+      }
+    ],
+    "status": "in_custody",
+    "firstSeen": "2026-12-09T10:17:20",
+    "releasedAt": null,
+    "baseline": false,
+    "releasedTo": null,
+    "releaseSource": null
+  },
+  {
     "id": "415774-20261208194400",
     "inmateNumber": "415774",
     "name": "NAPLE, THOMAS MATTHEW",
@@ -198,12 +270,12 @@
         "warrantNumber": "6A0308866"
       }
     ],
-    "status": "in_custody",
+    "status": "released",
     "firstSeen": "2026-12-08T12:17:15",
-    "releasedAt": null,
+    "releasedAt": "2026-12-09T11:00:00",
     "baseline": false,
-    "releasedTo": null,
-    "releaseSource": null
+    "releasedTo": "SELF",
+    "releaseSource": "official"
   },
   {
     "id": "258533-20261208051600",
@@ -410,12 +482,12 @@
         "warrantNumber": "261065591"
       }
     ],
-    "status": "in_custody",
+    "status": "released",
     "firstSeen": "2026-12-07T08:49:17",
-    "releasedAt": null,
+    "releasedAt": "2026-12-09T08:00:00",
     "baseline": false,
-    "releasedTo": null,
-    "releaseSource": null
+    "releasedTo": "SELF",
+    "releaseSource": "official"
   },
   {
     "id": "380580-20261207044300",
@@ -1798,12 +1870,12 @@
         "warrantNumber": "447961 12/02"
       }
     ],
-    "status": "in_custody",
+    "status": "released",
     "firstSeen": "2026-12-02T22:49:17",
-    "releasedAt": null,
+    "releasedAt": "2026-12-09T08:30:00",
     "baseline": false,
-    "releasedTo": null,
-    "releaseSource": null
+    "releasedTo": "DOC TRANSFER",
+    "releaseSource": "official"
   },
   {
     "id": "325122-20261202140000",
@@ -2302,12 +2374,12 @@
         "warrantNumber": "426050 12012026"
       }
     ],
-    "status": "in_custody",
+    "status": "released",
     "firstSeen": "2026-12-01T14:17:17",
-    "releasedAt": null,
+    "releasedAt": "2026-12-09T08:30:00",
     "baseline": false,
-    "releasedTo": null,
-    "releaseSource": null
+    "releasedTo": "DOC TRANSFER",
+    "releaseSource": "official"
   },
   {
     "id": "367853-20261201234300",
@@ -3712,12 +3784,12 @@
         "warrantNumber": "6A0385217"
       }
     ],
-    "status": "in_custody",
+    "status": "released",
     "firstSeen": "2026-11-26T14:30:21",
-    "releasedAt": null,
+    "releasedAt": "2026-12-09T08:30:00",
     "baseline": false,
-    "releasedTo": null,
-    "releaseSource": null
+    "releasedTo": "DOC TRANSFER",
+    "releaseSource": "official"
   },
   {
     "id": "145690-20261126090700",
@@ -3894,12 +3966,12 @@
         "warrantNumber": "2610061821"
       }
     ],
-    "status": "in_custody",
+    "status": "released",
     "firstSeen": "2026-11-25T21:17:21",
-    "releasedAt": null,
+    "releasedAt": "2026-12-09T09:00:00",
     "baseline": false,
-    "releasedTo": null,
-    "releaseSource": null
+    "releasedTo": "MULTONOMAH COUNTY",
+    "releaseSource": "official"
   },
   {
     "id": "351723-20261125110100",

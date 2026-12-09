@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-09T03:49:16",
+  "generatedAt": "2026-12-09T10:32:16",
   "monitoringSince": "2026-10-10T15:40:09",
   "totals": {
-    "bookingsTracked": 700,
-    "bookingsObserved": 551,
-    "releasesObserved": 554,
-    "inCustody": 146,
-    "uniquePeople": 640
+    "bookingsTracked": 702,
+    "bookingsObserved": 553,
+    "releasesObserved": 560,
+    "inCustody": 142,
+    "uniquePeople": 642
   },
   "bookingsByDay": [
     {
@@ -156,20 +156,20 @@
     },
     {
       "date": "2026-12-09",
-      "booked": 0,
-      "released": 1
+      "booked": 2,
+      "released": 7
     }
   ],
   "topCharges": [
     {
       "name": "DUI",
-      "count": 113,
-      "pct": 7.9
+      "count": 114,
+      "pct": 8
     },
     {
       "name": "DWLS 3RD DEGREE",
-      "count": 80,
-      "pct": 5.6
+      "count": 81,
+      "pct": 5.7
     },
     {
       "name": "OTHER AGENCY HOLD",
@@ -188,7 +188,7 @@
     },
     {
       "name": "Drive w/o req ignition intrlck",
-      "count": 41,
+      "count": 42,
       "pct": 2.9
     },
     {
@@ -266,7 +266,7 @@
     {
       "name": "LCSO",
       "count": 177,
-      "pct": 25.3,
+      "pct": 25.2,
       "label": "Lewis County Sheriff's Office"
     },
     {
@@ -278,19 +278,19 @@
     {
       "name": "CENT",
       "count": 155,
-      "pct": 22.2,
+      "pct": 22.1,
       "label": "Centralia Police"
     },
     {
       "name": "WASH",
-      "count": 86,
-      "pct": 12.3,
+      "count": 87,
+      "pct": 12.4,
       "label": "Washington State Patrol"
     },
     {
       "name": "CHEH",
-      "count": 77,
-      "pct": 11,
+      "count": 78,
+      "pct": 11.1,
       "label": "Chehalis Police"
     },
     {
@@ -328,13 +328,13 @@
     {
       "name": "SUP",
       "count": 515,
-      "pct": 36.7,
+      "pct": 36.6,
       "label": "Lewis County Superior Court"
     },
     {
       "name": "LCD",
-      "count": 477,
-      "pct": 34,
+      "count": 481,
+      "pct": 34.2,
       "label": "Lewis County District Court"
     },
     {
@@ -395,13 +395,13 @@
   "releasedTo": [
     {
       "name": "SELF",
-      "count": 433,
-      "pct": 79.3
+      "count": 435,
+      "pct": 78.8
     },
     {
       "name": "DOC",
       "count": 14,
-      "pct": 2.6
+      "pct": 2.5
     },
     {
       "name": "FRIENDSHIP DIVERSON",
@@ -416,7 +416,7 @@
     {
       "name": "WCC",
       "count": 8,
-      "pct": 1.5
+      "pct": 1.4
     },
     {
       "name": "CHAIN TO PRISON",
@@ -434,6 +434,11 @@
       "pct": 0.7
     },
     {
+      "name": "DOC TRANSFER",
+      "count": 3,
+      "pct": 0.5
+    },
+    {
       "name": "THURSTON COUNTY JAIL",
       "count": 3,
       "pct": 0.5
@@ -447,18 +452,13 @@
       "name": "RELAY NORTH",
       "count": 2,
       "pct": 0.4
-    },
-    {
-      "name": "CSO, TRIBAL XFER",
-      "count": 2,
-      "pct": 0.4
     }
   ],
   "bondTypes": [
     {
       "name": "Cash or Bond",
-      "count": 414,
-      "pct": 29.3
+      "count": 417,
+      "pct": 29.4
     },
     {
       "name": "Included",
@@ -472,7 +472,7 @@
     },
     {
       "name": "No Bail",
-      "count": 195,
+      "count": 196,
       "pct": 13.8
     },
     {
@@ -517,8 +517,8 @@
     }
   ],
   "stay": {
-    "releasedCount": 554,
-    "medianDays": 2.2,
+    "releasedCount": 560,
+    "medianDays": 2.3,
     "meanDays": 13.6,
     "buckets": [
       {
@@ -527,15 +527,15 @@
       },
       {
         "label": "1–3 days",
-        "count": 174
+        "count": 176
       },
       {
         "label": "3–7 days",
-        "count": 66
+        "count": 67
       },
       {
         "label": "1–4 weeks",
-        "count": 98
+        "count": 101
       },
       {
         "label": "1–3 months",
@@ -546,15 +546,15 @@
         "count": 16
       }
     ],
-    "currentMedianDaysHeld": 27.9,
-    "currentLongestDaysHeld": 822.5
+    "currentMedianDaysHeld": 29.3,
+    "currentLongestDaysHeld": 822.8
   },
   "bond": {
-    "withBond": 104,
-    "noBond": 42,
-    "medianBond": 27500,
+    "withBond": 102,
+    "noBond": 40,
+    "medianBond": 32500,
     "maxBond": 3000000,
-    "totalBond": 19117500
+    "totalBond": 19108350
   },
   "chargesPerBooking": 2
 }

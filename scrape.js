@@ -6,7 +6,7 @@ import { nowLocalIso } from './utils.js';
 import { buildStats } from './stats.js';
 
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
-// DATA_DIR exists so tests can run against a throwaway folder.
+// DATA_DIR lets tests run the real scraper against a throwaway folder.
 const STORAGE_DIR = process.env.DATA_DIR || path.join(__dirname, 'data');
 fs.mkdirSync(STORAGE_DIR, { recursive: true });
 
@@ -14,10 +14,19 @@ const LOG_FILE    = path.join(STORAGE_DIR, 'change_log.json');
 const STATS_FILE  = path.join(STORAGE_DIR, 'stats.json');
 const STATUS_FILE = path.join(STORAGE_DIR, 'status.json');
 
-// If the roster suddenly shrinks below this fraction of who we think is in
-// custody, assume the page is broken/partial rather than mass release, and
-// don't mark anyone released this run.
-const MIN_ROSTER_RATIO = 0.5;
+// If more than this fraction of the people in custody last run (and more
+// than MAX_DROP_PEOPLE people) are missing from the roster by inmate number,
+// assume the page is broken or partial rather than a mass release, and stop
+// before marking anyone released. Counting missing numbers, not the head
+// count, also catches a page whose columns shifted under an unchanged header
+// (every number turns to junk) and junk "new" rows hiding real losses.
+// Backtest 2026-10-10..12-09, 4,470 runs: at most 7 of 155 people (4.5%)
+// left between two runs, so 10% never trips on a normal day. Was a 50% head
+// count drop (only above 20 people) before 2026-12-09. ALLOW_LARGE_DROP=1
+// lets one run through when it's real (workflow_dispatch input
+// allow_large_drop). Same limits as Clark, which counts heads.
+const MAX_DROP_RATIO = 0.10;
+const MAX_DROP_PEOPLE = 5;
 
 function readJSON(file, fallback) {
   try {
@@ -161,10 +170,15 @@ async function run() {
   // duplicate booking (9 times between 2026-10-16 and 2026-12-06).
   const inCustodyByNumber = new Map(wasInCustody.map(e => [e.inmateNumber, e]));
 
-  if (inmates.length === 0 || (wasInCustody.length > 20 && inmates.length < wasInCustody.length * MIN_ROSTER_RATIO)) {
-    console.error(`Got ${inmates.length} inmates (expected ~${wasInCustody.length}) — skipping diff to avoid false releases.`);
+  const listedNumbers = new Set(inmates.map(i => i.inmateNumber));
+  const missing = wasInCustody.filter(e => !listedNumbers.has(e.inmateNumber)).length;
+  const bigDrop = missing > MAX_DROP_PEOPLE && missing > wasInCustody.length * MAX_DROP_RATIO;
+  if (inmates.length === 0 || (bigDrop && process.env.ALLOW_LARGE_DROP !== '1')) {
+    console.error(`Got ${inmates.length} inmates; ${missing} of the ${wasInCustody.length} in custody last run are missing — skipping diff to avoid false releases.` +
+      (inmates.length ? ' If this is real, run the workflow by hand with allow_large_drop.' : ''));
     process.exit(1);
   }
+  if (bigDrop) console.log(`  ALLOW_LARGE_DROP: accepting ${missing} of ${wasInCustody.length} missing (${inmates.length} listed).`);
 
   const currentIds = new Set();
   let newCount = 0;

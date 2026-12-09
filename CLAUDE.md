@@ -59,8 +59,23 @@ releases, and serves a static site.
   `stats.js` and `frontend/src/format.js`; unknown codes show as-is.
 - Entries present on the very first scrape have `baseline: true`.
 - Timestamps are Pacific local, `YYYY-MM-DDTHH:MM:SS`, so they sort as strings.
-- Safety: if the roster comes back empty or < 50% of the previous in-custody
-  count, the run exits non-zero without marking anyone released.
+- Safety: if the roster comes back empty, or more than 10% **and** more than
+  5 of the people in custody last run are missing from it by inmate number,
+  the run exits non-zero without marking anyone released (was a 50% head
+  count drop until 2026-12-09; backtest of 4,470 runs 2026-10-10..12-09: at
+  most 7 of 155 people, 4.5%, left between two runs). Counting missing
+  numbers also catches shifted columns under an unchanged header and junk
+  new rows that hide losses. For a real large drop, run the workflow by hand
+  with `allow_large_drop` checked (`ALLOW_LARGE_DROP=1`). An empty roster is
+  never accepted.
+- Column headers are checked before any table is read (`ROSTER_HEADERS`,
+  `CHARGE_HEADERS`, `RELEASE_HEADERS` in `scrapers/lewis.js`, added
+  2026-12-09), because columns are read by position. A changed roster header
+  fails the run with nothing written. A changed charge sub-table header logs
+  the error and keeps the charges we have. A changed releases header logs it
+  and release times fall back to `observed` (retried for two days).
+- Tests: `npm test` (parser header checks, and end-to-end runs of
+  `scrape.js` against built pages in a throwaway `DATA_DIR`).
 
 ## Scheduling (important)
 - GitHub's own `schedule:` cron is unreliable for small repos — Kitsap's

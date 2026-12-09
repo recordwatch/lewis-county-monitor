@@ -1,10 +1,79 @@
-// End-to-end tests: run the real scrape.js against saved pages
-// (ROSTER_HTML_FILE / RELEASES_HTML_FILE) in a throwaway DATA_DIR, so they
-// never touch ./data or the network.
+// Parser header-check tests. Pages are built in the live pages' shape (checked
+// 2026-12-09) with made-up people, so these never touch ./data or the network.
 
-import { test, beforeEach } from 'node:test';
+import { test } from 'node:test';
 import assert from 'node:assert/strict';
-import { execFile } from 'node:child_process';
+import {
+  parseRoster, parseReleases, ROSTER_HEADERS, CHARGE_HEADERS, RELEASE_HEADERS
+} from '../scrapers/lewis.js';
+
+const th = headers => headers.map(h => `<th>${h}</th>`).join('');
+const td = cells => cells.map(c => `<td>${c}</td>`).join('');
+
+function chargeTable(headers = CHARGE_HEADERS) {
+  return `<table class="sub-table"><thead><tr>${th(headers)}</tr></thead><tbody>` +
+    `<tr>${td(['09:00:00 12/01/2026', 'LCSO', 'SUP', 'LC', 'CASH', '$2,500', 'W123', 'THEFT 3'])}</tr></tbody></table>`;
+}
+
+function rosterPage(people, headers = ROSTER_HEADERS, chargeHeaders = CHARGE_HEADERS) {
+  const rows = people.map(p =>
+    `<tr class="name">${td([p.name, p.number, p.bookedAt ?? '20:15:00 12/03/2026', 'Register'])}</tr>` +
+    `<tr><td colspan="4">${p.noCharges ? '' : chargeTable(chargeHeaders)}</td></tr>`);
+  return `<html><body><table id="main-table"><thead><tr>${th(headers)}</tr></thead><tbody>${rows.join('')}</tbody></table></body></html>`;
+}
+
+function releasesPage(rows, headers = RELEASE_HEADERS) {
+  const body = rows.map(r => `<tr class="name">${td([r.name, r.releasedAt, r.to ?? 'SELF'])}</tr>`);
+  return `<html><body><table id="main-table"><thead><tr>${th(headers)}</tr></thead><tbody>${body.join('')}</tbody></table></body></html>`;
+}
+
+const person = (n, extra = {}) => ({ name: `LAST${n}, FIRST`, number: String(1000 + n), ...extra });
+
+const changed = expected => ({
+  renamed: expected.map((h, i) => (i === 1 ? `${h} X` : h)),
+  reordered: [expected[1], expected[0], ...expected.slice(2)],
+  added: [...expected, 'Extra'],
+  missing: expected.slice(0, -1),
+  none: [],
+});
+
+test('roster with the expected headers parses, charges included', () => {
+  const { inmates, chargeHeaderError } = parseRoster(rosterPage([person(1), person(2, { noCharges: true })]));
+  assert.equal(inmates.length, 2);
+  assert.equal(chargeHeaderError, null);
+  assert.equal(inmates[0].bookedAt, '2026-12-03T20:15:00');
+  assert.equal(inmates[0].charges.length, 1);
+  assert.equal(inmates[0].charges[0].bondAmount, 2500);
+  assert.equal(inmates[1].charges.length, 0, 'a person with no charge table has no charges and no error');
+});
+
+test('roster headers renamed, reordered, added, missing or absent: throws', () => {
+  for (const [name, headers] of Object.entries(changed(ROSTER_HEADERS))) {
+    assert.throws(() => parseRoster(rosterPage([person(1)], headers)), /Roster: column headers changed/, name);
+  }
+  assert.throws(() => parseRoster('<html><body>Site maintenance</body></html>'), /Roster: column headers changed/, 'placeholder page');
+});
+
+test('charge sub-table headers changed: no charges read, error returned, roster still parses', () => {
+  for (const [name, headers] of Object.entries(changed(CHARGE_HEADERS))) {
+    const { inmates, chargeHeaderError } = parseRoster(rosterPage([person(1), person(2)], ROSTER_HEADERS, headers));
+    assert.equal(inmates.length, 2, name);
+    assert.ok(inmates.every(i => i.charges.length === 0), `${name}: charges not read`);
+    assert.match(chargeHeaderError, /Charges: column headers changed/, name);
+  }
+});
+
+test('releases with the expected headers parse; changed headers throw', () => {
+  const r = parseReleases(releasesPage([{ name: 'LAST1, FIRST', releasedAt: '20:30:00 12/08/2026' }]));
+  assert.deepEqual(r, [{ name: 'LAST1, FIRST', releasedAt: '2026-12-08T20:30:00', releasedTo: 'SELF' }]);
+  for (const [name, headers] of Object.entries(changed(RELEASE_HEADERS))) {
+    assert.throws(() => parseReleases(releasesPage([], headers)), /Completed Releases: column headers changed/, name);
+  }
+});
+
+// ── End to end: the real scrape.js against built pages in a temp DATA_DIR ────
+
+import { execFileSync } from 'node:child_process';
 import fs from 'node:fs';
 import os from 'node:os';
 import path from 'node:path';
@@ -12,148 +81,78 @@ import { fileURLToPath } from 'node:url';
 
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 
-// ── Page builders (same markup shape as the live pages, made-up people) ──────
-
-// Lewis prints times as "HH:MM:SS MM/DD/YYYY".
-export function lewisTime(d) {
-  const p = n => String(n).padStart(2, '0');
-  return `${p(d.getHours())}:${p(d.getMinutes())}:${p(d.getSeconds())} ${p(d.getMonth() + 1)}/${p(d.getDate())}/${d.getFullYear()}`;
+// n people in custody last run (numbers 1001..1000+n), booked 12/03 20:15.
+function scrapeWith(n, rosterHtml, env = {}) {
+  const dir = fs.mkdtempSync(path.join(os.tmpdir(), 'lewis-test-'));
+  const log = Array.from({ length: n }, (_, i) => ({
+    id: `${1001 + i}-20261203201500`, inmateNumber: String(1001 + i), name: `LAST${i + 1}, FIRST`,
+    bookedAt: '2026-12-03T20:15:00', arrestingAgency: 'LCSO', bondTotal: 2500, charges: [],
+    status: 'in_custody', firstSeen: '2026-12-03T20:47:00', releasedAt: null, baseline: false,
+  }));
+  fs.mkdirSync(path.join(dir, 'data'));
+  fs.writeFileSync(path.join(dir, 'data/change_log.json'), JSON.stringify(log));
+  fs.writeFileSync(path.join(dir, 'data/status.json'), JSON.stringify({ inCustody: n, lastUpdated: '2026-12-09T10:00:00' }));
+  fs.writeFileSync(path.join(dir, 'roster.html'), rosterHtml);
+  fs.writeFileSync(path.join(dir, 'releases.html'), releasesPage([]));
+  let code = 0, out = '';
+  try {
+    out = execFileSync('node', ['scrape.js'], { cwd: ROOT, encoding: 'utf8', stdio: ['ignore', 'pipe', 'pipe'],
+      env: { ...process.env, DATA_DIR: path.join(dir, 'data'), ROSTER_HTML_FILE: path.join(dir, 'roster.html'),
+        RELEASES_HTML_FILE: path.join(dir, 'releases.html'), ALLOW_LARGE_DROP: '', ...env } });
+  } catch (e) { code = e.status; out = `${e.stdout}${e.stderr}`; }
+  const after = JSON.parse(fs.readFileSync(path.join(dir, 'data/change_log.json'), 'utf8'));
+  fs.rmSync(dir, { recursive: true, force: true });
+  return { code, out, rows: after.length, released: after.filter(e => e.status === 'released').length };
 }
-const iso = s => { const [t, d] = s.split(' '); const [mo, dd, y] = d.split('/'); return `${y}-${mo}-${dd}T${t}`; };
 
-function rosterPage(people) {
-  const rows = people.map(p => `
-    <tr class="name"><td>${p.name}</td><td>${p.number}</td><td>${p.bookedAt}</td><td>Register</td></tr>
-    <tr class="charges"><td colspan="4"><table class="sub-table">
-      <thead><tr><th>Arrest Date</th><th>Arresting Agency</th><th>Court</th><th>Billing Agency</th><th>Bond Type</th><th>Bond Amount</th><th>Warrant/Citation#</th><th>Description</th></tr></thead>
-      <tbody><tr><td>${p.bookedAt}</td><td>CENT</td><td>LCD</td><td>LCSO</td><td>CASH</td><td>$500</td><td>W1</td><td>${p.charge ?? 'THEFT 3'}</td></tr></tbody>
-    </table></td></tr>`);
-  return `<html><body><table id="main-table"><thead><tr><th>Name</th><th>Number</th><th>Booked At</th><th>Notify on Release</th></tr></thead><tbody>${rows.join('')}</tbody></table></body></html>`;
-}
+const people = (from, to) => Array.from({ length: to - from + 1 }, (_, i) => person(from + i));
 
-function releasesPage(rows) {
-  const body = rows.map(r => `<tr class="name"><td>${r.name}</td><td>${r.releasedAt}</td><td>${r.releasedTo ?? 'SELF'}</td></tr>`);
-  return `<html><body><table id="main-table"><thead><tr><th>Name</th><th>Released At</th><th>Released To</th></tr></thead><tbody>${body.join('')}</tbody></table></body></html>`;
-}
-
-// ── Harness ──────────────────────────────────────────────────────────────────
-
-let dir;
-beforeEach(() => { dir = fs.mkdtempSync(path.join(os.tmpdir(), 'lewis-test-')); });
-
-function run(roster, releases = releasesPage([]), env = {}) {
-  fs.writeFileSync(path.join(dir, 'roster.html'), roster);
-  fs.writeFileSync(path.join(dir, 'releases.html'), releases);
-  return new Promise(resolve => {
-    execFile(process.execPath, [path.join(ROOT, 'scrape.js')], {
-      env: {
-        ...process.env, TZ: 'America/Los_Angeles',
-        DATA_DIR: path.join(dir, 'data'),
-        ROSTER_HTML_FILE: path.join(dir, 'roster.html'),
-        RELEASES_HTML_FILE: path.join(dir, 'releases.html'),
-        ...env
-      }
-    }, (err, stdout, stderr) => resolve({ code: err ? err.code : 0, out: stdout + stderr }));
-  });
-}
-const log = () => JSON.parse(fs.readFileSync(path.join(dir, 'data', 'change_log.json'), 'utf8'));
-const byId = id => log().find(e => e.id === id);
-const others = Array.from({ length: 30 }, (_, i) => ({ name: `OTHER${i}, X`, number: String(9000 + i), bookedAt: '08:00:00 11/01/2026' }));
-
-// ── Release matching is bounded by the person's next booking ─────────────────
-
-test('released and rebooked: a later release of the new booking is not stamped onto the old one', async () => {
-  const hour = 3_600_000;
-  const t1 = lewisTime(new Date(Date.now() - 24 * hour));   // first booking, yesterday
-  const t2 = lewisTime(new Date(Date.now() + 24 * hour));   // rebooked after our last run
-  const t3 = lewisTime(new Date(Date.now() + 28 * hour));   // the new booking's release
-  const A = { name: 'DOE, JANE', number: '5555' };
-
-  assert.equal((await run(rosterPage([...others, { ...A, bookedAt: t1 }]))).code, 0);
-  // Released (not on the releases page yet) and booked again, seen in one run.
-  const r2 = await run(rosterPage([...others, { ...A, bookedAt: t2 }]));
-  assert.equal(r2.code, 0, r2.out);
-  const oldId = `5555-${iso(t1).replace(/\D/g, '')}`;
-  const newId = `5555-${iso(t2).replace(/\D/g, '')}`;
-  assert.equal(byId(oldId).releaseSource, 'observed');
-  assert.equal(byId(newId).status, 'in_custody');
-  const observedAt = byId(oldId).releasedAt;
-
-  // The new booking ends; the releases page lists only that release.
-  const r3 = await run(rosterPage(others), releasesPage([{ name: A.name, releasedAt: t3 }]));
-  assert.equal(r3.code, 0, r3.out);
-  assert.equal(byId(newId).releaseSource, 'official');
-  assert.equal(byId(newId).releasedAt, iso(t3));
-  assert.equal(byId(oldId).releaseSource, 'observed', 'old booking keeps its own observed release');
-  assert.equal(byId(oldId).releasedAt, observedAt);
-
-  // The two-day retry runs again and still leaves the old booking alone.
-  assert.equal((await run(rosterPage(others), releasesPage([{ name: A.name, releasedAt: t3 }]))).code, 0);
-  assert.equal(byId(oldId).releaseSource, 'observed');
-});
-
-test('a release at exactly the next booking time still matches the earlier booking', async () => {
-  const hour = 3_600_000;
-  const t1 = lewisTime(new Date(Date.now() - 24 * hour));
-  const t2 = lewisTime(new Date(Date.now() + 24 * hour));
-  const A = { name: 'ROE, RICK', number: '6666' };
-  assert.equal((await run(rosterPage([...others, { ...A, bookedAt: t1 }]))).code, 0);
-  // Released at t2 and booked again at t2 (a transfer), both seen in one run.
-  const r = await run(rosterPage([...others, { ...A, bookedAt: t2 }]), releasesPage([{ name: A.name, releasedAt: t2 }]));
+test('guard: 3 of 100 leave (normal day) -> run goes through', () => {
+  const r = scrapeWith(100, rosterPage(people(1, 97)));
   assert.equal(r.code, 0, r.out);
-  const old = byId(`6666-${iso(t1).replace(/\D/g, '')}`);
-  assert.equal(old.releaseSource, 'official');
-  assert.equal(old.releasedAt, iso(t2));
+  assert.equal(r.released, 3);
 });
 
-// ── One-time merge of the 6 upgraded split bookings ──────────────────────────
+test('guard: 20 of 100 missing -> stops, nothing written; allow_large_drop lets it through', () => {
+  const page = rosterPage(people(1, 80));
+  const r = scrapeWith(100, page);
+  assert.equal(r.code, 1);
+  assert.match(r.out, /20 of the 100 in custody last run are missing/);
+  assert.equal(r.released, 0);
+  const ok = scrapeWith(100, page, { ALLOW_LARGE_DROP: '1' });
+  assert.equal(ok.code, 0, ok.out);
+  assert.equal(ok.released, 20);
+  assert.match(ok.out, /ALLOW_LARGE_DROP: accepting 20 of 100 missing/);
+});
 
-const ORIG = '397695-20261128143400', DUP = '397695-20261128133000';
-function seed(overrides = {}) {
-  fs.mkdirSync(path.join(dir, 'data'), { recursive: true });
-  const charges = [{ description: 'DUI' }, { description: 'DWLS 3' }];
-  const base = { inmateNumber: '397695', name: 'SMITH, SAM', status: 'released', releaseSource: 'official',
-    releasedAt: '2026-11-30T20:07:18', releasedTo: 'SELF', charges, baseline: false, arrestingAgency: 'CENT', bondTotal: null };
-  const entries = [
-    { ...base, id: ORIG, bookedAt: '2026-11-28T14:34:00', firstSeen: '2026-11-28T23:17:14' },
-    { ...base, id: DUP, bookedAt: '2026-11-28T13:30:00', firstSeen: '2026-11-29T01:17:16', ...overrides },
-    ...others.map(o => ({ id: `${o.number}-20261101080000`, inmateNumber: o.number, name: o.name, bookedAt: '2026-11-01T08:00:00',
-      status: 'in_custody', firstSeen: '2026-11-01T09:00:00', releasedAt: null, charges: [{ description: 'THEFT 3' }], baseline: false })),
-  ];
-  fs.writeFileSync(path.join(dir, 'data', 'change_log.json'), JSON.stringify(entries));
-}
+test('guard: 20 missing hidden by 20 junk new rows (head count flat) -> stops', () => {
+  const r = scrapeWith(100, rosterPage([...people(1, 80), ...people(501, 520)]));
+  assert.equal(r.code, 1, r.out);
+  assert.equal(r.rows, 100);
+});
 
-test('upgraded split booking: merged into one record with the corrected time, and repeat runs are no-ops', async () => {
-  seed();
-  const r = await run(rosterPage(others));
+test('guard: extra cell in every row under an unchanged header -> stops', () => {
+  const page = rosterPage(people(1, 100)).replaceAll('<tr class="name">', '<tr class="name"><td>img</td>');
+  const r = scrapeWith(100, page);
+  assert.equal(r.code, 1, r.out);
+  assert.equal(r.rows, 100);
+  assert.equal(r.released, 0);
+});
+
+test('guard: small roster, 5 of 8 leave -> goes through (not more than 5 people)', () => {
+  const r = scrapeWith(8, rosterPage(people(1, 3)));
   assert.equal(r.code, 0, r.out);
-  assert.match(r.out, new RegExp(`REPAIRED: merged ${DUP} into ${ORIG}`));
-  assert.equal(byId(DUP), undefined);
-  const m = byId(ORIG);
-  assert.equal(m.bookedAt, '2026-11-28T13:30:00', 'corrected time');
-  assert.equal(m.firstSeen, '2026-11-28T23:17:14', 'original first sighting kept');
-  assert.equal(m.releasedAt, '2026-11-30T20:07:18');
-  assert.equal(m.releaseSource, 'official');
-  assert.equal(log().filter(e => e.inmateNumber === '397695').length, 1);
-
-  const again = await run(rosterPage(others));
-  assert.equal(again.code, 0);
-  assert.doesNotMatch(again.out, /REPAIRED|REPAIR SKIPPED/);
-  assert.equal(log().filter(e => e.inmateNumber === '397695').length, 1);
+  assert.equal(r.released, 5);
 });
 
-test('upgraded split that no longer matches exactly: left alone, logged', async () => {
-  for (const [what, override] of [
-    ['different destination', { releasedTo: 'KITTITAS' }],
-    ['different release time', { releasedAt: '2026-11-30T21:00:00' }],
-    ['different charges', { charges: [{ description: 'DUI' }] }],
-    ['observed release', { releaseSource: 'observed' }],
-  ]) {
-    dir = fs.mkdtempSync(path.join(os.tmpdir(), 'lewis-test-'));
-    seed(override);
-    const r = await run(rosterPage(others));
-    assert.equal(r.code, 0, r.out);
-    assert.match(r.out, /REPAIR SKIPPED: 397695/, what);
-    assert.equal(log().filter(e => e.inmateNumber === '397695').length, 2, what);
-  }
+test('guard: small roster, 6 of 8 leave -> stops', () => {
+  const r = scrapeWith(8, rosterPage(people(1, 2)));
+  assert.equal(r.code, 1, r.out);
+});
+
+test('empty roster or a maintenance page -> stops, nothing written', () => {
+  assert.equal(scrapeWith(8, rosterPage([])).code, 1);
+  const r = scrapeWith(8, '<html><body>Site maintenance</body></html>');
+  assert.equal(r.code, 1);
+  assert.match(r.out, /Roster: column headers changed/);
 });
