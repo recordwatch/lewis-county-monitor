@@ -1,5 +1,29 @@
 [
   {
+    "id": "424104-20261208192800",
+    "inmateNumber": "424104",
+    "name": "COLLINS, ZEEDIE ROCHELE",
+    "bookedAt": "2026-12-08T19:28:00",
+    "arrestingAgency": "LCSO",
+    "bondTotal": 1000,
+    "charges": [
+      {
+        "description": "Drive w/o req ignition intrlck",
+        "arrestDate": "2026-12-08T19:28:00",
+        "arrestingAgency": "LCSO",
+        "court": "LCD",
+        "billingAgency": "LC",
+        "bondType": "Cash or Bond",
+        "bondAmount": 1000,
+        "warrantNumber": "6A0447136"
+      }
+    ],
+    "status": "in_custody",
+    "firstSeen": "2026-12-08T23:17:17",
+    "releasedAt": null,
+    "baseline": false
+  },
+  {
     "id": "372657-20261208110000",
     "inmateNumber": "372657",
     "name": "ROUNDABUSH, KENNETH E",
