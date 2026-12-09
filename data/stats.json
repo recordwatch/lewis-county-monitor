@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-09T10:49:17",
+  "generatedAt": "2026-12-09T11:17:16",
   "monitoringSince": "2026-10-10T15:40:09",
   "totals": {
     "bookingsTracked": 696,
@@ -173,7 +173,7 @@
     },
     {
       "name": "OTHER AGENCY HOLD",
-      "count": 69,
+      "count": 70,
       "pct": 4.9
     },
     {
@@ -369,8 +369,8 @@
     },
     {
       "name": "ODC",
-      "count": 16,
-      "pct": 1.1,
+      "count": 17,
+      "pct": 1.2,
       "label": "ODC"
     },
     {
@@ -458,12 +458,12 @@
     {
       "name": "Cash or Bond",
       "count": 410,
-      "pct": 29.2
+      "pct": 29.1
     },
     {
       "name": "Included",
-      "count": 259,
-      "pct": 18.4
+      "count": 258,
+      "pct": 18.3
     },
     {
       "name": "Serving Time",
@@ -477,8 +477,8 @@
     },
     {
       "name": "Released by Court",
-      "count": 146,
-      "pct": 10.4
+      "count": 148,
+      "pct": 10.5
     },
     {
       "name": "Appearance Bond",
@@ -554,7 +554,7 @@
     "noBond": 40,
     "medianBond": 32500,
     "maxBond": 3000000,
-    "totalBond": 19108350
+    "totalBond": 19107850
   },
   "chargesPerBooking": 2
 }
