@@ -26,6 +26,50 @@
     "releaseSource": null
   },
   {
+    "id": "332471-20261209084700",
+    "inmateNumber": "332471",
+    "name": "DUFFIN, ASHLEY NICOLE",
+    "bookedAt": "2026-12-09T08:47:00",
+    "arrestingAgency": "WASH",
+    "bondTotal": 2500,
+    "charges": [
+      {
+        "description": "HIT AND RUN/ATTENDED VEHICLE",
+        "arrestDate": "2026-12-09T08:47:00",
+        "arrestingAgency": "WASH",
+        "court": "LCD",
+        "billingAgency": "WSP",
+        "bondType": "Cash or Bond",
+        "bondAmount": 1000,
+        "warrantNumber": "T01034739"
+      },
+      {
+        "description": "Drive w/o req ignition intrlck",
+        "arrestDate": "2026-12-09T08:47:00",
+        "arrestingAgency": "WASH",
+        "court": "LCD",
+        "billingAgency": "WSP",
+        "bondType": "Cash or Bond",
+        "bondAmount": 1000,
+        "warrantNumber": "T01034739"
+      },
+      {
+        "description": "DWLS 3RD DEGREE",
+        "arrestDate": "2026-12-09T08:47:00",
+        "arrestingAgency": "WASH",
+        "court": "LCD",
+        "billingAgency": "WSP",
+        "bondType": "Cash or Bond",
+        "bondAmount": 500,
+        "warrantNumber": "T01034739"
+      }
+    ],
+    "status": "in_custody",
+    "firstSeen": "2026-12-09T10:17:20",
+    "releasedAt": null,
+    "baseline": false
+  },
+  {
     "id": "415774-20261208194400",
     "inmateNumber": "415774",
     "name": "NAPLE, THOMAS MATTHEW",
