@@ -11,17 +11,19 @@
         "description": "DUI",
         "arrestDate": "2026-12-09T08:52:00",
         "arrestingAgency": "CHEH",
-        "court": null,
-        "billingAgency": null,
+        "court": "LCD",
+        "billingAgency": "LC",
         "bondType": null,
         "bondAmount": null,
-        "warrantNumber": null
+        "warrantNumber": "6A0442361"
       }
     ],
     "status": "in_custody",
     "firstSeen": "2026-12-09T09:17:15",
     "releasedAt": null,
-    "baseline": false
+    "baseline": false,
+    "releasedTo": null,
+    "releaseSource": null
   },
   {
     "id": "415774-20261208194400",
