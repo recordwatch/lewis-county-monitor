@@ -3184,42 +3184,6 @@
     "releaseSource": "official"
   },
   {
-    "id": "397695-20261128143400",
-    "inmateNumber": "397695",
-    "name": "CUELLAR CORTEZ, JOSE OSCAR",
-    "bookedAt": "2026-11-28T14:34:00",
-    "arrestingAgency": "LCSO",
-    "bondTotal": null,
-    "charges": [
-      {
-        "description": "Minor drives DUI",
-        "arrestDate": "2026-11-28T14:34:00",
-        "arrestingAgency": "LCSO",
-        "court": "LCD",
-        "billingAgency": "LC",
-        "bondType": "No Bail",
-        "bondAmount": null,
-        "warrantNumber": "6A0442103"
-      },
-      {
-        "description": "DRUGS-Poss of Marij <21 POSS/MANF/SELL ATTEMPT",
-        "arrestDate": "2026-11-28T14:34:00",
-        "arrestingAgency": "LCSO",
-        "court": "LCD",
-        "billingAgency": "LC",
-        "bondType": "No Bail",
-        "bondAmount": null,
-        "warrantNumber": "6A0447127"
-      }
-    ],
-    "status": "released",
-    "firstSeen": "2026-11-28T23:17:14",
-    "releasedAt": "2026-11-30T20:07:18",
-    "baseline": false,
-    "releasedTo": "SELF",
-    "releaseSource": "official"
-  },
-  {
     "id": "329452-20261128143000",
     "inmateNumber": "329452",
     "name": "WIKE, STACIE MARIE",
@@ -3282,6 +3246,42 @@
     "releaseSource": "official"
   },
   {
+    "id": "397695-20261128143400",
+    "inmateNumber": "397695",
+    "name": "CUELLAR CORTEZ, JOSE OSCAR",
+    "bookedAt": "2026-11-28T13:30:00",
+    "arrestingAgency": "LCSO",
+    "bondTotal": 7500,
+    "charges": [
+      {
+        "description": "Minor drives DUI",
+        "arrestDate": "2026-11-28T13:30:00",
+        "arrestingAgency": "LCSO",
+        "court": "LCD",
+        "billingAgency": "LC",
+        "bondType": "Cash or Bond",
+        "bondAmount": 5000,
+        "warrantNumber": "6A0442103"
+      },
+      {
+        "description": "DRUGS-Poss of Marij <21 POSS/MANF/SELL ATTEMPT",
+        "arrestDate": "2026-11-28T13:30:00",
+        "arrestingAgency": "LCSO",
+        "court": "LCD",
+        "billingAgency": "LC",
+        "bondType": "Cash or Bond",
+        "bondAmount": 2500,
+        "warrantNumber": "6A0447127"
+      }
+    ],
+    "status": "released",
+    "firstSeen": "2026-11-28T23:17:14",
+    "releasedAt": "2026-11-30T20:07:18",
+    "baseline": false,
+    "releasedTo": "SELF",
+    "releaseSource": "official"
+  },
+  {
     "id": "16891-20261128133000",
     "inmateNumber": "16891",
     "name": "GOBLE, DUANE KEITH",
@@ -3316,42 +3316,6 @@
     "baseline": false,
     "releasedTo": null,
     "releaseSource": null
-  },
-  {
-    "id": "397695-20261128133000",
-    "inmateNumber": "397695",
-    "name": "CUELLAR CORTEZ, JOSE OSCAR",
-    "bookedAt": "2026-11-28T13:30:00",
-    "arrestingAgency": "LCSO",
-    "bondTotal": 7500,
-    "charges": [
-      {
-        "description": "Minor drives DUI",
-        "arrestDate": "2026-11-28T13:30:00",
-        "arrestingAgency": "LCSO",
-        "court": "LCD",
-        "billingAgency": "LC",
-        "bondType": "Cash or Bond",
-        "bondAmount": 5000,
-        "warrantNumber": "6A0442103"
-      },
-      {
-        "description": "DRUGS-Poss of Marij <21 POSS/MANF/SELL ATTEMPT",
-        "arrestDate": "2026-11-28T13:30:00",
-        "arrestingAgency": "LCSO",
-        "court": "LCD",
-        "billingAgency": "LC",
-        "bondType": "Cash or Bond",
-        "bondAmount": 2500,
-        "warrantNumber": "6A0447127"
-      }
-    ],
-    "status": "released",
-    "firstSeen": "2026-11-29T01:17:16",
-    "releasedAt": "2026-11-30T20:07:18",
-    "baseline": false,
-    "releasedTo": "SELF",
-    "releaseSource": "official"
   },
   {
     "id": "423866-20261128105700",
@@ -4817,32 +4781,6 @@
     "id": "285165-20261121124352",
     "inmateNumber": "285165",
     "name": "SWART, JUSTIN J",
-    "bookedAt": "2026-11-21T12:43:52",
-    "arrestingAgency": "LCSO",
-    "bondTotal": 8000,
-    "charges": [
-      {
-        "description": "DUI/FTA",
-        "arrestDate": "2026-11-21T12:43:52",
-        "arrestingAgency": "LCSO",
-        "court": "CNM",
-        "billingAgency": "CENT",
-        "bondType": "Appearance Bond",
-        "bondAmount": 8000,
-        "warrantNumber": "1A0770315"
-      }
-    ],
-    "status": "released",
-    "firstSeen": "2026-11-21T13:32:16",
-    "releasedAt": "2026-11-21T22:52:27",
-    "baseline": false,
-    "releasedTo": "SELF",
-    "releaseSource": "official"
-  },
-  {
-    "id": "285165-20261121120400",
-    "inmateNumber": "285165",
-    "name": "SWART, JUSTIN J",
     "bookedAt": "2026-11-21T12:04:00",
     "arrestingAgency": "LCSO",
     "bondTotal": 8000,
@@ -4859,7 +4797,7 @@
       }
     ],
     "status": "released",
-    "firstSeen": "2026-11-21T17:49:14",
+    "firstSeen": "2026-11-21T13:32:16",
     "releasedAt": "2026-11-21T22:52:27",
     "baseline": false,
     "releasedTo": "SELF",
@@ -6396,7 +6334,7 @@
     "releaseSource": "official"
   },
   {
-    "id": "387136-20261117003500",
+    "id": "387136-20261116003500",
     "inmateNumber": "387136",
     "name": "HILES, JOSHUA GENE",
     "bookedAt": "2026-11-17T00:35:00",
@@ -6425,7 +6363,7 @@
       }
     ],
     "status": "released",
-    "firstSeen": "2026-11-17T02:17:17",
+    "firstSeen": "2026-11-17T01:49:14",
     "releasedAt": "2026-11-18T08:30:00",
     "baseline": false,
     "releasedTo": "RELAY TO GRAYS HARBO",
@@ -6517,42 +6455,6 @@
     "releasedAt": "2026-11-17T15:00:00",
     "baseline": false,
     "releasedTo": "SELF",
-    "releaseSource": "official"
-  },
-  {
-    "id": "387136-20261116003500",
-    "inmateNumber": "387136",
-    "name": "HILES, JOSHUA GENE",
-    "bookedAt": "2026-11-16T00:35:00",
-    "arrestingAgency": "LCSO",
-    "bondTotal": null,
-    "charges": [
-      {
-        "description": "OTHER AGENCY HOLD",
-        "arrestDate": "2026-11-16T00:35:00",
-        "arrestingAgency": "LCSO",
-        "court": null,
-        "billingAgency": null,
-        "bondType": null,
-        "bondAmount": null,
-        "warrantNumber": null
-      },
-      {
-        "description": "POSS of Controlled Substance",
-        "arrestDate": "2026-11-16T00:35:00",
-        "arrestingAgency": "LCSO",
-        "court": null,
-        "billingAgency": null,
-        "bondType": null,
-        "bondAmount": null,
-        "warrantNumber": null
-      }
-    ],
-    "status": "released",
-    "firstSeen": "2026-11-17T01:49:14",
-    "releasedAt": "2026-11-18T08:30:00",
-    "baseline": false,
-    "releasedTo": "RELAY TO GRAYS HARBO",
     "releaseSource": "official"
   },
   {
@@ -6793,72 +6695,6 @@
     "status": "released",
     "firstSeen": "2026-11-14T22:17:14",
     "releasedAt": "2026-11-16T11:00:00",
-    "baseline": false,
-    "releasedTo": "SELF",
-    "releaseSource": "official"
-  },
-  {
-    "id": "401550-20261114192100",
-    "inmateNumber": "401550",
-    "name": "MCKNIGHT, JOSHUA TORRES",
-    "bookedAt": "2026-11-14T19:21:00",
-    "arrestingAgency": "CHEH",
-    "bondTotal": 3000,
-    "charges": [
-      {
-        "description": "OBSTRUCTING A LAW ENFORCE OFCR",
-        "arrestDate": "2026-11-14T19:21:00",
-        "arrestingAgency": "CHEH",
-        "court": "CSM",
-        "billingAgency": "CHEH",
-        "bondType": "Cash or Bond",
-        "bondAmount": 500,
-        "warrantNumber": "6A0439197"
-      },
-      {
-        "description": "RESISTING ARREST",
-        "arrestDate": "2026-11-14T19:21:00",
-        "arrestingAgency": "CHEH",
-        "court": "CSM",
-        "billingAgency": "CHEH",
-        "bondType": "Cash or Bond",
-        "bondAmount": 500,
-        "warrantNumber": "6A0439197"
-      },
-      {
-        "description": "DWLS 2ND DEGREE",
-        "arrestDate": "2026-11-14T19:21:00",
-        "arrestingAgency": "CHEH",
-        "court": "CSM",
-        "billingAgency": "CHEH",
-        "bondType": "Cash or Bond",
-        "bondAmount": 500,
-        "warrantNumber": "6A0439196"
-      },
-      {
-        "description": "Drive w/o req ignition intrlck",
-        "arrestDate": "2026-11-14T19:21:00",
-        "arrestingAgency": "CHEH",
-        "court": "CSM",
-        "billingAgency": "CHEH",
-        "bondType": "Cash or Bond",
-        "bondAmount": 500,
-        "warrantNumber": "6A0439196"
-      },
-      {
-        "description": "MAKE FALSE STATEMENT",
-        "arrestDate": "2026-11-14T19:21:00",
-        "arrestingAgency": "CHEH",
-        "court": "CSM",
-        "billingAgency": "CHEH",
-        "bondType": "Cash or Bond",
-        "bondAmount": 1000,
-        "warrantNumber": "6A0439197"
-      }
-    ],
-    "status": "released",
-    "firstSeen": "2026-11-14T01:49:15",
-    "releasedAt": "2026-11-15T10:30:00",
     "baseline": false,
     "releasedTo": "SELF",
     "releaseSource": "official"
@@ -7192,7 +7028,7 @@
     "releaseSource": null
   },
   {
-    "id": "401550-20261113192100",
+    "id": "401550-20261114192100",
     "inmateNumber": "401550",
     "name": "MCKNIGHT, JOSHUA TORRES",
     "bookedAt": "2026-11-13T19:21:00",
@@ -7251,7 +7087,7 @@
       }
     ],
     "status": "released",
-    "firstSeen": "2026-11-14T04:49:16",
+    "firstSeen": "2026-11-14T01:49:15",
     "releasedAt": "2026-11-15T10:30:00",
     "baseline": false,
     "releasedTo": "SELF",
@@ -13075,42 +12911,6 @@
     "id": "423079-20261025081133",
     "inmateNumber": "423079",
     "name": "LEBOEUF, BENJAMIN THOMAS",
-    "bookedAt": "2026-10-25T08:11:33",
-    "arrestingAgency": "CENT",
-    "bondTotal": null,
-    "charges": [
-      {
-        "description": "DUI",
-        "arrestDate": "2026-10-25T08:11:33",
-        "arrestingAgency": "CENT",
-        "court": null,
-        "billingAgency": null,
-        "bondType": null,
-        "bondAmount": null,
-        "warrantNumber": null
-      },
-      {
-        "description": "HIT AND RUN/INJ",
-        "arrestDate": "2026-10-25T08:11:33",
-        "arrestingAgency": "CENT",
-        "court": null,
-        "billingAgency": null,
-        "bondType": null,
-        "bondAmount": null,
-        "warrantNumber": null
-      }
-    ],
-    "status": "released",
-    "firstSeen": "2026-10-25T08:32:16",
-    "releasedAt": "2026-10-27T15:00:00",
-    "baseline": false,
-    "releasedTo": "FRIENDSHIP DIVERSON",
-    "releaseSource": "official"
-  },
-  {
-    "id": "423079-20261025070900",
-    "inmateNumber": "423079",
-    "name": "LEBOEUF, BENJAMIN THOMAS",
     "bookedAt": "2026-10-25T07:09:00",
     "arrestingAgency": "CENT",
     "bondTotal": null,
@@ -13137,7 +12937,7 @@
       }
     ],
     "status": "released",
-    "firstSeen": "2026-10-25T08:49:14",
+    "firstSeen": "2026-10-25T08:32:16",
     "releasedAt": "2026-10-27T15:00:00",
     "baseline": false,
     "releasedTo": "FRIENDSHIP DIVERSON",
@@ -17192,7 +16992,7 @@
     "releaseSource": "official"
   },
   {
-    "id": "392567-20261014134416",
+    "id": "392567-20261013170200",
     "inmateNumber": "392567",
     "name": "KNAPP, CASEY V",
     "bookedAt": "2026-10-14T13:44:16",
@@ -17221,7 +17021,7 @@
       }
     ],
     "status": "released",
-    "firstSeen": "2026-10-14T14:17:15",
+    "firstSeen": "2026-10-13T21:49:13",
     "releasedAt": "2026-10-15T19:30:00",
     "baseline": false,
     "releasedTo": "SELF",
@@ -17655,42 +17455,6 @@
     "status": "released",
     "firstSeen": "2026-10-13T23:32:20",
     "releasedAt": "2026-10-24T09:00:00",
-    "baseline": false,
-    "releasedTo": "SELF",
-    "releaseSource": "official"
-  },
-  {
-    "id": "392567-20261013170200",
-    "inmateNumber": "392567",
-    "name": "KNAPP, CASEY V",
-    "bookedAt": "2026-10-13T17:02:00",
-    "arrestingAgency": "LCSO",
-    "bondTotal": 1500,
-    "charges": [
-      {
-        "description": "Drive w/o req ignition intrlck",
-        "arrestDate": "2026-10-13T17:02:00",
-        "arrestingAgency": "LCSO",
-        "court": "LCD",
-        "billingAgency": "LC",
-        "bondType": "Cash or Bond",
-        "bondAmount": 1000,
-        "warrantNumber": "6A0427742"
-      },
-      {
-        "description": "DWLS 3RD DEGREE",
-        "arrestDate": "2026-10-13T17:02:00",
-        "arrestingAgency": "LCSO",
-        "court": "LCD",
-        "billingAgency": "LC",
-        "bondType": "Cash or Bond",
-        "bondAmount": 500,
-        "warrantNumber": "6A0427742"
-      }
-    ],
-    "status": "released",
-    "firstSeen": "2026-10-13T21:49:13",
-    "releasedAt": "2026-10-15T19:30:00",
     "baseline": false,
     "releasedTo": "SELF",
     "releaseSource": "official"

@@ -1,10 +1,10 @@
 {
-  "generatedAt": "2026-12-09T10:32:16",
+  "generatedAt": "2026-12-09T10:49:17",
   "monitoringSince": "2026-10-10T15:40:09",
   "totals": {
-    "bookingsTracked": 702,
-    "bookingsObserved": 553,
-    "releasesObserved": 560,
+    "bookingsTracked": 696,
+    "bookingsObserved": 547,
+    "releasesObserved": 554,
     "inCustody": 142,
     "uniquePeople": 642
   },
@@ -31,17 +31,17 @@
     },
     {
       "date": "2026-11-14",
-      "booked": 10,
+      "booked": 9,
       "released": 3
     },
     {
       "date": "2026-11-15",
       "booked": 6,
-      "released": 4
+      "released": 3
     },
     {
       "date": "2026-11-16",
-      "booked": 4,
+      "booked": 3,
       "released": 3
     },
     {
@@ -52,7 +52,7 @@
     {
       "date": "2026-11-18",
       "booked": 13,
-      "released": 18
+      "released": 17
     },
     {
       "date": "2026-11-19",
@@ -66,8 +66,8 @@
     },
     {
       "date": "2026-11-21",
-      "booked": 6,
-      "released": 2
+      "booked": 5,
+      "released": 1
     },
     {
       "date": "2026-11-22",
@@ -101,7 +101,7 @@
     },
     {
       "date": "2026-11-28",
-      "booked": 9,
+      "booked": 8,
       "released": 2
     },
     {
@@ -112,7 +112,7 @@
     {
       "date": "2026-11-30",
       "booked": 8,
-      "released": 13
+      "released": 12
     },
     {
       "date": "2026-12-01",
@@ -163,17 +163,17 @@
   "topCharges": [
     {
       "name": "DUI",
-      "count": 114,
+      "count": 113,
       "pct": 8
     },
     {
       "name": "DWLS 3RD DEGREE",
-      "count": 81,
-      "pct": 5.7
+      "count": 80,
+      "pct": 5.6
     },
     {
       "name": "OTHER AGENCY HOLD",
-      "count": 70,
+      "count": 69,
       "pct": 4.9
     },
     {
@@ -183,13 +183,13 @@
     },
     {
       "name": "POSS of Controlled Substance",
-      "count": 59,
+      "count": 58,
       "pct": 4.1
     },
     {
       "name": "Drive w/o req ignition intrlck",
-      "count": 42,
-      "pct": 2.9
+      "count": 40,
+      "pct": 2.8
     },
     {
       "name": "POSS of Controlled Substance-Gross Misdemeanor/FTA",
@@ -212,22 +212,22 @@
       "pct": 2
     },
     {
-      "name": "RESISTING ARREST",
-      "count": 26,
-      "pct": 1.8
-    },
-    {
       "name": "ASSAULT 4TH DV",
       "count": 26,
       "pct": 1.8
     },
     {
-      "name": "OBSTRUCTING A LAW ENFORCE OFCR",
-      "count": 20,
-      "pct": 1.4
+      "name": "RESISTING ARREST",
+      "count": 25,
+      "pct": 1.8
     },
     {
       "name": "USE PARAPHERNALIA/FTA",
+      "count": 19,
+      "pct": 1.3
+    },
+    {
+      "name": "OBSTRUCTING A LAW ENFORCE OFCR",
       "count": 19,
       "pct": 1.3
     },
@@ -237,59 +237,59 @@
       "pct": 1.2
     },
     {
-      "name": "DWLS 2ND DEGREE",
-      "count": 16,
-      "pct": 1.1
-    },
-    {
       "name": "HARRASSMENT-DEATH THREAT",
       "count": 16,
       "pct": 1.1
     },
     {
-      "name": "DUI/FTA",
-      "count": 15,
-      "pct": 1
-    },
-    {
       "name": "CRIM TRESPASS 1ST",
       "count": 15,
-      "pct": 1
+      "pct": 1.1
+    },
+    {
+      "name": "DWLS 2ND DEGREE",
+      "count": 15,
+      "pct": 1.1
     },
     {
       "name": "DRUG COURT SANCTIONS",
       "count": 15,
-      "pct": 1
+      "pct": 1.1
+    },
+    {
+      "name": "ASSAULT 4TH DEGREE",
+      "count": 15,
+      "pct": 1.1
     }
   ],
   "topAgencies": [
     {
       "name": "LCSO",
-      "count": 177,
-      "pct": 25.2,
+      "count": 173,
+      "pct": 24.9,
       "label": "Lewis County Sheriff's Office"
     },
     {
       "name": "JAIL",
       "count": 156,
-      "pct": 22.3,
+      "pct": 22.4,
       "label": "Lewis County Jail"
     },
     {
       "name": "CENT",
-      "count": 155,
-      "pct": 22.1,
+      "count": 154,
+      "pct": 22.2,
       "label": "Centralia Police"
     },
     {
       "name": "WASH",
       "count": 87,
-      "pct": 12.4,
+      "pct": 12.5,
       "label": "Washington State Patrol"
     },
     {
       "name": "CHEH",
-      "count": 78,
+      "count": 77,
       "pct": 11.1,
       "label": "Chehalis Police"
     },
@@ -308,7 +308,7 @@
     {
       "name": "NAPA",
       "count": 8,
-      "pct": 1.1,
+      "pct": 1.2,
       "label": "Napavine Police"
     },
     {
@@ -328,25 +328,25 @@
     {
       "name": "SUP",
       "count": 515,
-      "pct": 36.6,
+      "pct": 36.8,
       "label": "Lewis County Superior Court"
     },
     {
       "name": "LCD",
-      "count": 481,
-      "pct": 34.2,
+      "count": 477,
+      "pct": 34.1,
       "label": "Lewis County District Court"
     },
     {
       "name": "CNM",
-      "count": 187,
+      "count": 186,
       "pct": 13.3,
       "label": "Centralia Municipal Court"
     },
     {
       "name": "CSM",
-      "count": 96,
-      "pct": 6.8,
+      "count": 91,
+      "pct": 6.5,
       "label": "Chehalis Municipal Court"
     },
     {
@@ -395,18 +395,18 @@
   "releasedTo": [
     {
       "name": "SELF",
-      "count": 435,
-      "pct": 78.8
+      "count": 431,
+      "pct": 78.9
     },
     {
       "name": "DOC",
       "count": 14,
-      "pct": 2.5
+      "pct": 2.6
     },
     {
       "name": "FRIENDSHIP DIVERSON",
-      "count": 11,
-      "pct": 2
+      "count": 10,
+      "pct": 1.8
     },
     {
       "name": "ABHS",
@@ -416,7 +416,7 @@
     {
       "name": "WCC",
       "count": 8,
-      "pct": 1.4
+      "pct": 1.5
     },
     {
       "name": "CHAIN TO PRISON",
@@ -457,32 +457,32 @@
   "bondTypes": [
     {
       "name": "Cash or Bond",
-      "count": 417,
-      "pct": 29.4
+      "count": 410,
+      "pct": 29.2
     },
     {
       "name": "Included",
       "count": 259,
-      "pct": 18.3
+      "pct": 18.4
     },
     {
       "name": "Serving Time",
       "count": 222,
-      "pct": 15.7
+      "pct": 15.8
     },
     {
       "name": "No Bail",
-      "count": 196,
+      "count": 194,
       "pct": 13.8
     },
     {
       "name": "Released by Court",
       "count": 146,
-      "pct": 10.3
+      "pct": 10.4
     },
     {
       "name": "Appearance Bond",
-      "count": 51,
+      "count": 50,
       "pct": 3.6
     },
     {
@@ -517,17 +517,17 @@
     }
   ],
   "stay": {
-    "releasedCount": 560,
+    "releasedCount": 554,
     "medianDays": 2.3,
-    "meanDays": 13.6,
+    "meanDays": 13.7,
     "buckets": [
       {
         "label": "< 1 day",
-        "count": 147
+        "count": 145
       },
       {
         "label": "1–3 days",
-        "count": 176
+        "count": 172
       },
       {
         "label": "3–7 days",
