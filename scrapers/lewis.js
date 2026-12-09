@@ -59,6 +59,31 @@ function toLocalIso(text) {
   return `${yyyy}-${mo}-${dd}T${hh}:${mi}:${ss}`;
 }
 
+// Columns are read by position, so check each table's header row first: if
+// the county reorders, renames, adds or drops a column, stop instead of
+// storing names, times and charges in the wrong fields. Only the table's own
+// <thead> is read (the roster table holds the charge sub-tables, which have
+// theads of their own). Header text as on the live pages, 2026-12-09.
+export const ROSTER_HEADERS = ['Name', 'Number', 'Booked At', 'Notify on Release'];
+export const CHARGE_HEADERS = ['Arrest Date', 'Arresting Agency', 'Court', 'Billing Agency',
+  'Bond Type', 'Bond Amount', 'Warrant/Citation#', 'Description'];
+export const RELEASE_HEADERS = ['Name', 'Released At', 'Released To'];
+
+function headersOf($, table) {
+  return $(table).first().children('thead').find('th').toArray().map(th => clean($(th).text()));
+}
+
+function sameHeaders(found, expected) {
+  return found.length === expected.length && found.every((h, i) => h === expected[i]);
+}
+
+function checkHeaders($, table, expected, what) {
+  const found = headersOf($, table);
+  if (!sameHeaders(found, expected)) {
+    throw new Error(`${what}: column headers changed (expected ${JSON.stringify(expected)}, got ${JSON.stringify(found)})`);
+  }
+}
+
 // The roster's "Number" is a per-person inmate number that is reused across
 // bookings, so a booking is identified by inmate number + booking time.
 export function bookingId(inmateNumber, bookedAt) {
@@ -67,9 +92,15 @@ export function bookingId(inmateNumber, bookedAt) {
 
 // Each inmate is a <tr class="name"> row followed by a hidden row holding a
 // charges sub-table. Everything is on one page.
+// A changed roster header throws (the run stops, nothing written). A changed
+// charge sub-table header only skips that person's charges, so the charges
+// we already have are kept (scrape.js never overwrites with an empty list);
+// it is returned as chargeHeaderError for the caller to log.
 export function parseRoster(html) {
   const $ = cheerio.load(html);
   const inmates = [];
+  let chargeHeaderError = null;
+  checkHeaders($, '#main-table', ROSTER_HEADERS, 'Roster');
 
   $('#main-table > tbody > tr.name').each((_, row) => {
     const cells = $(row).children('td');
@@ -79,7 +110,11 @@ export function parseRoster(html) {
     if (!inmateNumber || !name) return;
 
     const charges = [];
-    $(row).next('tr').find('table.sub-table tbody tr').each((_, tr) => {
+    const sub = $(row).next('tr').find('table.sub-table').first();
+    const subHeaders = sub.length ? headersOf($, sub) : CHARGE_HEADERS;
+    if (!sameHeaders(subHeaders, CHARGE_HEADERS)) {
+      chargeHeaderError ??= `Charges: column headers changed (expected ${JSON.stringify(CHARGE_HEADERS)}, got ${JSON.stringify(subHeaders)})`;
+    } else sub.find('tbody tr').each((_, tr) => {
       // toArray() rather than .map().get(): cheerio's map drops null results,
       // which would shift every column after an empty cell.
       const tds = $(tr).find('td').toArray().map(td => clean($(td).text()) || null);
@@ -110,15 +145,18 @@ export function parseRoster(html) {
     });
   });
 
-  return inmates;
+  return { inmates, chargeHeaderError };
 }
 
 // "Completed Releases" lists recent releases with the real release time and
 // destination, but no inmate number — callers must match on name.
+// A changed header throws; fetchRecentReleases() then returns [] and release
+// times fall back to observed (retried for two days).
 export function parseReleases(html) {
   const $ = cheerio.load(html);
   const releases = [];
-  $('tr.name').each((_, row) => {
+  checkHeaders($, '#main-table', RELEASE_HEADERS, 'Completed Releases');
+  $('#main-table tr.name').each((_, row) => {
     const tds = $(row).children('td').toArray().map(td => clean($(td).text()));
     if (!tds[0]) return;
     releases.push({ name: tds[0], releasedAt: toLocalIso(tds[1]), releasedTo: tds[2] || null });
@@ -133,7 +171,9 @@ async function load(url, fileEnv) {
 }
 
 export async function fetchRoster() {
-  return parseRoster(await load(ROSTER_URL, 'ROSTER_HTML_FILE'));
+  const { inmates, chargeHeaderError } = parseRoster(await load(ROSTER_URL, 'ROSTER_HTML_FILE'));
+  if (chargeHeaderError) console.error(`${chargeHeaderError}; keeping the charges we already have`);
+  return inmates;
 }
 
 // Non-fatal: a failed releases fetch just means release times fall back to
