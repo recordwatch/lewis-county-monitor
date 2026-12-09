@@ -3894,12 +3894,12 @@
         "warrantNumber": "2610061821"
       }
     ],
-    "status": "in_custody",
+    "status": "released",
     "firstSeen": "2026-11-25T21:17:21",
-    "releasedAt": null,
+    "releasedAt": "2026-12-09T09:00:00",
     "baseline": false,
-    "releasedTo": null,
-    "releaseSource": null
+    "releasedTo": "MULTONOMAH COUNTY",
+    "releaseSource": "official"
   },
   {
     "id": "351723-20261125110100",
