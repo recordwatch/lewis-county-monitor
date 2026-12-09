@@ -1,5 +1,29 @@
 [
   {
+    "id": "424111-20261209085200",
+    "inmateNumber": "424111",
+    "name": "HOWARD, ZYAIR HIARIO",
+    "bookedAt": "2026-12-09T08:52:00",
+    "arrestingAgency": "CHEH",
+    "bondTotal": null,
+    "charges": [
+      {
+        "description": "DUI",
+        "arrestDate": "2026-12-09T08:52:00",
+        "arrestingAgency": "CHEH",
+        "court": null,
+        "billingAgency": null,
+        "bondType": null,
+        "bondAmount": null,
+        "warrantNumber": null
+      }
+    ],
+    "status": "in_custody",
+    "firstSeen": "2026-12-09T09:17:15",
+    "releasedAt": null,
+    "baseline": false
+  },
+  {
     "id": "415774-20261208194400",
     "inmateNumber": "415774",
     "name": "NAPLE, THOMAS MATTHEW",

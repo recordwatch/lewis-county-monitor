@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-09T08:49:16",
+  "generatedAt": "2026-12-09T09:17:15",
   "monitoringSince": "2026-10-10T15:40:09",
   "totals": {
-    "bookingsTracked": 700,
-    "bookingsObserved": 551,
+    "bookingsTracked": 701,
+    "bookingsObserved": 552,
     "releasesObserved": 559,
-    "inCustody": 141,
-    "uniquePeople": 640
+    "inCustody": 142,
+    "uniquePeople": 641
   },
   "bookingsByDay": [
     {
@@ -156,15 +156,15 @@
     },
     {
       "date": "2026-12-09",
-      "booked": 0,
+      "booked": 1,
       "released": 6
     }
   ],
   "topCharges": [
     {
       "name": "DUI",
-      "count": 113,
-      "pct": 7.9
+      "count": 114,
+      "pct": 8
     },
     {
       "name": "DWLS 3RD DEGREE",
@@ -278,7 +278,7 @@
     {
       "name": "CENT",
       "count": 155,
-      "pct": 22.2,
+      "pct": 22.1,
       "label": "Centralia Police"
     },
     {
@@ -289,8 +289,8 @@
     },
     {
       "name": "CHEH",
-      "count": 77,
-      "pct": 11,
+      "count": 78,
+      "pct": 11.1,
       "label": "Chehalis Police"
     },
     {
@@ -546,12 +546,12 @@
         "count": 16
       }
     ],
-    "currentMedianDaysHeld": 29.6,
+    "currentMedianDaysHeld": 29.3,
     "currentLongestDaysHeld": 822.7
   },
   "bond": {
     "withBond": 102,
-    "noBond": 39,
+    "noBond": 40,
     "medianBond": 32500,
     "maxBond": 3000000,
     "totalBond": 19107350
