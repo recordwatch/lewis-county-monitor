@@ -1127,8 +1127,8 @@
         "arrestingAgency": "JAIL",
         "court": "LCD",
         "billingAgency": "WSP",
-        "bondType": "Cash or Bond",
-        "bondAmount": 5000,
+        "bondType": "Transferred to Prison",
+        "bondAmount": null,
         "warrantNumber": "5Z0506188"
       }
     ],
@@ -3072,12 +3072,12 @@
         "warrantNumber": "6A0398070"
       }
     ],
-    "status": "in_custody",
+    "status": "released",
     "firstSeen": "2026-11-29T14:32:21",
-    "releasedAt": null,
+    "releasedAt": "2026-12-09T15:00:00",
     "baseline": false,
-    "releasedTo": null,
-    "releaseSource": null
+    "releasedTo": "SELF",
+    "releaseSource": "official"
   },
   {
     "id": "393724-20261129015400",
@@ -6496,12 +6496,12 @@
         "warrantNumber": "W"
       }
     ],
-    "status": "in_custody",
+    "status": "released",
     "firstSeen": "2026-11-16T01:49:17",
-    "releasedAt": null,
+    "releasedAt": "2026-12-09T15:01:40",
     "baseline": false,
-    "releasedTo": null,
-    "releaseSource": null
+    "releasedTo": "SELF",
+    "releaseSource": "official"
   },
   {
     "id": "423597-20261115225000",
@@ -9527,7 +9527,7 @@
         "arrestingAgency": "DOC",
         "court": "SUP",
         "billingAgency": "LCSC",
-        "bondType": "No Bail",
+        "bondType": "Transferred to Prison",
         "bondAmount": null,
         "warrantNumber": "2510064221"
       }
