@@ -1,11 +1,11 @@
 {
-  "generatedAt": "2026-12-09T01:49:14",
+  "generatedAt": "2026-12-09T02:17:15",
   "monitoringSince": "2026-10-10T15:40:09",
   "totals": {
-    "bookingsTracked": 699,
-    "bookingsObserved": 550,
+    "bookingsTracked": 700,
+    "bookingsObserved": 551,
     "releasesObserved": 553,
-    "inCustody": 146,
+    "inCustody": 147,
     "uniquePeople": 640
   },
   "bookingsByDay": [
@@ -151,7 +151,7 @@
     },
     {
       "date": "2026-12-08",
-      "booked": 6,
+      "booked": 7,
       "released": 8
     },
     {
@@ -168,8 +168,8 @@
     },
     {
       "name": "DWLS 3RD DEGREE",
-      "count": 79,
-      "pct": 5.5
+      "count": 80,
+      "pct": 5.6
     },
     {
       "name": "OTHER AGENCY HOLD",
@@ -188,8 +188,8 @@
     },
     {
       "name": "Drive w/o req ignition intrlck",
-      "count": 40,
-      "pct": 2.8
+      "count": 41,
+      "pct": 2.9
     },
     {
       "name": "POSS of Controlled Substance-Gross Misdemeanor/FTA",
@@ -249,24 +249,24 @@
     {
       "name": "DUI/FTA",
       "count": 15,
-      "pct": 1.1
+      "pct": 1
     },
     {
       "name": "CRIM TRESPASS 1ST",
       "count": 15,
-      "pct": 1.1
+      "pct": 1
     },
     {
       "name": "DRUG COURT SANCTIONS",
       "count": 15,
-      "pct": 1.1
+      "pct": 1
     }
   ],
   "topAgencies": [
     {
       "name": "LCSO",
       "count": 177,
-      "pct": 25.4,
+      "pct": 25.3,
       "label": "Lewis County Sheriff's Office"
     },
     {
@@ -295,8 +295,8 @@
     },
     {
       "name": "WINL",
-      "count": 18,
-      "pct": 2.6,
+      "count": 19,
+      "pct": 2.7,
       "label": "Winlock Police"
     },
     {
@@ -351,8 +351,8 @@
     },
     {
       "name": "WLM",
-      "count": 37,
-      "pct": 2.6,
+      "count": 39,
+      "pct": 2.8,
       "label": "Winlock Municipal Court"
     },
     {
@@ -457,13 +457,13 @@
   "bondTypes": [
     {
       "name": "Cash or Bond",
-      "count": 412,
-      "pct": 29.2
+      "count": 414,
+      "pct": 29.3
     },
     {
       "name": "Included",
       "count": 259,
-      "pct": 18.4
+      "pct": 18.3
     },
     {
       "name": "Serving Time",
@@ -478,7 +478,7 @@
     {
       "name": "Released by Court",
       "count": 146,
-      "pct": 10.4
+      "pct": 10.3
     },
     {
       "name": "Appearance Bond",
@@ -546,15 +546,15 @@
         "count": 16
       }
     ],
-    "currentMedianDaysHeld": 28.4,
+    "currentMedianDaysHeld": 28.3,
     "currentLongestDaysHeld": 822.4
   },
   "bond": {
-    "withBond": 103,
+    "withBond": 104,
     "noBond": 43,
-    "medianBond": 30000,
+    "medianBond": 27500,
     "maxBond": 3000000,
-    "totalBond": 19116000
+    "totalBond": 19117500
   },
   "chargesPerBooking": 2
 }

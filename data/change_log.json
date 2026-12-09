@@ -1,5 +1,39 @@
 [
   {
+    "id": "415774-20261208194400",
+    "inmateNumber": "415774",
+    "name": "NAPLE, THOMAS MATTHEW",
+    "bookedAt": "2026-12-08T19:44:00",
+    "arrestingAgency": "WINL",
+    "bondTotal": 1500,
+    "charges": [
+      {
+        "description": "DWLS 3RD DEGREE",
+        "arrestDate": "2026-12-08T19:44:00",
+        "arrestingAgency": "WINL",
+        "court": "WLM",
+        "billingAgency": "WINL",
+        "bondType": "Cash or Bond",
+        "bondAmount": 500,
+        "warrantNumber": "6A0448744"
+      },
+      {
+        "description": "Drive w/o req ignition intrlck",
+        "arrestDate": "2026-12-08T19:44:00",
+        "arrestingAgency": "WINL",
+        "court": "WLM",
+        "billingAgency": "WINL",
+        "bondType": "Cash or Bond",
+        "bondAmount": 1000,
+        "warrantNumber": "6A0448744"
+      }
+    ],
+    "status": "in_custody",
+    "firstSeen": "2026-12-09T02:17:15",
+    "releasedAt": null,
+    "baseline": false
+  },
+  {
     "id": "424104-20261208192800",
     "inmateNumber": "424104",
     "name": "COLLINS, ZEEDIE ROCHELE",
