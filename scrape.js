@@ -6,7 +6,8 @@ import { nowLocalIso } from './utils.js';
 import { buildStats } from './stats.js';
 
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
-const STORAGE_DIR = path.join(__dirname, 'data');
+// DATA_DIR exists so tests can run against a throwaway folder.
+const STORAGE_DIR = process.env.DATA_DIR || path.join(__dirname, 'data');
 fs.mkdirSync(STORAGE_DIR, { recursive: true });
 
 const LOG_FILE    = path.join(STORAGE_DIR, 'change_log.json');
@@ -56,6 +57,50 @@ const SPLIT_BOOKINGS = [
   ['424049-20261206021500', '424049-20261206024100'],
 ];
 
+// Second one-time repair (2026-12-09 audit): 6 more split bookings that the
+// list above missed because the old two-day release retry had already stamped
+// the person's one real release onto the false one, so both rows ended up
+// 'official' with the same release time and destination. Confirmed from the
+// data's git history: each original was released 'observed' in the same run
+// its corrected duplicate first appeared, and the releases page listed no
+// release for it then. Merged the same way as above. Only acts while both
+// rows exist and still match exactly, so it's safe to repeat.
+const UPGRADED_SPLITS = [
+  ['397695-20261128143400', '397695-20261128133000'],
+  ['285165-20261121124352', '285165-20261121120400'],
+  ['387136-20261116003500', '387136-20261117003500'],
+  ['401550-20261114192100', '401550-20261113192100'],
+  ['423079-20261025081133', '423079-20261025070900'],
+  ['392567-20261013170200', '392567-20261014134416'],
+];
+const chargeList = e => JSON.stringify((e.charges || []).map(c => c.description));
+
+function repairUpgradedSplits(log) {
+  for (const [origId, dupId] of UPGRADED_SPLITS) {
+    const orig = log.find(e => e.id === origId);
+    const dup = log.find(e => e.id === dupId);
+    if (!orig || !dup) continue;
+    const looksSplit = orig.inmateNumber === dup.inmateNumber &&
+      orig.status === 'released' && dup.status === 'released' &&
+      orig.releaseSource === 'official' && dup.releaseSource === 'official' &&
+      orig.releasedAt === dup.releasedAt && orig.releasedTo === dup.releasedTo &&
+      chargeList(orig) === chargeList(dup) && orig.firstSeen < dup.firstSeen;
+    if (!looksSplit) {
+      console.error(`  REPAIR SKIPPED: ${origId} / ${dupId} no longer look like one booking split in two`);
+      continue;
+    }
+    Object.assign(orig, {
+      name: dup.name,
+      bookedAt: dup.bookedAt,
+      arrestingAgency: dup.arrestingAgency || orig.arrestingAgency,
+      bondTotal: dup.bondTotal ?? orig.bondTotal,
+      charges: dup.charges.length ? dup.charges : orig.charges,
+    });
+    log.splice(log.indexOf(dup), 1);
+    console.log(`  REPAIRED: merged ${dupId} into ${origId} (corrected booking time, duplicate release removed)`);
+  }
+}
+
 function repairCorrectedBookings(log) {
   for (const [origId, dupId] of SPLIT_BOOKINGS) {
     const orig = log.find(e => e.id === origId);
@@ -102,6 +147,7 @@ async function run() {
   }
 
   repairCorrectedBookings(log);
+  repairUpgradedSplits(log);
 
   // When the previous run finished. A booking time at or before it was already
   // on the page last run, so a changed time on a known person is a correction.
@@ -186,9 +232,24 @@ async function run() {
   // the person by name; otherwise it's the scrape where they went missing
   // (accurate to ~30 min). releaseSource records which one we used.
   const recentReleases = await fetchRecentReleases();
+  // The releases page has no inmate number, so a release is matched by name,
+  // after the booking began, and no later than this person's next booking:
+  // a release after that belongs to the next booking. (Without that bound the
+  // two-day retry once stamped a person's one real release onto a false
+  // release of the same stay, 6 times between 2026-10-25 and 11-30.)
+  function nextBookingAt(entry) {
+    let next = null;
+    for (const e of log) {
+      if (e.inmateNumber !== entry.inmateNumber || e.id === entry.id) continue;
+      if ((e.bookedAt || '') > (entry.bookedAt || '') && (!next || e.bookedAt < next)) next = e.bookedAt;
+    }
+    return next;
+  }
   function officialRelease(entry) {
+    const until = nextBookingAt(entry);
     const matches = recentReleases.filter(r =>
-      r.name === entry.name && r.releasedAt && r.releasedAt >= (entry.bookedAt || '')
+      r.name === entry.name && r.releasedAt && r.releasedAt >= (entry.bookedAt || '') &&
+      (!until || r.releasedAt <= until)
     );
     return matches.length === 1 ? matches[0] : null; // ambiguous = don't guess
   }
