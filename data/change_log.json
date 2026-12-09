@@ -12,7 +12,7 @@
         "arrestDate": "2026-12-08T19:44:00",
         "arrestingAgency": "WINL",
         "court": "WLM",
-        "billingAgency": "WINL",
+        "billingAgency": "TOL",
         "bondType": "Cash or Bond",
         "bondAmount": 500,
         "warrantNumber": "6A0448744"
@@ -22,7 +22,7 @@
         "arrestDate": "2026-12-08T19:44:00",
         "arrestingAgency": "WINL",
         "court": "WLM",
-        "billingAgency": "WINL",
+        "billingAgency": "TOL",
         "bondType": "Cash or Bond",
         "bondAmount": 1000,
         "warrantNumber": "6A0448744"
