@@ -1,5 +1,30 @@
 # Lewis Jail Roster — Project Context
 
+## Standing rules (every session, before any work)
+1. Always paste the full, real diff (`git diff` output). Never a summary.
+2. Never commit until the user replies "commit".
+3. A release labeled `official` must have a release time that actually
+   parses. Otherwise it's `observed` (our scrape time).
+4. Test edge cases and list the actual cases run: blank, unparseable, small
+   populations, reappearance (a released booking listed again), rebuild/error
+   pages.
+5. Flag anything uncertain and ask, instead of deciding silently.
+6. `git pull` before auditing, so the checkout matches deployed `main`.
+7. Do data repairs inside the scraper (idempotent, only acting while the bad
+   rows still exist), never as hand edits to `data/`: the cron commits data
+   every run. After a repair merges, check the next run kept the counts.
+
+## Pending verification
+Built and merged but not yet seen in production. Remove an item once it's
+confirmed, noting the date and evidence.
+1. **Upgraded-split repair** (`repairUpgradedSplits()`, merged 2026-12-09):
+   the first run after the merge should log 6 `REPAIRED` lines and go from
+   702 rows to 696 plus that run's new bookings; the run after it should log
+   none.
+2. **Reappearance** (added 2026-12-09): the first real `REAPPEARED` line in a
+   run log. Check that booking keeps its earlier release in
+   `releaseReversals` and has no duplicate record.
+
 ## What it is
 A public jail roster monitor for Lewis County, WA, built from the same
 template as `recordwatch/cowlitz-county-monitor` (itself modeled on the Kitsap
@@ -37,7 +62,10 @@ releases, and serves a static site.
   same-name entry on the releases page released after their booking time
   and no later than that person's next booking (same inmate number), since a
   release after that belongs to the next booking. Found →
-  `releaseSource: 'official'` with `releasedTo`. Not found or ambiguous →
+  `releaseSource: 'official'` with `releasedTo`. Only a release time that
+  parses (`YYYY-MM-DDTHH:MM:SS`) counts as a match, since `toLocalIso()`
+  returns the raw text when it doesn't (fixed 2026-12-09; 0 bad values in
+  the data then). Not found, unparseable or ambiguous →
   `releaseSource: 'observed'` (scrape time, ~30 min accuracy), and later runs
   retry the match for two days. The next-booking bound was added 2026-12-09:
   without it the retry stamped a person's one real release onto a false
@@ -48,8 +76,11 @@ releases, and serves a static site.
   appeared). Two similar-looking pairs are real rebookings and are left as
   they are: 418267 (2026-10-11 / 10-12) and 423987 (2026-12-03 / 12-07),
   where the first booking was released `official` when it ended.
-- Tests: `npm test` (end-to-end runs of `scrape.js` against saved pages in a
-  throwaway `DATA_DIR`).
+- Reappearance: if a booking marked released is listed again, it goes back
+  to `in_custody`, the run logs `REAPPEARED`, and the undone release is kept
+  in `releaseReversals` (`{ releasedAt, releaseSource, releasedTo,
+  reversedAt }`, oldest first; added 2026-12-09, same as Clark). Before that
+  the release was silently erased. 0 reversals in the data then.
 - Names contain non-breaking spaces (U+00A0) between given names. `clean()`
   normalizes them; compare cleaned names only.
 - No demographics, no housing location, no booking-level bond total
@@ -74,8 +105,9 @@ releases, and serves a static site.
   fails the run with nothing written. A changed charge sub-table header logs
   the error and keeps the charges we have. A changed releases header logs it
   and release times fall back to `observed` (retried for two days).
-- Tests: `npm test` (parser header checks, and end-to-end runs of
-  `scrape.js` against built pages in a throwaway `DATA_DIR`).
+- Tests: `npm test` (parser header checks, release matching, release labels
+  and reappearance: end-to-end runs of `scrape.js` against built pages in a
+  throwaway `DATA_DIR`).
 
 ## Scheduling (important)
 - GitHub's own `schedule:` cron is unreliable for small repos — Kitsap's

@@ -229,6 +229,21 @@ async function run() {
       continue;
     }
 
+    // Listed again after we marked them released: undo the release, but keep
+    // a record of it in releaseReversals (oldest first) instead of erasing it.
+    if (existing.status === 'released') {
+      console.log(`  REAPPEARED: ${existing.name} (${existing.inmateNumber}), release at ${existing.releasedAt} undone`);
+      existing.releaseReversals = [
+        ...(existing.releaseReversals || []),
+        {
+          releasedAt: existing.releasedAt,
+          releaseSource: existing.releaseSource,
+          releasedTo: existing.releasedTo ?? null,
+          reversedAt: now
+        }
+      ];
+    }
+
     // Still in custody: refresh fields that change during a stay (cell moves,
     // added charges, bond set). Keep old charges if the page shows none, so a
     // flaky render never wipes good data.
@@ -261,8 +276,10 @@ async function run() {
   }
   function officialRelease(entry) {
     const until = nextBookingAt(entry);
+    // Only a release time that parsed counts: toLocalIso() returns the raw
+    // text when it doesn't match, and that must never be labeled official.
     const matches = recentReleases.filter(r =>
-      r.name === entry.name && r.releasedAt && r.releasedAt >= (entry.bookedAt || '') &&
+      r.name === entry.name && VALID_TIME.test(r.releasedAt || '') && r.releasedAt >= (entry.bookedAt || '') &&
       (!until || r.releasedAt <= until)
     );
     return matches.length === 1 ? matches[0] : null; // ambiguous = don't guess
