@@ -31,7 +31,9 @@
     "status": "in_custody",
     "firstSeen": "2026-12-08T21:49:15",
     "releasedAt": null,
-    "baseline": false
+    "baseline": false,
+    "releasedTo": null,
+    "releaseSource": null
   },
   {
     "id": "396898-20261208105000",
@@ -68,6 +70,40 @@
     "baseline": false,
     "releasedTo": null,
     "releaseSource": null
+  },
+  {
+    "id": "408611-20261208100800",
+    "inmateNumber": "408611",
+    "name": "REYES-CHAVELAS, NORIBERTO",
+    "bookedAt": "2026-12-08T10:08:00",
+    "arrestingAgency": "LCSO",
+    "bondTotal": null,
+    "charges": [
+      {
+        "description": "DUI/FTA",
+        "arrestDate": "2026-12-08T10:08:00",
+        "arrestingAgency": "LCSO",
+        "court": null,
+        "billingAgency": null,
+        "bondType": null,
+        "bondAmount": null,
+        "warrantNumber": null
+      },
+      {
+        "description": "NVOL - Without ID/fta",
+        "arrestDate": "2026-12-08T10:08:00",
+        "arrestingAgency": "LCSO",
+        "court": null,
+        "billingAgency": null,
+        "bondType": null,
+        "bondAmount": null,
+        "warrantNumber": null
+      }
+    ],
+    "status": "in_custody",
+    "firstSeen": "2026-12-08T22:17:17",
+    "releasedAt": null,
+    "baseline": false
   },
   {
     "id": "53617-20261208080600",
