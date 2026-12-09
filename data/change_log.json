@@ -110,12 +110,12 @@
         "warrantNumber": "6A0448744"
       }
     ],
-    "status": "in_custody",
+    "status": "released",
     "firstSeen": "2026-12-09T02:17:15",
-    "releasedAt": null,
+    "releasedAt": "2026-12-09T12:45:32",
     "baseline": false,
-    "releasedTo": null,
-    "releaseSource": null
+    "releasedTo": "SELF",
+    "releaseSource": "official"
   },
   {
     "id": "424104-20261208192800",
@@ -293,7 +293,7 @@
     "name": "SMITH, MEGAN ROSE LOUISE",
     "bookedAt": "2026-12-08T05:16:00",
     "arrestingAgency": "JAIL",
-    "bondTotal": null,
+    "bondTotal": 10000,
     "charges": [
       {
         "description": "DWLS 3RD DEGREE/FTA",
@@ -301,8 +301,8 @@
         "arrestingAgency": "JAIL",
         "court": "LCD",
         "billingAgency": "LC",
-        "bondType": "No Bail",
-        "bondAmount": null,
+        "bondType": "Cash or Bond",
+        "bondAmount": 5000,
         "warrantNumber": "6A0289217"
       },
       {
@@ -311,8 +311,8 @@
         "arrestingAgency": "JAIL",
         "court": "LCD",
         "billingAgency": "LC",
-        "bondType": "No Bail",
-        "bondAmount": null,
+        "bondType": "Cash or Bond",
+        "bondAmount": 5000,
         "warrantNumber": "XZ0628561"
       }
     ],
@@ -4262,7 +4262,7 @@
         "court": "LCD",
         "billingAgency": "WSP",
         "bondType": "Cash or Bond",
-        "bondAmount": 10000,
+        "bondAmount": null,
         "warrantNumber": "T00756971"
       },
       {
@@ -4272,7 +4272,7 @@
         "court": "LCD",
         "billingAgency": "LC",
         "bondType": "Cash or Bond",
-        "bondAmount": 10000,
+        "bondAmount": null,
         "warrantNumber": "6A0413587"
       }
     ],
