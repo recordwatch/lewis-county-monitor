@@ -1,5 +1,39 @@
 [
   {
+    "id": "372657-20261208110000",
+    "inmateNumber": "372657",
+    "name": "ROUNDABUSH, KENNETH E",
+    "bookedAt": "2026-12-08T11:00:00",
+    "arrestingAgency": "JAIL",
+    "bondTotal": null,
+    "charges": [
+      {
+        "description": "DWLS 3RD DEGREE/FTA",
+        "arrestDate": "2026-12-08T11:00:00",
+        "arrestingAgency": "JAIL",
+        "court": "LCD",
+        "billingAgency": "LC",
+        "bondType": "Serving Time",
+        "bondAmount": null,
+        "warrantNumber": "1A0725148"
+      },
+      {
+        "description": "Drive w/o req intrlck/FTA",
+        "arrestDate": "2026-12-08T11:00:00",
+        "arrestingAgency": "JAIL",
+        "court": "LCD",
+        "billingAgency": "LC",
+        "bondType": "Serving Time",
+        "bondAmount": null,
+        "warrantNumber": "1A0725148"
+      }
+    ],
+    "status": "in_custody",
+    "firstSeen": "2026-12-08T21:49:15",
+    "releasedAt": null,
+    "baseline": false
+  },
+  {
     "id": "396898-20261208105000",
     "inmateNumber": "396898",
     "name": "TURNING ROBE, ROSALENE E",
