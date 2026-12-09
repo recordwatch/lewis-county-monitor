@@ -34,10 +34,22 @@ releases, and serves a static site.
   false release plus a duplicate; the 9 existing pairs are merged by
   `repairCorrectedBookings()` in `scrape.js`.
 - Release time: when someone leaves the roster we look for exactly one
-  same-name entry on the releases page released after their booking time.
-  Found → `releaseSource: 'official'` with `releasedTo`. Not found or
-  ambiguous → `releaseSource: 'observed'` (scrape time, ~30 min accuracy),
-  and later runs retry the match for two days.
+  same-name entry on the releases page released after their booking time
+  and no later than that person's next booking (same inmate number), since a
+  release after that belongs to the next booking. Found →
+  `releaseSource: 'official'` with `releasedTo`. Not found or ambiguous →
+  `releaseSource: 'observed'` (scrape time, ~30 min accuracy), and later runs
+  retry the match for two days. The next-booking bound was added 2026-12-09:
+  without it the retry stamped a person's one real release onto a false
+  release of the same stay. That left 6 split bookings with both halves
+  `official`, which `repairUpgradedSplits()` merges (`UPGRADED_SPLITS` in
+  `scrape.js`; each confirmed from the data's git history: the original was
+  released `observed` in the same run its corrected duplicate first
+  appeared). Two similar-looking pairs are real rebookings and are left as
+  they are: 418267 (2026-10-11 / 10-12) and 423987 (2026-12-03 / 12-07),
+  where the first booking was released `official` when it ended.
+- Tests: `npm test` (end-to-end runs of `scrape.js` against saved pages in a
+  throwaway `DATA_DIR`).
 - Names contain non-breaking spaces (U+00A0) between given names. `clean()`
   normalizes them; compare cleaned names only.
 - No demographics, no housing location, no booking-level bond total
