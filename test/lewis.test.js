@@ -82,18 +82,20 @@ import { fileURLToPath } from 'node:url';
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 
 // n people in custody last run (numbers 1001..1000+n), booked 12/03 20:15.
-function scrapeWith(n, rosterHtml, env = {}) {
+// opts.releases: rows for the releases page; opts.seed(log): edit the stored log first.
+function scrapeWith(n, rosterHtml, env = {}, opts = {}) {
   const dir = fs.mkdtempSync(path.join(os.tmpdir(), 'lewis-test-'));
   const log = Array.from({ length: n }, (_, i) => ({
     id: `${1001 + i}-20261203201500`, inmateNumber: String(1001 + i), name: `LAST${i + 1}, FIRST`,
     bookedAt: '2026-12-03T20:15:00', arrestingAgency: 'LCSO', bondTotal: 2500, charges: [],
     status: 'in_custody', firstSeen: '2026-12-03T20:47:00', releasedAt: null, baseline: false,
   }));
+  opts.seed?.(log);
   fs.mkdirSync(path.join(dir, 'data'));
   fs.writeFileSync(path.join(dir, 'data/change_log.json'), JSON.stringify(log));
   fs.writeFileSync(path.join(dir, 'data/status.json'), JSON.stringify({ inCustody: n, lastUpdated: '2026-12-09T10:00:00' }));
   fs.writeFileSync(path.join(dir, 'roster.html'), rosterHtml);
-  fs.writeFileSync(path.join(dir, 'releases.html'), releasesPage([]));
+  fs.writeFileSync(path.join(dir, 'releases.html'), releasesPage(opts.releases ?? []));
   let code = 0, out = '';
   try {
     out = execFileSync('node', ['scrape.js'], { cwd: ROOT, encoding: 'utf8', stdio: ['ignore', 'pipe', 'pipe'],
@@ -102,7 +104,7 @@ function scrapeWith(n, rosterHtml, env = {}) {
   } catch (e) { code = e.status; out = `${e.stdout}${e.stderr}`; }
   const after = JSON.parse(fs.readFileSync(path.join(dir, 'data/change_log.json'), 'utf8'));
   fs.rmSync(dir, { recursive: true, force: true });
-  return { code, out, rows: after.length, released: after.filter(e => e.status === 'released').length };
+  return { code, out, after, rows: after.length, released: after.filter(e => e.status === 'released').length };
 }
 
 const people = (from, to) => Array.from({ length: to - from + 1 }, (_, i) => person(from + i));
@@ -155,4 +157,55 @@ test('empty roster or a maintenance page -> stops, nothing written', () => {
   const r = scrapeWith(8, '<html><body>Site maintenance</body></html>');
   assert.equal(r.code, 1);
   assert.match(r.out, /Roster: column headers changed/);
+});
+
+// ── Release labels and reappearance ──────────────────────────────────────────
+
+test('release time that parses -> official; one that does not -> observed', () => {
+  const ok = scrapeWith(3, rosterPage(people(1, 2)), {}, { releases: [{ name: 'LAST3, FIRST', releasedAt: '09:30:00 12/09/2026' }] });
+  assert.equal(ok.code, 0, ok.out);
+  const e = ok.after.find(x => x.inmateNumber === '1003');
+  assert.equal(e.releaseSource, 'official');
+  assert.equal(e.releasedAt, '2026-12-09T09:30:00');
+  for (const bad of ['Pending', '9:30 12/09/2026', '12/09/2026', '']) {
+    const r = scrapeWith(3, rosterPage(people(1, 2)), {}, { releases: [{ name: 'LAST3, FIRST', releasedAt: bad }] });
+    assert.equal(r.code, 0, r.out);
+    const x = r.after.find(y => y.inmateNumber === '1003');
+    assert.equal(x.status, 'released', JSON.stringify(bad));
+    assert.equal(x.releaseSource, 'observed', JSON.stringify(bad));
+    assert.match(x.releasedAt, /^\d{4}-\d{2}-\d{2}T\d{2}:\d{2}:\d{2}$/, JSON.stringify(bad));
+    assert.equal(x.releasedTo, null, JSON.stringify(bad));
+  }
+});
+
+test('reappearance: release undone, kept in releaseReversals, logged, no duplicate', () => {
+  const seed = log => Object.assign(log[2], { status: 'released', releasedAt: '2026-12-08T09:30:00',
+    releasedTo: 'SELF', releaseSource: 'official' });
+  const r = scrapeWith(3, rosterPage(people(1, 3)), {}, { seed });
+  assert.equal(r.code, 0, r.out);
+  assert.match(r.out, /REAPPEARED: LAST3, FIRST \(1003\), release at 2026-12-08T09:30:00 undone/);
+  assert.equal(r.rows, 3, 'no duplicate record');
+  const e = r.after.find(x => x.inmateNumber === '1003');
+  assert.equal(e.status, 'in_custody');
+  assert.equal(e.releasedAt, null);
+  assert.equal(e.releaseSource, null);
+  assert.equal(e.releaseReversals.length, 1);
+  assert.deepEqual({ ...e.releaseReversals[0], reversedAt: undefined },
+    { releasedAt: '2026-12-08T09:30:00', releaseSource: 'official', releasedTo: 'SELF', reversedAt: undefined });
+  assert.match(e.releaseReversals[0].reversedAt, /^\d{4}-\d{2}-\d{2}T/);
+});
+
+test('reappearance twice: earlier reversals kept, oldest first', () => {
+  const seed = log => Object.assign(log[2], { status: 'released', releasedAt: '2026-12-09T08:00:00',
+    releasedTo: null, releaseSource: 'observed',
+    releaseReversals: [{ releasedAt: '2026-12-05T10:00:00', releaseSource: 'observed', releasedTo: null, reversedAt: '2026-12-05T10:30:00' }] });
+  const r = scrapeWith(3, rosterPage(people(1, 3)), {}, { seed });
+  const e = r.after.find(x => x.inmateNumber === '1003');
+  assert.deepEqual(e.releaseReversals.map(x => x.releasedAt), ['2026-12-05T10:00:00', '2026-12-09T08:00:00']);
+});
+
+test('someone still in custody: no REAPPEARED line, no releaseReversals added', () => {
+  const r = scrapeWith(3, rosterPage(people(1, 3)));
+  assert.doesNotMatch(r.out, /REAPPEARED/);
+  assert.ok(r.after.every(e => e.releaseReversals === undefined));
 });
