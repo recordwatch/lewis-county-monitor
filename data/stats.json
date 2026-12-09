@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-08T22:17:17",
+  "generatedAt": "2026-12-08T22:32:16",
   "monitoringSince": "2026-10-10T15:40:09",
   "totals": {
     "bookingsTracked": 698,
@@ -333,14 +333,14 @@
     },
     {
       "name": "LCD",
-      "count": 474,
-      "pct": 33.9,
+      "count": 476,
+      "pct": 34,
       "label": "Lewis County District Court"
     },
     {
       "name": "CNM",
       "count": 187,
-      "pct": 13.4,
+      "pct": 13.3,
       "label": "Centralia Municipal Court"
     },
     {
@@ -457,13 +457,13 @@
   "bondTypes": [
     {
       "name": "Cash or Bond",
-      "count": 410,
-      "pct": 29.1
+      "count": 411,
+      "pct": 29.2
     },
     {
       "name": "Included",
-      "count": 258,
-      "pct": 18.3
+      "count": 259,
+      "pct": 18.4
     },
     {
       "name": "Serving Time",
@@ -473,7 +473,7 @@
     {
       "name": "No Bail",
       "count": 195,
-      "pct": 13.9
+      "pct": 13.8
     },
     {
       "name": "Released by Court",
@@ -547,14 +547,14 @@
       }
     ],
     "currentMedianDaysHeld": 28.4,
-    "currentLongestDaysHeld": 822.2
+    "currentLongestDaysHeld": 822.3
   },
   "bond": {
-    "withBond": 101,
-    "noBond": 44,
-    "medianBond": 35000,
+    "withBond": 102,
+    "noBond": 43,
+    "medianBond": 32500,
     "maxBond": 3000000,
-    "totalBond": 19104900
+    "totalBond": 19115000
   },
   "chargesPerBooking": 2
 }
