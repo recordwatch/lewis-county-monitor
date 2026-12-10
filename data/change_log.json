@@ -12,7 +12,7 @@
         "arrestDate": "2026-12-09T16:28:00",
         "arrestingAgency": "CENT",
         "court": "CNM",
-        "billingAgency": null,
+        "billingAgency": "CENT",
         "bondType": "No Bail",
         "bondAmount": null,
         "warrantNumber": "6A0446264"
@@ -21,7 +21,9 @@
     "status": "in_custody",
     "firstSeen": "2026-12-09T21:17:15",
     "releasedAt": null,
-    "baseline": false
+    "baseline": false,
+    "releasedTo": null,
+    "releaseSource": null
   },
   {
     "id": "424111-20261209150000",
@@ -55,7 +57,9 @@
     "status": "in_custody",
     "firstSeen": "2026-12-09T21:17:15",
     "releasedAt": null,
-    "baseline": false
+    "baseline": false,
+    "releasedTo": null,
+    "releaseSource": null
   },
   {
     "id": "420887-20261209133000",
