@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-09T22:32:17",
+  "generatedAt": "2026-12-09T22:49:16",
   "monitoringSince": "2026-10-10T15:40:09",
   "totals": {
-    "bookingsTracked": 700,
-    "bookingsObserved": 551,
+    "bookingsTracked": 701,
+    "bookingsObserved": 552,
     "releasesObserved": 563,
-    "inCustody": 137,
-    "uniquePeople": 644
+    "inCustody": 138,
+    "uniquePeople": 645
   },
   "bookingsByDay": [
     {
@@ -156,7 +156,7 @@
     },
     {
       "date": "2026-12-09",
-      "booked": 6,
+      "booked": 7,
       "released": 16
     }
   ],
@@ -242,6 +242,11 @@
       "pct": 1.1
     },
     {
+      "name": "DUI/FTA",
+      "count": 15,
+      "pct": 1.1
+    },
+    {
       "name": "CRIM TRESPASS 1ST",
       "count": 15,
       "pct": 1.1
@@ -255,11 +260,6 @@
       "name": "DRUG COURT SANCTIONS",
       "count": 15,
       "pct": 1.1
-    },
-    {
-      "name": "ASSAULT 4TH DEGREE",
-      "count": 15,
-      "pct": 1.1
     }
   ],
   "topAgencies": [
@@ -271,14 +271,14 @@
     },
     {
       "name": "JAIL",
-      "count": 158,
-      "pct": 22.6,
+      "count": 159,
+      "pct": 22.7,
       "label": "Lewis County Jail"
     },
     {
       "name": "CENT",
       "count": 155,
-      "pct": 22.2,
+      "pct": 22.1,
       "label": "Centralia Police"
     },
     {
@@ -290,7 +290,7 @@
     {
       "name": "CHEH",
       "count": 78,
-      "pct": 11.2,
+      "pct": 11.1,
       "label": "Chehalis Police"
     },
     {
@@ -328,13 +328,13 @@
     {
       "name": "SUP",
       "count": 516,
-      "pct": 36.8,
+      "pct": 36.7,
       "label": "Lewis County Superior Court"
     },
     {
       "name": "LCD",
-      "count": 478,
-      "pct": 34,
+      "count": 479,
+      "pct": 34.1,
       "label": "Lewis County District Court"
     },
     {
@@ -346,7 +346,7 @@
     {
       "name": "CSM",
       "count": 92,
-      "pct": 6.6,
+      "pct": 6.5,
       "label": "Chehalis Municipal Court"
     },
     {
@@ -457,7 +457,7 @@
   "bondTypes": [
     {
       "name": "Cash or Bond",
-      "count": 408,
+      "count": 409,
       "pct": 28.9
     },
     {
@@ -478,7 +478,7 @@
     {
       "name": "Released by Court",
       "count": 149,
-      "pct": 10.6
+      "pct": 10.5
     },
     {
       "name": "Appearance Bond",
@@ -546,15 +546,15 @@
         "count": 16
       }
     ],
-    "currentMedianDaysHeld": 33.4,
+    "currentMedianDaysHeld": 32.2,
     "currentLongestDaysHeld": 823.3
   },
   "bond": {
-    "withBond": 97,
+    "withBond": 98,
     "noBond": 40,
-    "medianBond": 45100,
+    "medianBond": 40050,
     "maxBond": 3000000,
-    "totalBond": 18968850
+    "totalBond": 18978950
   },
   "chargesPerBooking": 2
 }
