@@ -3305,8 +3305,8 @@
         "arrestingAgency": "CENT",
         "court": "LCD",
         "billingAgency": "LC",
-        "bondType": "Cash or Bond",
-        "bondAmount": 10100,
+        "bondType": "Serving Time",
+        "bondAmount": null,
         "warrantNumber": "6A0064947"
       },
       {
@@ -3315,8 +3315,8 @@
         "arrestingAgency": "CENT",
         "court": "LCD",
         "billingAgency": "LC",
-        "bondType": "Cash or Bond",
-        "bondAmount": 10100,
+        "bondType": "Serving Time",
+        "bondAmount": null,
         "warrantNumber": "6A0241786"
       }
     ],
