@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-10T09:49:18",
+  "generatedAt": "2026-12-10T10:17:15",
   "monitoringSince": "2026-10-10T15:40:09",
   "totals": {
     "bookingsTracked": 704,
@@ -327,7 +327,7 @@
   "courts": [
     {
       "name": "SUP",
-      "count": 516,
+      "count": 517,
       "pct": 36.6,
       "label": "Lewis County Superior Court"
     },
@@ -457,7 +457,7 @@
   "bondTypes": [
     {
       "name": "Cash or Bond",
-      "count": 414,
+      "count": 415,
       "pct": 29.2
     },
     {
@@ -554,7 +554,7 @@
     "noBond": 38,
     "medianBond": 30000,
     "maxBond": 3000000,
-    "totalBond": 18987550
+    "totalBond": 19087550
   },
   "chargesPerBooking": 2
 }

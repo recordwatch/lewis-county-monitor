@@ -7837,7 +7837,7 @@
     "name": "KNIGHT, RICHARD DONALD",
     "bookedAt": "2026-11-11T16:27:00",
     "arrestingAgency": "LCSO",
-    "bondTotal": 250000,
+    "bondTotal": 350000,
     "charges": [
       {
         "description": "RAPE CHILD 3RD",
@@ -7858,6 +7858,16 @@
         "bondType": "Dismissed",
         "bondAmount": null,
         "warrantNumber": "DTP"
+      },
+      {
+        "description": "RAPE CHILD 3RD",
+        "arrestDate": "2026-11-11T16:27:00",
+        "arrestingAgency": "LCSO",
+        "court": "SUP",
+        "billingAgency": "LCSC",
+        "bondType": "Cash or Bond",
+        "bondAmount": 100000,
+        "warrantNumber": "2610063421"
       }
     ],
     "status": "in_custody",
