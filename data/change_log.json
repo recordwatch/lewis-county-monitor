@@ -90,12 +90,12 @@
         "warrantNumber": "6A0446264"
       }
     ],
-    "status": "in_custody",
+    "status": "released",
     "firstSeen": "2026-12-09T21:17:15",
-    "releasedAt": null,
+    "releasedAt": "2026-12-10T14:50:42",
     "baseline": false,
-    "releasedTo": null,
-    "releaseSource": null
+    "releasedTo": "SELF",
+    "releaseSource": "official"
   },
   {
     "id": "424111-20261209150000",
@@ -126,12 +126,12 @@
         "warrantNumber": "6A0442361"
       }
     ],
-    "status": "in_custody",
+    "status": "released",
     "firstSeen": "2026-12-09T21:17:15",
-    "releasedAt": null,
+    "releasedAt": "2026-12-10T14:43:22",
     "baseline": false,
-    "releasedTo": null,
-    "releaseSource": null
+    "releasedTo": "SELF",
+    "releaseSource": "official"
   },
   {
     "id": "424123-20261209143600",
@@ -305,7 +305,7 @@
     "name": "DUFFIN, ASHLEY NICOLE",
     "bookedAt": "2026-12-09T08:47:00",
     "arrestingAgency": "WASH",
-    "bondTotal": 3000,
+    "bondTotal": 50500,
     "charges": [
       {
         "description": "HIT AND RUN/ATTENDED VEHICLE",
@@ -314,7 +314,7 @@
         "court": "LCD",
         "billingAgency": "WSP",
         "bondType": "Cash or Bond",
-        "bondAmount": 1000,
+        "bondAmount": 50000,
         "warrantNumber": "T01034739"
       },
       {
@@ -323,8 +323,8 @@
         "arrestingAgency": "WASH",
         "court": "LCD",
         "billingAgency": "WSP",
-        "bondType": "Cash or Bond",
-        "bondAmount": 1000,
+        "bondType": "Included",
+        "bondAmount": null,
         "warrantNumber": "T01034739"
       },
       {
@@ -333,8 +333,8 @@
         "arrestingAgency": "WASH",
         "court": "LCD",
         "billingAgency": "WSP",
-        "bondType": "Cash or Bond",
-        "bondAmount": 500,
+        "bondType": "Included",
+        "bondAmount": null,
         "warrantNumber": "T01034739"
       },
       {
