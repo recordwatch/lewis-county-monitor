@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-10T15:32:16",
+  "generatedAt": "2026-12-10T15:49:18",
   "monitoringSince": "2026-10-10T15:40:09",
   "totals": {
     "bookingsTracked": 706,
@@ -472,8 +472,8 @@
     },
     {
       "name": "No Bail",
-      "count": 195,
-      "pct": 13.7
+      "count": 193,
+      "pct": 13.6
     },
     {
       "name": "Released by Court",
@@ -487,8 +487,8 @@
     },
     {
       "name": "Transferred to Prison",
-      "count": 29,
-      "pct": 2
+      "count": 31,
+      "pct": 2.2
     },
     {
       "name": "Dismissed",
