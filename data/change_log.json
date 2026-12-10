@@ -23655,7 +23655,7 @@
     "name": "JOHNSTON, JACOB DANIEL LEE",
     "bookedAt": "2026-08-04T20:55:00",
     "arrestingAgency": "LCSO",
-    "bondTotal": 10000,
+    "bondTotal": 50000,
     "charges": [
       {
         "description": "Protection Order Violation",
@@ -23674,7 +23674,7 @@
         "court": "SUP",
         "billingAgency": "LCSC",
         "bondType": "Cash or Bond",
-        "bondAmount": 10000,
+        "bondAmount": 50000,
         "warrantNumber": "2610041121"
       },
       {
