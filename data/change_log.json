@@ -1,5 +1,29 @@
 [
   {
+    "id": "258754-20261209112000",
+    "inmateNumber": "258754",
+    "name": "CORDERO, GREGORIO",
+    "bookedAt": "2026-12-09T11:20:00",
+    "arrestingAgency": "JAIL",
+    "bondTotal": 8000,
+    "charges": [
+      {
+        "description": "Assault 4th Degree",
+        "arrestDate": "2026-12-09T11:20:00",
+        "arrestingAgency": "JAIL",
+        "court": "CNM",
+        "billingAgency": "CENT",
+        "bondType": "Appearance Bond",
+        "bondAmount": 8000,
+        "warrantNumber": "4A0164825"
+      }
+    ],
+    "status": "in_custody",
+    "firstSeen": "2026-12-09T19:17:16",
+    "releasedAt": null,
+    "baseline": false
+  },
+  {
     "id": "332471-20261209084700",
     "inmateNumber": "332471",
     "name": "DUFFIN, ASHLEY NICOLE",
@@ -1034,12 +1058,12 @@
         "warrantNumber": "26-1-00478-21"
       }
     ],
-    "status": "in_custody",
+    "status": "released",
     "firstSeen": "2026-12-05T09:17:15",
-    "releasedAt": null,
+    "releasedAt": "2026-12-09T19:30:00",
     "baseline": false,
-    "releasedTo": null,
-    "releaseSource": null
+    "releasedTo": "SELF",
+    "releaseSource": "official"
   },
   {
     "id": "163158-20261204214000",
@@ -6794,12 +6818,12 @@
         "warrantNumber": "6A0120235"
       }
     ],
-    "status": "in_custody",
+    "status": "released",
     "firstSeen": "2026-11-14T20:32:16",
-    "releasedAt": null,
+    "releasedAt": "2026-12-09T19:30:00",
     "baseline": false,
-    "releasedTo": null,
-    "releaseSource": null
+    "releasedTo": "SELF",
+    "releaseSource": "official"
   },
   {
     "id": "420831-20261114100200",
