@@ -1,5 +1,29 @@
 [
   {
+    "id": "420887-20261209133000",
+    "inmateNumber": "420887",
+    "name": "HIPP, MARK SANDER",
+    "bookedAt": "2026-12-09T13:30:00",
+    "arrestingAgency": "JAIL",
+    "bondTotal": 50000,
+    "charges": [
+      {
+        "description": "ESC COMMUNITY CUSTODY",
+        "arrestDate": "2026-12-09T13:30:00",
+        "arrestingAgency": "JAIL",
+        "court": "SUP",
+        "billingAgency": "LCSC",
+        "bondType": "Cash or Bond",
+        "bondAmount": 50000,
+        "warrantNumber": "2610062321"
+      }
+    ],
+    "status": "in_custody",
+    "firstSeen": "2026-12-09T20:49:17",
+    "releasedAt": null,
+    "baseline": false
+  },
+  {
     "id": "258754-20261209112000",
     "inmateNumber": "258754",
     "name": "CORDERO, GREGORIO",
