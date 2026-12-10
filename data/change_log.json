@@ -175,23 +175,25 @@
     "name": "DOE, JOHN",
     "bookedAt": "2026-12-09T11:51:00",
     "arrestingAgency": "WASH",
-    "bondTotal": null,
+    "bondTotal": 1000,
     "charges": [
       {
         "description": "RECKLESS ENDANGER 2CD",
         "arrestDate": "2026-12-09T11:51:00",
         "arrestingAgency": "WASH",
-        "court": null,
-        "billingAgency": null,
-        "bondType": null,
-        "bondAmount": null,
-        "warrantNumber": null
+        "court": "LCD",
+        "billingAgency": "WSP",
+        "bondType": "Cash or Bond",
+        "bondAmount": 1000,
+        "warrantNumber": "T01036522"
       }
     ],
     "status": "in_custody",
     "firstSeen": "2026-12-10T08:49:16",
     "releasedAt": null,
-    "baseline": false
+    "baseline": false,
+    "releasedTo": null,
+    "releaseSource": null
   },
   {
     "id": "258754-20261209112000",

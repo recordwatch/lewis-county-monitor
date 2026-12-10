@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-10T08:49:16",
+  "generatedAt": "2026-12-10T09:17:22",
   "monitoringSince": "2026-10-10T15:40:09",
   "totals": {
     "bookingsTracked": 704,
@@ -333,8 +333,8 @@
     },
     {
       "name": "LCD",
-      "count": 481,
-      "pct": 34.1,
+      "count": 482,
+      "pct": 34.2,
       "label": "Lewis County District Court"
     },
     {
@@ -457,8 +457,8 @@
   "bondTypes": [
     {
       "name": "Cash or Bond",
-      "count": 413,
-      "pct": 29.1
+      "count": 414,
+      "pct": 29.2
     },
     {
       "name": "Included",
@@ -550,11 +550,11 @@
     "currentLongestDaysHeld": 823.7
   },
   "bond": {
-    "withBond": 100,
-    "noBond": 39,
-    "medianBond": 32500,
+    "withBond": 101,
+    "noBond": 38,
+    "medianBond": 30000,
     "maxBond": 3000000,
-    "totalBond": 18986550
+    "totalBond": 18987550
   },
   "chargesPerBooking": 2
 }
