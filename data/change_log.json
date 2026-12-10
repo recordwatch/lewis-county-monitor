@@ -67,7 +67,7 @@
     "name": "FORD III, JAMES DAVID",
     "bookedAt": "2026-12-09T14:36:00",
     "arrestingAgency": "CENT",
-    "bondTotal": 1000,
+    "bondTotal": 1500,
     "charges": [
       {
         "description": "HARASSMENT",
@@ -83,17 +83,19 @@
         "description": "Unlawful Bus Conduct",
         "arrestDate": "2026-12-09T14:36:00",
         "arrestingAgency": "CENT",
-        "court": null,
-        "billingAgency": null,
-        "bondType": null,
-        "bondAmount": null,
-        "warrantNumber": null
+        "court": "CNM",
+        "billingAgency": "CENT",
+        "bondType": "Cash or Bond",
+        "bondAmount": 500,
+        "warrantNumber": "6A0448622"
       }
     ],
     "status": "in_custody",
     "firstSeen": "2026-12-09T23:17:15",
     "releasedAt": null,
-    "baseline": false
+    "baseline": false,
+    "releasedTo": null,
+    "releaseSource": null
   },
   {
     "id": "420887-20261209133000",

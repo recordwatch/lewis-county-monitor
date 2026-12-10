@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-09T23:17:15",
+  "generatedAt": "2026-12-09T23:32:17",
   "monitoringSince": "2026-10-10T15:40:09",
   "totals": {
     "bookingsTracked": 702,
@@ -334,13 +334,13 @@
     {
       "name": "LCD",
       "count": 479,
-      "pct": 34.1,
+      "pct": 34,
       "label": "Lewis County District Court"
     },
     {
       "name": "CNM",
-      "count": 189,
-      "pct": 13.4,
+      "count": 190,
+      "pct": 13.5,
       "label": "Centralia Municipal Court"
     },
     {
@@ -457,7 +457,7 @@
   "bondTypes": [
     {
       "name": "Cash or Bond",
-      "count": 410,
+      "count": 411,
       "pct": 29
     },
     {
@@ -554,7 +554,7 @@
     "noBond": 40,
     "medianBond": 35000,
     "maxBond": 3000000,
-    "totalBond": 18979950
+    "totalBond": 18980450
   },
   "chargesPerBooking": 2
 }
