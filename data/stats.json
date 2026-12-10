@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-10T02:17:16",
+  "generatedAt": "2026-12-10T02:32:16",
   "monitoringSince": "2026-10-10T15:40:09",
   "totals": {
-    "bookingsTracked": 702,
-    "bookingsObserved": 553,
+    "bookingsTracked": 703,
+    "bookingsObserved": 554,
     "releasesObserved": 565,
-    "inCustody": 137,
-    "uniquePeople": 646
+    "inCustody": 138,
+    "uniquePeople": 647
   },
   "bookingsByDay": [
     {
@@ -156,7 +156,7 @@
     },
     {
       "date": "2026-12-10",
-      "booked": 0,
+      "booked": 1,
       "released": 2
     }
   ],
@@ -164,7 +164,7 @@
     {
       "name": "DUI",
       "count": 115,
-      "pct": 8.1
+      "pct": 8
     },
     {
       "name": "DWLS 3RD DEGREE",
@@ -178,12 +178,12 @@
     },
     {
       "name": "DWLS 3RD DEGREE/FTA",
-      "count": 60,
-      "pct": 4.2
+      "count": 61,
+      "pct": 4.3
     },
     {
       "name": "POSS of Controlled Substance",
-      "count": 58,
+      "count": 59,
       "pct": 4.1
     },
     {
@@ -199,7 +199,7 @@
     {
       "name": "ASSAULT 4TH DEGREE/DV",
       "count": 35,
-      "pct": 2.5
+      "pct": 2.4
     },
     {
       "name": "THEFT 3RD DEG",
@@ -219,7 +219,7 @@
     {
       "name": "RESISTING ARREST",
       "count": 25,
-      "pct": 1.8
+      "pct": 1.7
     },
     {
       "name": "USE PARAPHERNALIA/FTA",
@@ -244,41 +244,41 @@
     {
       "name": "DUI/FTA",
       "count": 15,
-      "pct": 1.1
+      "pct": 1
     },
     {
       "name": "CRIM TRESPASS 1ST",
       "count": 15,
-      "pct": 1.1
+      "pct": 1
     },
     {
       "name": "DWLS 2ND DEGREE",
       "count": 15,
-      "pct": 1.1
+      "pct": 1
     },
     {
       "name": "DRUG COURT SANCTIONS",
       "count": 15,
-      "pct": 1.1
+      "pct": 1
     }
   ],
   "topAgencies": [
     {
       "name": "LCSO",
-      "count": 173,
-      "pct": 24.7,
+      "count": 174,
+      "pct": 24.8,
       "label": "Lewis County Sheriff's Office"
     },
     {
       "name": "JAIL",
       "count": 159,
-      "pct": 22.7,
+      "pct": 22.6,
       "label": "Lewis County Jail"
     },
     {
       "name": "CENT",
       "count": 156,
-      "pct": 22.3,
+      "pct": 22.2,
       "label": "Centralia Police"
     },
     {
@@ -328,13 +328,13 @@
     {
       "name": "SUP",
       "count": 516,
-      "pct": 36.7,
+      "pct": 36.6,
       "label": "Lewis County Superior Court"
     },
     {
       "name": "LCD",
-      "count": 479,
-      "pct": 34,
+      "count": 481,
+      "pct": 34.1,
       "label": "Lewis County District Court"
     },
     {
@@ -457,13 +457,13 @@
   "bondTypes": [
     {
       "name": "Cash or Bond",
-      "count": 411,
-      "pct": 29
+      "count": 413,
+      "pct": 29.1
     },
     {
       "name": "Included",
       "count": 254,
-      "pct": 18
+      "pct": 17.9
     },
     {
       "name": "Serving Time",
@@ -546,15 +546,15 @@
         "count": 18
       }
     ],
-    "currentMedianDaysHeld": 30.3,
+    "currentMedianDaysHeld": 30,
     "currentLongestDaysHeld": 823.4
   },
   "bond": {
-    "withBond": 99,
+    "withBond": 100,
     "noBond": 38,
-    "medianBond": 35000,
+    "medianBond": 32500,
     "maxBond": 3000000,
-    "totalBond": 18980450
+    "totalBond": 18986550
   },
   "chargesPerBooking": 2
 }
