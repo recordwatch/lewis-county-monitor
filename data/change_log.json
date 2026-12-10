@@ -603,7 +603,7 @@
     "name": "HUMPHREY, MEGAN NICOLE",
     "bookedAt": "2026-12-07T16:45:00",
     "arrestingAgency": "JAIL",
-    "bondTotal": null,
+    "bondTotal": 25000,
     "charges": [
       {
         "description": "CONSP TO VUCSA/FTA",
@@ -611,8 +611,8 @@
         "arrestingAgency": "JAIL",
         "court": "SUP",
         "billingAgency": "LCSC",
-        "bondType": "No Bail",
-        "bondAmount": null,
+        "bondType": "Cash or Bond",
+        "bondAmount": 25000,
         "warrantNumber": "2610045321"
       }
     ],
