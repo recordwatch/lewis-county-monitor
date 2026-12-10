@@ -62,6 +62,40 @@
     "releaseSource": null
   },
   {
+    "id": "424123-20261209143600",
+    "inmateNumber": "424123",
+    "name": "FORD III, JAMES DAVID",
+    "bookedAt": "2026-12-09T14:36:00",
+    "arrestingAgency": "CENT",
+    "bondTotal": 1000,
+    "charges": [
+      {
+        "description": "HARASSMENT",
+        "arrestDate": "2026-12-09T14:36:00",
+        "arrestingAgency": "CENT",
+        "court": "CNM",
+        "billingAgency": "CENT",
+        "bondType": "Cash or Bond",
+        "bondAmount": 1000,
+        "warrantNumber": "6A0448622"
+      },
+      {
+        "description": "Unlawful Bus Conduct",
+        "arrestDate": "2026-12-09T14:36:00",
+        "arrestingAgency": "CENT",
+        "court": null,
+        "billingAgency": null,
+        "bondType": null,
+        "bondAmount": null,
+        "warrantNumber": null
+      }
+    ],
+    "status": "in_custody",
+    "firstSeen": "2026-12-09T23:17:15",
+    "releasedAt": null,
+    "baseline": false
+  },
+  {
     "id": "420887-20261209133000",
     "inmateNumber": "420887",
     "name": "HIPP, MARK SANDER",
@@ -135,7 +169,9 @@
     "status": "in_custody",
     "firstSeen": "2026-12-09T22:49:16",
     "releasedAt": null,
-    "baseline": false
+    "baseline": false,
+    "releasedTo": null,
+    "releaseSource": null
   },
   {
     "id": "332471-20261209084700",
