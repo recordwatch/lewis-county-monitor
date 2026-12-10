@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-10T14:17:16",
+  "generatedAt": "2026-12-10T14:32:15",
   "monitoringSince": "2026-10-10T15:40:09",
   "totals": {
-    "bookingsTracked": 705,
-    "bookingsObserved": 556,
+    "bookingsTracked": 706,
+    "bookingsObserved": 557,
     "releasesObserved": 566,
-    "inCustody": 139,
-    "uniquePeople": 649
+    "inCustody": 140,
+    "uniquePeople": 650
   },
   "bookingsByDay": [
     {
@@ -151,7 +151,7 @@
     },
     {
       "date": "2026-12-09",
-      "booked": 9,
+      "booked": 10,
       "released": 16
     },
     {
@@ -278,13 +278,13 @@
     {
       "name": "CENT",
       "count": 156,
-      "pct": 22.2,
+      "pct": 22.1,
       "label": "Centralia Police"
     },
     {
       "name": "WASH",
-      "count": 88,
-      "pct": 12.5,
+      "count": 89,
+      "pct": 12.6,
       "label": "Washington State Patrol"
     },
     {
@@ -333,14 +333,14 @@
     },
     {
       "name": "LCD",
-      "count": 482,
-      "pct": 34.1,
+      "count": 483,
+      "pct": 34.2,
       "label": "Lewis County District Court"
     },
     {
       "name": "CNM",
       "count": 190,
-      "pct": 13.5,
+      "pct": 13.4,
       "label": "Centralia Municipal Court"
     },
     {
@@ -472,7 +472,7 @@
     },
     {
       "name": "No Bail",
-      "count": 194,
+      "count": 195,
       "pct": 13.7
     },
     {
@@ -546,12 +546,12 @@
         "count": 18
       }
     ],
-    "currentMedianDaysHeld": 30.1,
+    "currentMedianDaysHeld": 30,
     "currentLongestDaysHeld": 823.9
   },
   "bond": {
     "withBond": 101,
-    "noBond": 38,
+    "noBond": 39,
     "medianBond": 30000,
     "maxBond": 3000000,
     "totalBond": 19111050

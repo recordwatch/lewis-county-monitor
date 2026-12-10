@@ -21,7 +21,9 @@
     "status": "in_custody",
     "firstSeen": "2026-12-10T14:17:16",
     "releasedAt": null,
-    "baseline": false
+    "baseline": false,
+    "releasedTo": null,
+    "releaseSource": null
   },
   {
     "id": "104422-20261210000400",
@@ -218,6 +220,30 @@
     "baseline": false,
     "releasedTo": null,
     "releaseSource": null
+  },
+  {
+    "id": "424143-20261209115100",
+    "inmateNumber": "424143",
+    "name": "BESS, CASEY D",
+    "bookedAt": "2026-12-09T11:51:00",
+    "arrestingAgency": "WASH",
+    "bondTotal": null,
+    "charges": [
+      {
+        "description": "RECKLESS ENDANGER 2CD",
+        "arrestDate": "2026-12-09T11:51:00",
+        "arrestingAgency": "WASH",
+        "court": "LCD",
+        "billingAgency": "WSP",
+        "bondType": "No Bail",
+        "bondAmount": null,
+        "warrantNumber": "T01036522"
+      }
+    ],
+    "status": "in_custody",
+    "firstSeen": "2026-12-10T14:32:15",
+    "releasedAt": null,
+    "baseline": false
   },
   {
     "id": "258754-20261209112000",
