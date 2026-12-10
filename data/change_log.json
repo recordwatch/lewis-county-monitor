@@ -2827,7 +2827,7 @@
         "arrestingAgency": "DOC",
         "court": "SUP",
         "billingAgency": "LCSC",
-        "bondType": "No Bail",
+        "bondType": "Transferred to Prison",
         "bondAmount": null,
         "warrantNumber": "2610053721"
       },
