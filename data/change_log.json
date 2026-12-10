@@ -39,8 +39,8 @@
         "arrestingAgency": "LCSO",
         "court": "LCD",
         "billingAgency": "LC",
-        "bondType": "Cash or Bond",
-        "bondAmount": 1000,
+        "bondType": "Released by Court",
+        "bondAmount": null,
         "warrantNumber": "6A0449672"
       },
       {
@@ -49,8 +49,8 @@
         "arrestingAgency": "LCSO",
         "court": "LCD",
         "billingAgency": "LC",
-        "bondType": "Cash or Bond",
-        "bondAmount": 5100,
+        "bondType": "Serving Time",
+        "bondAmount": null,
         "warrantNumber": "6A0241793"
       },
       {
@@ -214,12 +214,12 @@
         "warrantNumber": "T01036522"
       }
     ],
-    "status": "in_custody",
+    "status": "released",
     "firstSeen": "2026-12-10T08:49:16",
-    "releasedAt": null,
+    "releasedAt": "2026-12-10T14:49:15",
     "baseline": false,
     "releasedTo": null,
-    "releaseSource": null
+    "releaseSource": "observed"
   },
   {
     "id": "424143-20261209115100",
@@ -243,7 +243,9 @@
     "status": "in_custody",
     "firstSeen": "2026-12-10T14:32:15",
     "releasedAt": null,
-    "baseline": false
+    "baseline": false,
+    "releasedTo": null,
+    "releaseSource": null
   },
   {
     "id": "258754-20261209112000",
@@ -285,8 +287,8 @@
         "arrestingAgency": "JAIL",
         "court": "LCD",
         "billingAgency": "LC",
-        "bondType": "Cash or Bond",
-        "bondAmount": 10100,
+        "bondType": "Serving Time",
+        "bondAmount": null,
         "warrantNumber": "23Y000008"
       }
     ],

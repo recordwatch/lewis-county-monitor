@@ -1,11 +1,11 @@
 {
-  "generatedAt": "2026-12-10T14:32:15",
+  "generatedAt": "2026-12-10T14:49:15",
   "monitoringSince": "2026-10-10T15:40:09",
   "totals": {
     "bookingsTracked": 706,
     "bookingsObserved": 557,
-    "releasesObserved": 566,
-    "inCustody": 140,
+    "releasesObserved": 567,
+    "inCustody": 139,
     "uniquePeople": 650
   },
   "bookingsByDay": [
@@ -157,7 +157,7 @@
     {
       "date": "2026-12-10",
       "booked": 2,
-      "released": 3
+      "released": 4
     }
   ],
   "topCharges": [
@@ -457,8 +457,8 @@
   "bondTypes": [
     {
       "name": "Cash or Bond",
-      "count": 415,
-      "pct": 29.2
+      "count": 412,
+      "pct": 29
     },
     {
       "name": "Included",
@@ -467,8 +467,8 @@
     },
     {
       "name": "Serving Time",
-      "count": 224,
-      "pct": 15.8
+      "count": 226,
+      "pct": 15.9
     },
     {
       "name": "No Bail",
@@ -477,8 +477,8 @@
     },
     {
       "name": "Released by Court",
-      "count": 149,
-      "pct": 10.5
+      "count": 150,
+      "pct": 10.6
     },
     {
       "name": "Appearance Bond",
@@ -517,7 +517,7 @@
     }
   ],
   "stay": {
-    "releasedCount": 566,
+    "releasedCount": 567,
     "medianDays": 2.3,
     "meanDays": 14,
     "buckets": [
@@ -527,7 +527,7 @@
       },
       {
         "label": "1–3 days",
-        "count": 172
+        "count": 173
       },
       {
         "label": "3–7 days",
@@ -546,15 +546,15 @@
         "count": 18
       }
     ],
-    "currentMedianDaysHeld": 30,
+    "currentMedianDaysHeld": 30.1,
     "currentLongestDaysHeld": 823.9
   },
   "bond": {
-    "withBond": 101,
+    "withBond": 100,
     "noBond": 39,
-    "medianBond": 30000,
+    "medianBond": 32500,
     "maxBond": 3000000,
-    "totalBond": 19111050
+    "totalBond": 19110050
   },
   "chargesPerBooking": 2
 }
