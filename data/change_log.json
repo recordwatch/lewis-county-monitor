@@ -1,5 +1,29 @@
 [
   {
+    "id": "210999-20261210110000",
+    "inmateNumber": "210999",
+    "name": "MARKS, DANIEL VERN",
+    "bookedAt": "2026-12-10T11:00:00",
+    "arrestingAgency": "JAIL",
+    "bondTotal": null,
+    "charges": [
+      {
+        "description": "ID Theft II/FTA",
+        "arrestDate": "2026-12-10T11:00:00",
+        "arrestingAgency": "JAIL",
+        "court": "SUP",
+        "billingAgency": "LC",
+        "bondType": "No Bail",
+        "bondAmount": null,
+        "warrantNumber": "25-1-00756-21"
+      }
+    ],
+    "status": "in_custody",
+    "firstSeen": "2026-12-10T14:17:16",
+    "releasedAt": null,
+    "baseline": false
+  },
+  {
     "id": "104422-20261210000400",
     "inmateNumber": "104422",
     "name": "HADDICAN, MICHAEL CAMERON",
@@ -183,8 +207,8 @@
         "arrestingAgency": "WASH",
         "court": "LCD",
         "billingAgency": "WSP",
-        "bondType": "Cash or Bond",
-        "bondAmount": 1000,
+        "bondType": "No Bail",
+        "bondAmount": null,
         "warrantNumber": "T01036522"
       }
     ],
