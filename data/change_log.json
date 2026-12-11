@@ -1,5 +1,29 @@
 [
   {
+    "id": "424160-20261211023200",
+    "inmateNumber": "424160",
+    "name": "LAVALLIE, KAYLA RAE",
+    "bookedAt": "2026-12-11T02:32:00",
+    "arrestingAgency": "LCSO",
+    "bondTotal": null,
+    "charges": [
+      {
+        "description": "DUI",
+        "arrestDate": "2026-12-11T02:32:00",
+        "arrestingAgency": "LCSO",
+        "court": null,
+        "billingAgency": null,
+        "bondType": null,
+        "bondAmount": null,
+        "warrantNumber": null
+      }
+    ],
+    "status": "in_custody",
+    "firstSeen": "2026-12-11T09:17:18",
+    "releasedAt": null,
+    "baseline": false
+  },
+  {
     "id": "295974-20261210222800",
     "inmateNumber": "295974",
     "name": "NICHOLS, ANTHONY CHANCE",
