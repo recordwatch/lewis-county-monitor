@@ -1,29 +1,5 @@
 [
   {
-    "id": "325359-20261211170700",
-    "inmateNumber": "325359",
-    "name": "MARTIN, TYLER KEITH",
-    "bookedAt": "2026-12-11T17:07:00",
-    "arrestingAgency": "WASH",
-    "bondTotal": 500,
-    "charges": [
-      {
-        "description": "DWLS 3RD DEGREE",
-        "arrestDate": "2026-12-11T17:07:00",
-        "arrestingAgency": "WASH",
-        "court": "LCD",
-        "billingAgency": "WSP",
-        "bondType": "Cash or Bond",
-        "bondAmount": 500,
-        "warrantNumber": "T01010404"
-      }
-    ],
-    "status": "in_custody",
-    "firstSeen": "2026-12-11T01:32:16",
-    "releasedAt": null,
-    "baseline": false
-  },
-  {
     "id": "357847-20261210190000",
     "inmateNumber": "357847",
     "name": "BENTLEY, DESTINY ROLEISHA",
@@ -44,6 +20,42 @@
     ],
     "status": "in_custody",
     "firstSeen": "2026-12-11T00:49:17",
+    "releasedAt": null,
+    "baseline": false,
+    "releasedTo": null,
+    "releaseSource": null
+  },
+  {
+    "id": "325359-20261211170700",
+    "inmateNumber": "325359",
+    "name": "MARTIN, TYLER KEITH",
+    "bookedAt": "2026-12-10T18:59:00",
+    "arrestingAgency": "WASH",
+    "bondTotal": 1500,
+    "charges": [
+      {
+        "description": "DWLS 3RD DEGREE",
+        "arrestDate": "2026-12-10T18:59:00",
+        "arrestingAgency": "WASH",
+        "court": "LCD",
+        "billingAgency": "WSP",
+        "bondType": "Cash or Bond",
+        "bondAmount": 500,
+        "warrantNumber": "T01010404"
+      },
+      {
+        "description": "Drive w/o req ignition intrlck",
+        "arrestDate": "2026-12-10T18:59:00",
+        "arrestingAgency": "WASH",
+        "court": "LCD",
+        "billingAgency": "WSP",
+        "bondType": "Cash or Bond",
+        "bondAmount": 1000,
+        "warrantNumber": "T01010404"
+      }
+    ],
+    "status": "in_custody",
+    "firstSeen": "2026-12-11T01:32:16",
     "releasedAt": null,
     "baseline": false,
     "releasedTo": null,
