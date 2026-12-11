@@ -1,5 +1,29 @@
 [
   {
+    "id": "295974-20261210222800",
+    "inmateNumber": "295974",
+    "name": "NICHOLS, ANTHONY CHANCE",
+    "bookedAt": "2026-12-10T22:28:00",
+    "arrestingAgency": "LCSO",
+    "bondTotal": 10000,
+    "charges": [
+      {
+        "description": "ASSAULT 4TH DV/FTA",
+        "arrestDate": "2026-12-10T22:28:00",
+        "arrestingAgency": "LCSO",
+        "court": "WLM",
+        "billingAgency": "WINL",
+        "bondType": "Cash or Bond",
+        "bondAmount": 10000,
+        "warrantNumber": "PA2600001"
+      }
+    ],
+    "status": "in_custody",
+    "firstSeen": "2026-12-11T02:49:15",
+    "releasedAt": null,
+    "baseline": false
+  },
+  {
     "id": "357847-20261210190000",
     "inmateNumber": "357847",
     "name": "BENTLEY, DESTINY ROLEISHA",
@@ -3114,12 +3138,12 @@
         "warrantNumber": "6A0070005"
       }
     ],
-    "status": "in_custody",
+    "status": "released",
     "firstSeen": "2026-12-01T00:17:15",
-    "releasedAt": null,
+    "releasedAt": "2026-12-11T08:00:00",
     "baseline": false,
-    "releasedTo": null,
-    "releaseSource": null
+    "releasedTo": "WCC",
+    "releaseSource": "official"
   },
   {
     "id": "252002-20261130123500",
@@ -5910,12 +5934,12 @@
         "warrantNumber": "4A0083535"
       }
     ],
-    "status": "in_custody",
+    "status": "released",
     "firstSeen": "2026-11-19T22:17:16",
-    "releasedAt": null,
+    "releasedAt": "2026-12-11T09:00:00",
     "baseline": false,
-    "releasedTo": null,
-    "releaseSource": null
+    "releasedTo": "WCCW",
+    "releaseSource": "official"
   },
   {
     "id": "287924-20261119123000",
