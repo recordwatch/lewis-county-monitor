@@ -62,6 +62,50 @@
     "releaseSource": null
   },
   {
+    "id": "381062-20261210164200",
+    "inmateNumber": "381062",
+    "name": "PHELAN, JOSEPH CHARLES",
+    "bookedAt": "2026-12-10T16:42:00",
+    "arrestingAgency": "WASH",
+    "bondTotal": 3000,
+    "charges": [
+      {
+        "description": "RECKLESS DRIVING",
+        "arrestDate": "2026-12-10T16:42:00",
+        "arrestingAgency": "WASH",
+        "court": "LCD",
+        "billingAgency": "WSP",
+        "bondType": "Cash or Bond",
+        "bondAmount": 1000,
+        "warrantNumber": "T01034742"
+      },
+      {
+        "description": "RECKLESS ENDANGER 2CD",
+        "arrestDate": "2026-12-10T16:42:00",
+        "arrestingAgency": "WASH",
+        "court": "LCD",
+        "billingAgency": "WSP",
+        "bondType": "Cash or Bond",
+        "bondAmount": 1000,
+        "warrantNumber": "T01034744"
+      },
+      {
+        "description": "HARRASSMENT",
+        "arrestDate": "2026-12-10T16:42:00",
+        "arrestingAgency": "WASH",
+        "court": "LCD",
+        "billingAgency": "WSP",
+        "bondType": "Cash or Bond",
+        "bondAmount": 1000,
+        "warrantNumber": "T01034744"
+      }
+    ],
+    "status": "in_custody",
+    "firstSeen": "2026-12-11T02:17:17",
+    "releasedAt": null,
+    "baseline": false
+  },
+  {
     "id": "20564-20261210154400",
     "inmateNumber": "20564",
     "name": "SENTER, STACY DEAN",
@@ -5622,12 +5666,12 @@
         "warrantNumber": "3A0487343"
       }
     ],
-    "status": "in_custody",
+    "status": "released",
     "firstSeen": "2026-11-20T02:49:15",
-    "releasedAt": null,
+    "releasedAt": "2026-12-11T05:30:00",
     "baseline": false,
-    "releasedTo": null,
-    "releaseSource": null
+    "releasedTo": "SELF",
+    "releaseSource": "official"
   },
   {
     "id": "289689-20261119210400",
