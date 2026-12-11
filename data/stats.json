@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-11T08:17:16",
+  "generatedAt": "2026-12-11T08:32:18",
   "monitoringSince": "2026-10-10T15:40:09",
   "totals": {
     "bookingsTracked": 712,
@@ -467,8 +467,8 @@
     },
     {
       "name": "Serving Time",
-      "count": 227,
-      "pct": 15.8
+      "count": 226,
+      "pct": 15.7
     },
     {
       "name": "No Bail",
@@ -502,8 +502,8 @@
     },
     {
       "name": "Released Time Served",
-      "count": 26,
-      "pct": 1.8
+      "count": 27,
+      "pct": 1.9
     },
     {
       "name": "Referred",
