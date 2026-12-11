@@ -6858,6 +6858,16 @@
         "warrantNumber": "6A0379547"
       },
       {
+        "description": "POSS of Controlled Substance",
+        "arrestDate": "2026-11-15T19:20:00",
+        "arrestingAgency": "LCSO",
+        "court": "WLM",
+        "billingAgency": "WINL",
+        "bondType": "Included",
+        "bondAmount": null,
+        "warrantNumber": "6A0379547"
+      },
+      {
         "description": "POSS SYNTH DRUG/METH",
         "arrestDate": "2026-11-15T19:20:00",
         "arrestingAgency": "LCSO",
