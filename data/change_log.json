@@ -1,5 +1,29 @@
 [
   {
+    "id": "137101-20261210140000",
+    "inmateNumber": "137101",
+    "name": "DURHAM, TREVOR KEITH",
+    "bookedAt": "2026-12-10T14:00:00",
+    "arrestingAgency": "CHEH",
+    "bondTotal": null,
+    "charges": [
+      {
+        "description": "CRIM TRESPASS 2ND/FTA",
+        "arrestDate": "2026-12-10T14:00:00",
+        "arrestingAgency": "CHEH",
+        "court": null,
+        "billingAgency": null,
+        "bondType": null,
+        "bondAmount": null,
+        "warrantNumber": null
+      }
+    ],
+    "status": "in_custody",
+    "firstSeen": "2026-12-10T19:32:16",
+    "releasedAt": null,
+    "baseline": false
+  },
+  {
     "id": "210999-20261210110000",
     "inmateNumber": "210999",
     "name": "MARKS, DANIEL VERN",
