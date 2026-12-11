@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-11T11:32:21",
+  "generatedAt": "2026-12-11T11:49:16",
   "monitoringSince": "2026-10-10T15:40:09",
   "totals": {
     "bookingsTracked": 713,
@@ -212,14 +212,14 @@
       "pct": 2
     },
     {
-      "name": "ASSAULT 4TH DV",
+      "name": "RESISTING ARREST",
       "count": 26,
       "pct": 1.8
     },
     {
-      "name": "RESISTING ARREST",
-      "count": 25,
-      "pct": 1.7
+      "name": "ASSAULT 4TH DV",
+      "count": 26,
+      "pct": 1.8
     },
     {
       "name": "USE PARAPHERNALIA/FTA",
@@ -327,7 +327,7 @@
   "courts": [
     {
       "name": "SUP",
-      "count": 520,
+      "count": 521,
       "pct": 36.4,
       "label": "Lewis County Superior Court"
     },
@@ -458,11 +458,11 @@
     {
       "name": "Cash or Bond",
       "count": 419,
-      "pct": 29.2
+      "pct": 29.1
     },
     {
       "name": "Included",
-      "count": 257,
+      "count": 258,
       "pct": 17.9
     },
     {
@@ -546,7 +546,7 @@
         "count": 18
       }
     ],
-    "currentMedianDaysHeld": 30.8,
+    "currentMedianDaysHeld": 30.9,
     "currentLongestDaysHeld": 824.8
   },
   "bond": {

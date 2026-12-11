@@ -185,7 +185,17 @@
         "billingAgency": "LCSC",
         "bondType": "No Bail",
         "bondAmount": null,
-        "warrantNumber": "W"
+        "warrantNumber": "2610064521"
+      },
+      {
+        "description": "RESISTING ARREST",
+        "arrestDate": "2026-12-10T15:44:00",
+        "arrestingAgency": "CHEH",
+        "court": "SUP",
+        "billingAgency": "LCSC",
+        "bondType": "Included",
+        "bondAmount": null,
+        "warrantNumber": "2610064521"
       }
     ],
     "status": "in_custody",
@@ -2445,7 +2455,7 @@
         "billingAgency": "LCSC",
         "bondType": "No Bail",
         "bondAmount": null,
-        "warrantNumber": "W"
+        "warrantNumber": "2610064421"
       },
       {
         "description": "RAPE OF A CHILD 1",
