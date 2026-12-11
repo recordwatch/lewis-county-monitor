@@ -83,7 +83,7 @@
     "name": "MARTIN, TYLER KEITH",
     "bookedAt": "2026-12-10T18:59:00",
     "arrestingAgency": "WASH",
-    "bondTotal": 2500,
+    "bondTotal": 1000,
     "charges": [
       {
         "description": "DWLS 3RD DEGREE",
@@ -91,8 +91,8 @@
         "arrestingAgency": "WASH",
         "court": "LCD",
         "billingAgency": "WSP",
-        "bondType": "Cash or Bond",
-        "bondAmount": 500,
+        "bondType": "Released by Court",
+        "bondAmount": null,
         "warrantNumber": "T01010404"
       },
       {
@@ -101,8 +101,8 @@
         "arrestingAgency": "WASH",
         "court": "LCD",
         "billingAgency": "WSP",
-        "bondType": "Cash or Bond",
-        "bondAmount": 1000,
+        "bondType": "Released by Court",
+        "bondAmount": null,
         "warrantNumber": "T01010404"
       },
       {
@@ -479,7 +479,7 @@
     "name": "BESS, CASEY D",
     "bookedAt": "2026-12-09T11:51:00",
     "arrestingAgency": "WASH",
-    "bondTotal": null,
+    "bondTotal": 10000,
     "charges": [
       {
         "description": "RECKLESS ENDANGER 2CD",
@@ -487,8 +487,8 @@
         "arrestingAgency": "WASH",
         "court": "LCD",
         "billingAgency": "WSP",
-        "bondType": "No Bail",
-        "bondAmount": null,
+        "bondType": "Cash or Bond",
+        "bondAmount": 10000,
         "warrantNumber": "T01036522"
       }
     ],
@@ -2626,12 +2626,12 @@
         "warrantNumber": "Amended"
       }
     ],
-    "status": "in_custody",
+    "status": "released",
     "firstSeen": "2026-12-02T20:32:16",
-    "releasedAt": null,
+    "releasedAt": "2026-12-11T15:00:00",
     "baseline": false,
-    "releasedTo": null,
-    "releaseSource": null
+    "releasedTo": "SELF",
+    "releaseSource": "official"
   },
   {
     "id": "319957-20261202014000",
