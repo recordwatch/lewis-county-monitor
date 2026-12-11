@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-11T01:17:15",
+  "generatedAt": "2026-12-11T01:32:16",
   "monitoringSince": "2026-10-10T15:40:09",
   "totals": {
-    "bookingsTracked": 709,
-    "bookingsObserved": 560,
+    "bookingsTracked": 710,
+    "bookingsObserved": 561,
     "releasesObserved": 571,
-    "inCustody": 138,
-    "uniquePeople": 652
+    "inCustody": 139,
+    "uniquePeople": 653
   },
   "bookingsByDay": [
     {
@@ -156,7 +156,7 @@
     },
     {
       "date": "2026-12-11",
-      "booked": 0,
+      "booked": 1,
       "released": 0
     }
   ],
@@ -168,8 +168,8 @@
     },
     {
       "name": "DWLS 3RD DEGREE",
-      "count": 80,
-      "pct": 5.5
+      "count": 81,
+      "pct": 5.6
     },
     {
       "name": "OTHER AGENCY HOLD",
@@ -266,7 +266,7 @@
     {
       "name": "LCSO",
       "count": 174,
-      "pct": 24.6,
+      "pct": 24.5,
       "label": "Lewis County Sheriff's Office"
     },
     {
@@ -283,8 +283,8 @@
     },
     {
       "name": "WASH",
-      "count": 89,
-      "pct": 12.6,
+      "count": 90,
+      "pct": 12.7,
       "label": "Washington State Patrol"
     },
     {
@@ -333,7 +333,7 @@
     },
     {
       "name": "LCD",
-      "count": 484,
+      "count": 485,
       "pct": 34.1,
       "label": "Lewis County District Court"
     },
@@ -457,7 +457,7 @@
   "bondTypes": [
     {
       "name": "Cash or Bond",
-      "count": 412,
+      "count": 413,
       "pct": 28.9
     },
     {
@@ -508,7 +508,7 @@
     {
       "name": "Referred",
       "count": 15,
-      "pct": 1.1
+      "pct": 1
     },
     {
       "name": "Cash Only",
@@ -550,11 +550,11 @@
     "currentLongestDaysHeld": 824.4
   },
   "bond": {
-    "withBond": 100,
+    "withBond": 101,
     "noBond": 38,
     "medianBond": 50000,
     "maxBond": 3000000,
-    "totalBond": 19273550
+    "totalBond": 19274050
   },
   "chargesPerBooking": 2
 }
