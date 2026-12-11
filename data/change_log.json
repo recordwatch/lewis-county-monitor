@@ -57,7 +57,7 @@
     "name": "MARTIN, TYLER KEITH",
     "bookedAt": "2026-12-10T18:59:00",
     "arrestingAgency": "WASH",
-    "bondTotal": 1500,
+    "bondTotal": 2500,
     "charges": [
       {
         "description": "DWLS 3RD DEGREE",
@@ -78,6 +78,16 @@
         "bondType": "Cash or Bond",
         "bondAmount": 1000,
         "warrantNumber": "T01010404"
+      },
+      {
+        "description": "OTHER AGENCY HOLD",
+        "arrestDate": "2026-12-10T18:59:00",
+        "arrestingAgency": "WASH",
+        "court": "ODC",
+        "billingAgency": "OTAG",
+        "bondType": "Cash or Bond",
+        "bondAmount": 1000,
+        "warrantNumber": "T00862388"
       }
     ],
     "status": "in_custody",
