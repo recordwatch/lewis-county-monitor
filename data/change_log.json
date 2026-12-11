@@ -20521,8 +20521,8 @@
         "arrestingAgency": "CENT",
         "court": "SUP",
         "billingAgency": "LCSC",
-        "bondType": "Cash or Bond",
-        "bondAmount": 25000,
+        "bondType": "Transferred to Prison",
+        "bondAmount": null,
         "warrantNumber": "2610053121"
       }
     ],
