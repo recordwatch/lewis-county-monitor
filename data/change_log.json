@@ -12,7 +12,7 @@
         "arrestDate": "2026-12-10T11:00:00",
         "arrestingAgency": "JAIL",
         "court": "SUP",
-        "billingAgency": "LC",
+        "billingAgency": "LCSC",
         "bondType": "No Bail",
         "bondAmount": null,
         "warrantNumber": "25-1-00756-21"
@@ -1909,7 +1909,7 @@
     "name": "CASTILLO, TILLA L",
     "bookedAt": "2026-12-03T08:15:00",
     "arrestingAgency": "BOND",
-    "bondTotal": null,
+    "bondTotal": 100000,
     "charges": [
       {
         "description": "Violation Prot. Ord. 2 Prior",
@@ -1917,8 +1917,8 @@
         "arrestingAgency": "BOND",
         "court": "SUP",
         "billingAgency": "LCSC",
-        "bondType": "No Bail",
-        "bondAmount": null,
+        "bondType": "Cash or Bond",
+        "bondAmount": 100000,
         "warrantNumber": "2610036821"
       },
       {
@@ -6835,7 +6835,7 @@
     "name": "BLANTON, ZACHARY DANIEL",
     "bookedAt": "2026-11-15T19:20:00",
     "arrestingAgency": "LCSO",
-    "bondTotal": 75000,
+    "bondTotal": 78000,
     "charges": [
       {
         "description": "ESC COMMUNITY CUSTODY",
@@ -6846,6 +6846,16 @@
         "bondType": "Included",
         "bondAmount": null,
         "warrantNumber": "2610060621"
+      },
+      {
+        "description": "THEFT 3RD DEG",
+        "arrestDate": "2026-11-15T19:20:00",
+        "arrestingAgency": "LCSO",
+        "court": "WLM",
+        "billingAgency": "WINL",
+        "bondType": "Cash or Bond",
+        "bondAmount": 3000,
+        "warrantNumber": "6A0379547"
       },
       {
         "description": "POSS SYNTH DRUG/METH",
