@@ -18,12 +18,12 @@
         "warrantNumber": "6A0381974"
       }
     ],
-    "status": "in_custody",
+    "status": "released",
     "firstSeen": "2026-12-11T09:17:18",
-    "releasedAt": null,
+    "releasedAt": "2026-12-11T15:00:00",
     "baseline": false,
-    "releasedTo": null,
-    "releaseSource": null
+    "releasedTo": "SELF",
+    "releaseSource": "official"
   },
   {
     "id": "295974-20261210222800",
@@ -162,12 +162,12 @@
         "warrantNumber": "T01034744"
       }
     ],
-    "status": "in_custody",
+    "status": "released",
     "firstSeen": "2026-12-11T02:17:17",
-    "releasedAt": null,
+    "releasedAt": "2026-12-11T15:00:00",
     "baseline": false,
-    "releasedTo": null,
-    "releaseSource": null
+    "releasedTo": "SELF",
+    "releaseSource": "official"
   },
   {
     "id": "20564-20261210154400",
