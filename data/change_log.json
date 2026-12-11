@@ -21,7 +21,9 @@
     "status": "in_custody",
     "firstSeen": "2026-12-10T19:49:15",
     "releasedAt": null,
-    "baseline": false
+    "baseline": false,
+    "releasedTo": null,
+    "releaseSource": null
   },
   {
     "id": "137101-20261210140000",
@@ -29,7 +31,7 @@
     "name": "DURHAM, TREVOR KEITH",
     "bookedAt": "2026-12-10T14:00:00",
     "arrestingAgency": "CHEH",
-    "bondTotal": 4000,
+    "bondTotal": 6000,
     "charges": [
       {
         "description": "CRIM TRESPASS 2ND/FTA",
@@ -45,11 +47,21 @@
         "description": "Opening, Consuming, or posessing open liquir cont in public place/FTA",
         "arrestDate": "2026-12-10T14:00:00",
         "arrestingAgency": "CHEH",
-        "court": null,
-        "billingAgency": null,
+        "court": "CNM",
+        "billingAgency": "CENT",
         "bondType": "Appearance Bond",
         "bondAmount": 2000,
-        "warrantNumber": null
+        "warrantNumber": "6A0232759"
+      },
+      {
+        "description": "Opening, Consuming, or posessing open liquir cont in public place/FTA",
+        "arrestDate": "2026-12-10T14:00:00",
+        "arrestingAgency": "CHEH",
+        "court": "CNM",
+        "billingAgency": "CENT",
+        "bondType": "Appearance Bond",
+        "bondAmount": 2000,
+        "warrantNumber": "6A0229128"
       }
     ],
     "status": "in_custody",
@@ -3719,7 +3731,7 @@
     "name": "BERG, JOSEPH PAUL",
     "bookedAt": "2026-11-28T03:46:00",
     "arrestingAgency": "CENT",
-    "bondTotal": 8000,
+    "bondTotal": 6000,
     "charges": [
       {
         "description": "CRIM TRESPASS 1ST",
@@ -3758,7 +3770,7 @@
         "court": "CNM",
         "billingAgency": "CENT",
         "bondType": "Appearance Bond",
-        "bondAmount": 2000,
+        "bondAmount": null,
         "warrantNumber": "5A0916255"
       }
     ],
