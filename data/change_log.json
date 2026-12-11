@@ -3774,12 +3774,12 @@
         "warrantNumber": "5A0916255"
       }
     ],
-    "status": "in_custody",
+    "status": "released",
     "firstSeen": "2026-11-28T04:17:23",
-    "releasedAt": null,
+    "releasedAt": "2026-12-10T20:03:02",
     "baseline": false,
-    "releasedTo": null,
-    "releaseSource": null
+    "releasedTo": "SELF",
+    "releaseSource": "official"
   },
   {
     "id": "376616-20261127162500",
