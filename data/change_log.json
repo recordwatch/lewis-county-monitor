@@ -2330,6 +2330,26 @@
     "bondTotal": 50000,
     "charges": [
       {
+        "description": "MAL MISCH 2ND/>250",
+        "arrestDate": "2026-12-02T14:00:00",
+        "arrestingAgency": "CENT",
+        "court": null,
+        "billingAgency": null,
+        "bondType": null,
+        "bondAmount": null,
+        "warrantNumber": null
+      },
+      {
+        "description": "MAL MISCH 2ND/>250",
+        "arrestDate": "2026-12-02T14:00:00",
+        "arrestingAgency": "CENT",
+        "court": "SUP",
+        "billingAgency": "LCSC",
+        "bondType": "No Bail",
+        "bondAmount": null,
+        "warrantNumber": "W"
+      },
+      {
         "description": "RAPE OF A CHILD 1",
         "arrestDate": "2026-12-02T14:00:00",
         "arrestingAgency": "CENT",

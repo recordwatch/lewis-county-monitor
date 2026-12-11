@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-11T01:49:15",
+  "generatedAt": "2026-12-11T02:00:23",
   "monitoringSince": "2026-10-10T15:40:09",
   "totals": {
     "bookingsTracked": 710,
@@ -184,7 +184,7 @@
     {
       "name": "POSS of Controlled Substance",
       "count": 60,
-      "pct": 4.2
+      "pct": 4.1
     },
     {
       "name": "Drive w/o req ignition intrlck",
@@ -327,7 +327,7 @@
   "courts": [
     {
       "name": "SUP",
-      "count": 519,
+      "count": 520,
       "pct": 36.5,
       "label": "Lewis County Superior Court"
     },
@@ -458,7 +458,7 @@
     {
       "name": "Cash or Bond",
       "count": 414,
-      "pct": 29
+      "pct": 28.9
     },
     {
       "name": "Included",
@@ -472,8 +472,8 @@
     },
     {
       "name": "No Bail",
-      "count": 193,
-      "pct": 13.5
+      "count": 194,
+      "pct": 13.6
     },
     {
       "name": "Released by Court",
