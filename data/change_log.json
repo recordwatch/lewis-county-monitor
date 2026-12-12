@@ -1,5 +1,29 @@
 [
   {
+    "id": "11399-20261211143000",
+    "inmateNumber": "11399",
+    "name": "CHAPPELLE, BENN EARL",
+    "bookedAt": "2026-12-11T14:30:00",
+    "arrestingAgency": "LCSO",
+    "bondTotal": 5100,
+    "charges": [
+      {
+        "description": "NVOL - Without ID/fta",
+        "arrestDate": "2026-12-11T14:30:00",
+        "arrestingAgency": "LCSO",
+        "court": "LCD",
+        "billingAgency": "LC",
+        "bondType": "Cash or Bond",
+        "bondAmount": 5100,
+        "warrantNumber": "4A0735072"
+      }
+    ],
+    "status": "in_custody",
+    "firstSeen": "2026-12-11T23:49:18",
+    "releasedAt": null,
+    "baseline": false
+  },
+  {
     "id": "74479-20261211130000",
     "inmateNumber": "74479",
     "name": "RUSSELL, MONICA LOUISE",
