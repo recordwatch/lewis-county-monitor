@@ -42,8 +42,8 @@
         "arrestDate": "2026-12-12T06:06:00",
         "arrestingAgency": "CENT",
         "court": "SUP",
-        "billingAgency": null,
-        "bondType": null,
+        "billingAgency": "LCSC",
+        "bondType": "Referred",
         "bondAmount": null,
         "warrantNumber": null
       },
@@ -51,9 +51,9 @@
         "description": "DWLS 3RD DEGREE",
         "arrestDate": "2026-12-12T06:06:00",
         "arrestingAgency": "CENT",
-        "court": null,
-        "billingAgency": null,
-        "bondType": null,
+        "court": "SUP",
+        "billingAgency": "LCSC",
+        "bondType": "Referred",
         "bondAmount": null,
         "warrantNumber": null
       }
