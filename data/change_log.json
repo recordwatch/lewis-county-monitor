@@ -1,16 +1,40 @@
 [
   {
+    "id": "8374-20261211145000",
+    "inmateNumber": "8374",
+    "name": "DUNIVIN, ROBERT LOYD",
+    "bookedAt": "2026-12-11T14:50:00",
+    "arrestingAgency": "JAIL",
+    "bondTotal": 1000,
+    "charges": [
+      {
+        "description": "DWLS 3RD DEGREE",
+        "arrestDate": "2026-12-11T14:50:00",
+        "arrestingAgency": "JAIL",
+        "court": "LCD",
+        "billingAgency": "WSP",
+        "bondType": "Cash or Bond",
+        "bondAmount": 1000,
+        "warrantNumber": "T01010386"
+      }
+    ],
+    "status": "in_custody",
+    "firstSeen": "2026-12-12T00:17:17",
+    "releasedAt": null,
+    "baseline": false
+  },
+  {
     "id": "11399-20261211143000",
     "inmateNumber": "11399",
     "name": "CHAPPELLE, BENN EARL",
     "bookedAt": "2026-12-11T14:30:00",
-    "arrestingAgency": "LCSO",
+    "arrestingAgency": "JAIL",
     "bondTotal": 5100,
     "charges": [
       {
         "description": "NVOL - Without ID/fta",
         "arrestDate": "2026-12-11T14:30:00",
-        "arrestingAgency": "LCSO",
+        "arrestingAgency": "JAIL",
         "court": "LCD",
         "billingAgency": "LC",
         "bondType": "Cash or Bond",
@@ -21,7 +45,9 @@
     "status": "in_custody",
     "firstSeen": "2026-12-11T23:49:18",
     "releasedAt": null,
-    "baseline": false
+    "baseline": false,
+    "releasedTo": null,
+    "releaseSource": null
   },
   {
     "id": "74479-20261211130000",
