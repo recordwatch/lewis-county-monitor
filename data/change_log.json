@@ -1,5 +1,69 @@
 [
   {
+    "id": "389604-20261212060600",
+    "inmateNumber": "389604",
+    "name": "PAZ GAMEZ, DIDIER JOSE",
+    "bookedAt": "2026-12-12T06:06:00",
+    "arrestingAgency": "CENT",
+    "bondTotal": null,
+    "charges": [
+      {
+        "description": "ATTEMPT TO ELUDE;7/27/03 OR LATER",
+        "arrestDate": "2026-12-12T06:06:00",
+        "arrestingAgency": "CENT",
+        "court": null,
+        "billingAgency": null,
+        "bondType": null,
+        "bondAmount": null,
+        "warrantNumber": null
+      },
+      {
+        "description": "DUI",
+        "arrestDate": "2026-12-12T06:06:00",
+        "arrestingAgency": "CENT",
+        "court": null,
+        "billingAgency": null,
+        "bondType": null,
+        "bondAmount": null,
+        "warrantNumber": null
+      },
+      {
+        "description": "Protection Order Violation",
+        "arrestDate": "2026-12-12T06:06:00",
+        "arrestingAgency": "CENT",
+        "court": null,
+        "billingAgency": null,
+        "bondType": null,
+        "bondAmount": null,
+        "warrantNumber": null
+      },
+      {
+        "description": "POSS of Controlled Substance",
+        "arrestDate": "2026-12-12T06:06:00",
+        "arrestingAgency": "CENT",
+        "court": null,
+        "billingAgency": null,
+        "bondType": null,
+        "bondAmount": null,
+        "warrantNumber": null
+      },
+      {
+        "description": "DWLS 3RD DEGREE",
+        "arrestDate": "2026-12-12T06:06:00",
+        "arrestingAgency": "CENT",
+        "court": null,
+        "billingAgency": null,
+        "bondType": null,
+        "bondAmount": null,
+        "warrantNumber": null
+      }
+    ],
+    "status": "in_custody",
+    "firstSeen": "2026-12-12T08:32:16",
+    "releasedAt": null,
+    "baseline": false
+  },
+  {
     "id": "418267-20261211231500",
     "inmateNumber": "418267",
     "name": "JARAMILLO, CRYSTAL GAYLE",
