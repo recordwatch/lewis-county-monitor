@@ -84,12 +84,12 @@
         "warrantNumber": "T00600052"
       }
     ],
-    "status": "in_custody",
+    "status": "released",
     "firstSeen": "2026-12-12T02:17:17",
-    "releasedAt": null,
+    "releasedAt": "2026-12-12T11:30:00",
     "baseline": false,
-    "releasedTo": null,
-    "releaseSource": null
+    "releasedTo": "SELF",
+    "releaseSource": "official"
   },
   {
     "id": "424175-20261211164200",
