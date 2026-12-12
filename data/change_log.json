@@ -1,5 +1,49 @@
 [
   {
+    "id": "424175-20261211164200",
+    "inmateNumber": "424175",
+    "name": "FAJARDO CARDENAS, ELEAZAR JOSUE",
+    "bookedAt": "2026-12-11T16:42:00",
+    "arrestingAgency": "WASH",
+    "bondTotal": null,
+    "charges": [
+      {
+        "description": "CRIMINAL IMPERSONATE 1",
+        "arrestDate": "2026-12-11T16:42:00",
+        "arrestingAgency": "WASH",
+        "court": "SUP",
+        "billingAgency": "LCSC",
+        "bondType": "No Bail",
+        "bondAmount": null,
+        "warrantNumber": "W"
+      },
+      {
+        "description": "PHYSIC CONT W INTOX",
+        "arrestDate": "2026-12-11T16:42:00",
+        "arrestingAgency": "WASH",
+        "court": "SUP",
+        "billingAgency": "LCSC",
+        "bondType": "No Bail",
+        "bondAmount": null,
+        "warrantNumber": "W"
+      },
+      {
+        "description": "DWLS 2ND DEGREE",
+        "arrestDate": "2026-12-11T16:42:00",
+        "arrestingAgency": "WASH",
+        "court": "SUP",
+        "billingAgency": "LCSC",
+        "bondType": "No Bail",
+        "bondAmount": null,
+        "warrantNumber": "W"
+      }
+    ],
+    "status": "in_custody",
+    "firstSeen": "2026-12-12T01:17:14",
+    "releasedAt": null,
+    "baseline": false
+  },
+  {
     "id": "8374-20261211145000",
     "inmateNumber": "8374",
     "name": "DUNIVIN, ROBERT LOYD",
@@ -5086,12 +5130,12 @@
         "warrantNumber": "2610053521"
       }
     ],
-    "status": "in_custody",
+    "status": "released",
     "firstSeen": "2026-11-23T20:17:19",
-    "releasedAt": null,
+    "releasedAt": "2026-12-12T05:30:00",
     "baseline": false,
-    "releasedTo": null,
-    "releaseSource": null
+    "releasedTo": "SELF",
+    "releaseSource": "official"
   },
   {
     "id": "66118-20261123154500",
