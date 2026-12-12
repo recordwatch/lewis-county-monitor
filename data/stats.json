@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-12T04:49:16",
+  "generatedAt": "2026-12-12T05:17:17",
   "monitoringSince": "2026-10-10T15:40:09",
   "totals": {
     "bookingsTracked": 719,
@@ -198,8 +198,8 @@
     },
     {
       "name": "ASSAULT 4TH DEGREE/DV",
-      "count": 35,
-      "pct": 2.4
+      "count": 37,
+      "pct": 2.5
     },
     {
       "name": "THEFT 3RD DEG",
@@ -333,14 +333,14 @@
     },
     {
       "name": "LCD",
-      "count": 492,
-      "pct": 34.1,
+      "count": 494,
+      "pct": 34.2,
       "label": "Lewis County District Court"
     },
     {
       "name": "CNM",
       "count": 194,
-      "pct": 13.5,
+      "pct": 13.4,
       "label": "Centralia Municipal Court"
     },
     {
@@ -472,8 +472,8 @@
     },
     {
       "name": "No Bail",
-      "count": 193,
-      "pct": 13.3
+      "count": 195,
+      "pct": 13.4
     },
     {
       "name": "Released by Court",
