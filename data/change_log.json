@@ -1,5 +1,29 @@
 [
   {
+    "id": "74479-20261211130000",
+    "inmateNumber": "74479",
+    "name": "RUSSELL, MONICA LOUISE",
+    "bookedAt": "2026-12-11T13:00:00",
+    "arrestingAgency": "CENT",
+    "bondTotal": 1000,
+    "charges": [
+      {
+        "description": "Antiharassment Protection Order Viol",
+        "arrestDate": "2026-12-11T13:00:00",
+        "arrestingAgency": "CENT",
+        "court": "CNM",
+        "billingAgency": "CENT",
+        "bondType": "Cash or Bond",
+        "bondAmount": 1000,
+        "warrantNumber": "6A0373448"
+      }
+    ],
+    "status": "in_custody",
+    "firstSeen": "2026-12-11T21:17:16",
+    "releasedAt": null,
+    "baseline": false
+  },
+  {
     "id": "423778-20261211114600",
     "inmateNumber": "423778",
     "name": "TEODORO, LEONARDO NICOLAS",

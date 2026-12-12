@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-11T20:49:16",
+  "generatedAt": "2026-12-11T21:17:16",
   "monitoringSince": "2026-10-10T15:40:09",
   "totals": {
-    "bookingsTracked": 714,
-    "bookingsObserved": 565,
+    "bookingsTracked": 715,
+    "bookingsObserved": 566,
     "releasesObserved": 581,
-    "inCustody": 133,
-    "uniquePeople": 657
+    "inCustody": 134,
+    "uniquePeople": 658
   },
   "bookingsByDay": [
     {
@@ -156,7 +156,7 @@
     },
     {
       "date": "2026-12-11",
-      "booked": 2,
+      "booked": 3,
       "released": 10
     }
   ],
@@ -266,25 +266,25 @@
     {
       "name": "LCSO",
       "count": 176,
-      "pct": 24.7,
+      "pct": 24.6,
       "label": "Lewis County Sheriff's Office"
     },
     {
       "name": "JAIL",
       "count": 161,
-      "pct": 22.6,
+      "pct": 22.5,
       "label": "Lewis County Jail"
     },
     {
       "name": "CENT",
-      "count": 157,
-      "pct": 22,
+      "count": 158,
+      "pct": 22.1,
       "label": "Centralia Police"
     },
     {
       "name": "WASH",
       "count": 91,
-      "pct": 12.8,
+      "pct": 12.7,
       "label": "Washington State Patrol"
     },
     {
@@ -334,12 +334,12 @@
     {
       "name": "LCD",
       "count": 490,
-      "pct": 34.2,
+      "pct": 34.1,
       "label": "Lewis County District Court"
     },
     {
       "name": "CNM",
-      "count": 193,
+      "count": 194,
       "pct": 13.5,
       "label": "Centralia Municipal Court"
     },
@@ -457,7 +457,7 @@
   "bondTypes": [
     {
       "name": "Cash or Bond",
-      "count": 419,
+      "count": 420,
       "pct": 29.1
     },
     {
@@ -546,15 +546,15 @@
         "count": 18
       }
     ],
-    "currentMedianDaysHeld": 32.1,
+    "currentMedianDaysHeld": 31.8,
     "currentLongestDaysHeld": 825.2
   },
   "bond": {
-    "withBond": 100,
+    "withBond": 101,
     "noBond": 33,
     "medianBond": 50000,
     "maxBond": 3000000,
-    "totalBond": 20066550
+    "totalBond": 20067550
   },
   "chargesPerBooking": 2
 }
