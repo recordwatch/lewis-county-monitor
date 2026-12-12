@@ -1,0 +1,560 @@
+{
+  "generatedAt": "2026-12-12T03:49:17",
+  "monitoringSince": "2026-10-10T15:40:09",
+  "totals": {
+    "bookingsTracked": 719,
+    "bookingsObserved": 570,
+    "releasesObserved": 584,
+    "inCustody": 135,
+    "uniquePeople": 660
+  },
+  "bookingsByDay": [
+    {
+      "date": "2026-11-13",
+      "booked": 8,
+      "released": 7
+    },
+    {
+      "date": "2026-11-14",
+      "booked": 9,
+      "released": 3
+    },
+    {
+      "date": "2026-11-15",
+      "booked": 6,
+      "released": 3
+    },
+    {
+      "date": "2026-11-16",
+      "booked": 3,
+      "released": 3
+    },
+    {
+      "date": "2026-11-17",
+      "booked": 10,
+      "released": 8
+    },
+    {
+      "date": "2026-11-18",
+      "booked": 13,
+      "released": 17
+    },
+    {
+      "date": "2026-11-19",
+      "booked": 12,
+      "released": 13
+    },
+    {
+      "date": "2026-11-20",
+      "booked": 10,
+      "released": 12
+    },
+    {
+      "date": "2026-11-21",
+      "booked": 5,
+      "released": 1
+    },
+    {
+      "date": "2026-11-22",
+      "booked": 5,
+      "released": 3
+    },
+    {
+      "date": "2026-11-23",
+      "booked": 5,
+      "released": 9
+    },
+    {
+      "date": "2026-11-24",
+      "booked": 8,
+      "released": 9
+    },
+    {
+      "date": "2026-11-25",
+      "booked": 8,
+      "released": 19
+    },
+    {
+      "date": "2026-11-26",
+      "booked": 6,
+      "released": 3
+    },
+    {
+      "date": "2026-11-27",
+      "booked": 8,
+      "released": 3
+    },
+    {
+      "date": "2026-11-28",
+      "booked": 8,
+      "released": 2
+    },
+    {
+      "date": "2026-11-29",
+      "booked": 12,
+      "released": 2
+    },
+    {
+      "date": "2026-11-30",
+      "booked": 8,
+      "released": 12
+    },
+    {
+      "date": "2026-12-01",
+      "booked": 9,
+      "released": 12
+    },
+    {
+      "date": "2026-12-02",
+      "booked": 11,
+      "released": 11
+    },
+    {
+      "date": "2026-12-03",
+      "booked": 16,
+      "released": 8
+    },
+    {
+      "date": "2026-12-04",
+      "booked": 4,
+      "released": 11
+    },
+    {
+      "date": "2026-12-05",
+      "booked": 6,
+      "released": 4
+    },
+    {
+      "date": "2026-12-06",
+      "booked": 8,
+      "released": 2
+    },
+    {
+      "date": "2026-12-07",
+      "booked": 9,
+      "released": 13
+    },
+    {
+      "date": "2026-12-08",
+      "booked": 7,
+      "released": 8
+    },
+    {
+      "date": "2026-12-09",
+      "booked": 10,
+      "released": 16
+    },
+    {
+      "date": "2026-12-10",
+      "booked": 8,
+      "released": 8
+    },
+    {
+      "date": "2026-12-11",
+      "booked": 7,
+      "released": 10
+    },
+    {
+      "date": "2026-12-12",
+      "booked": 0,
+      "released": 3
+    }
+  ],
+  "topCharges": [
+    {
+      "name": "DUI",
+      "count": 117,
+      "pct": 8
+    },
+    {
+      "name": "DWLS 3RD DEGREE",
+      "count": 82,
+      "pct": 5.6
+    },
+    {
+      "name": "OTHER AGENCY HOLD",
+      "count": 72,
+      "pct": 4.9
+    },
+    {
+      "name": "DWLS 3RD DEGREE/FTA",
+      "count": 61,
+      "pct": 4.2
+    },
+    {
+      "name": "POSS of Controlled Substance",
+      "count": 60,
+      "pct": 4.1
+    },
+    {
+      "name": "Drive w/o req ignition intrlck",
+      "count": 41,
+      "pct": 2.8
+    },
+    {
+      "name": "POSS of Controlled Substance-Gross Misdemeanor/FTA",
+      "count": 38,
+      "pct": 2.6
+    },
+    {
+      "name": "ASSAULT 4TH DEGREE/DV",
+      "count": 35,
+      "pct": 2.4
+    },
+    {
+      "name": "THEFT 3RD DEG",
+      "count": 34,
+      "pct": 2.3
+    },
+    {
+      "name": "Protection Order Violation",
+      "count": 29,
+      "pct": 2
+    },
+    {
+      "name": "RESISTING ARREST",
+      "count": 26,
+      "pct": 1.8
+    },
+    {
+      "name": "ASSAULT 4TH DV",
+      "count": 26,
+      "pct": 1.8
+    },
+    {
+      "name": "USE PARAPHERNALIA/FTA",
+      "count": 19,
+      "pct": 1.3
+    },
+    {
+      "name": "OBSTRUCTING A LAW ENFORCE OFCR",
+      "count": 19,
+      "pct": 1.3
+    },
+    {
+      "name": "THEFT 3RD DEG/FTA",
+      "count": 17,
+      "pct": 1.2
+    },
+    {
+      "name": "DWLS 2ND DEGREE",
+      "count": 16,
+      "pct": 1.1
+    },
+    {
+      "name": "HARRASSMENT-DEATH THREAT",
+      "count": 16,
+      "pct": 1.1
+    },
+    {
+      "name": "CRIM TRESPASS 2ND/FTA",
+      "count": 15,
+      "pct": 1
+    },
+    {
+      "name": "DUI/FTA",
+      "count": 15,
+      "pct": 1
+    },
+    {
+      "name": "CRIM TRESPASS 1ST",
+      "count": 15,
+      "pct": 1
+    }
+  ],
+  "topAgencies": [
+    {
+      "name": "LCSO",
+      "count": 176,
+      "pct": 24.5,
+      "label": "Lewis County Sheriff's Office"
+    },
+    {
+      "name": "JAIL",
+      "count": 163,
+      "pct": 22.7,
+      "label": "Lewis County Jail"
+    },
+    {
+      "name": "CENT",
+      "count": 158,
+      "pct": 22,
+      "label": "Centralia Police"
+    },
+    {
+      "name": "WASH",
+      "count": 92,
+      "pct": 12.8,
+      "label": "Washington State Patrol"
+    },
+    {
+      "name": "CHEH",
+      "count": 81,
+      "pct": 11.3,
+      "label": "Chehalis Police"
+    },
+    {
+      "name": "WINL",
+      "count": 19,
+      "pct": 2.6,
+      "label": "Winlock Police"
+    },
+    {
+      "name": "DOC",
+      "count": 9,
+      "pct": 1.3,
+      "label": "Dept. of Corrections"
+    },
+    {
+      "name": "NAPA",
+      "count": 8,
+      "pct": 1.1,
+      "label": "Napavine Police"
+    },
+    {
+      "name": "MORT",
+      "count": 6,
+      "pct": 0.8,
+      "label": "Morton Police"
+    },
+    {
+      "name": "TOLE",
+      "count": 2,
+      "pct": 0.3,
+      "label": "TOLE"
+    }
+  ],
+  "courts": [
+    {
+      "name": "SUP",
+      "count": 528,
+      "pct": 36.6,
+      "label": "Lewis County Superior Court"
+    },
+    {
+      "name": "LCD",
+      "count": 492,
+      "pct": 34.1,
+      "label": "Lewis County District Court"
+    },
+    {
+      "name": "CNM",
+      "count": 194,
+      "pct": 13.5,
+      "label": "Centralia Municipal Court"
+    },
+    {
+      "name": "CSM",
+      "count": 92,
+      "pct": 6.4,
+      "label": "Chehalis Municipal Court"
+    },
+    {
+      "name": "WLM",
+      "count": 42,
+      "pct": 2.9,
+      "label": "Winlock Municipal Court"
+    },
+    {
+      "name": "DOC",
+      "count": 34,
+      "pct": 2.4,
+      "label": "Dept. of Corrections"
+    },
+    {
+      "name": "NMC",
+      "count": 20,
+      "pct": 1.4,
+      "label": "Napavine Municipal Court"
+    },
+    {
+      "name": "ODC",
+      "count": 19,
+      "pct": 1.3,
+      "label": "ODC"
+    },
+    {
+      "name": "OSC",
+      "count": 14,
+      "pct": 1,
+      "label": "OSC"
+    },
+    {
+      "name": "OMC",
+      "count": 4,
+      "pct": 0.3,
+      "label": "OMC"
+    },
+    {
+      "name": "USM",
+      "count": 2,
+      "pct": 0.1,
+      "label": "USM"
+    }
+  ],
+  "releasedTo": [
+    {
+      "name": "SELF",
+      "count": 456,
+      "pct": 79.3
+    },
+    {
+      "name": "DOC",
+      "count": 14,
+      "pct": 2.4
+    },
+    {
+      "name": "WCC",
+      "count": 11,
+      "pct": 1.9
+    },
+    {
+      "name": "FRIENDSHIP DIVERSON",
+      "count": 10,
+      "pct": 1.7
+    },
+    {
+      "name": "ABHS",
+      "count": 9,
+      "pct": 1.6
+    },
+    {
+      "name": "CHAIN TO PRISON",
+      "count": 6,
+      "pct": 1
+    },
+    {
+      "name": "RELAY TO THURSTON",
+      "count": 4,
+      "pct": 0.7
+    },
+    {
+      "name": "DOC RELOCATE",
+      "count": 4,
+      "pct": 0.7
+    },
+    {
+      "name": "DOC TRANSFER",
+      "count": 3,
+      "pct": 0.5
+    },
+    {
+      "name": "THURSTON COUNTY JAIL",
+      "count": 3,
+      "pct": 0.5
+    },
+    {
+      "name": "FRIENDSHIP",
+      "count": 3,
+      "pct": 0.5
+    },
+    {
+      "name": "RELAY NORTH",
+      "count": 2,
+      "pct": 0.3
+    }
+  ],
+  "bondTypes": [
+    {
+      "name": "Cash or Bond",
+      "count": 423,
+      "pct": 29.2
+    },
+    {
+      "name": "Included",
+      "count": 260,
+      "pct": 17.9
+    },
+    {
+      "name": "Serving Time",
+      "count": 226,
+      "pct": 15.6
+    },
+    {
+      "name": "No Bail",
+      "count": 193,
+      "pct": 13.3
+    },
+    {
+      "name": "Released by Court",
+      "count": 152,
+      "pct": 10.5
+    },
+    {
+      "name": "Appearance Bond",
+      "count": 54,
+      "pct": 3.7
+    },
+    {
+      "name": "Transferred to Prison",
+      "count": 34,
+      "pct": 2.3
+    },
+    {
+      "name": "Dismissed",
+      "count": 27,
+      "pct": 1.9
+    },
+    {
+      "name": "Amended",
+      "count": 27,
+      "pct": 1.9
+    },
+    {
+      "name": "Released Time Served",
+      "count": 27,
+      "pct": 1.9
+    },
+    {
+      "name": "Referred",
+      "count": 17,
+      "pct": 1.2
+    },
+    {
+      "name": "Cash Only",
+      "count": 3,
+      "pct": 0.2
+    }
+  ],
+  "stay": {
+    "releasedCount": 584,
+    "medianDays": 2.5,
+    "meanDays": 14.1,
+    "buckets": [
+      {
+        "label": "< 1 day",
+        "count": 153
+      },
+      {
+        "label": "1–3 days",
+        "count": 173
+      },
+      {
+        "label": "3–7 days",
+        "count": 71
+      },
+      {
+        "label": "1–4 weeks",
+        "count": 113
+      },
+      {
+        "label": "1–3 months",
+        "count": 55
+      },
+      {
+        "label": "3+ months",
+        "count": 19
+      }
+    ],
+    "currentMedianDaysHeld": 31.4,
+    "currentLongestDaysHeld": 825.5
+  },
+  "bond": {
+    "withBond": 104,
+    "noBond": 31,
+    "medianBond": 47550,
+    "maxBond": 3000000,
+    "totalBond": 20073750
+  },
+  "chargesPerBooking": 2
+}
