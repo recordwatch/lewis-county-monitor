@@ -1,5 +1,29 @@
 [
   {
+    "id": "418267-20261211231500",
+    "inmateNumber": "418267",
+    "name": "JARAMILLO, CRYSTAL GAYLE",
+    "bookedAt": "2026-12-11T23:15:00",
+    "arrestingAgency": "CHEH",
+    "bondTotal": 100,
+    "charges": [
+      {
+        "description": "OTHER AGENCY HOLD",
+        "arrestDate": "2026-12-11T23:15:00",
+        "arrestingAgency": "CHEH",
+        "court": "ODC",
+        "billingAgency": "OTAG",
+        "bondType": "Cash or Bond",
+        "bondAmount": 100,
+        "warrantNumber": "T00600052"
+      }
+    ],
+    "status": "in_custody",
+    "firstSeen": "2026-12-12T02:17:17",
+    "releasedAt": null,
+    "baseline": false
+  },
+  {
     "id": "424175-20261211164200",
     "inmateNumber": "424175",
     "name": "FAJARDO CARDENAS, ELEAZAR JOSUE",
