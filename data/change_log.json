@@ -21,7 +21,9 @@
     "status": "in_custody",
     "firstSeen": "2026-12-12T02:17:17",
     "releasedAt": null,
-    "baseline": false
+    "baseline": false,
+    "releasedTo": null,
+    "releaseSource": null
   },
   {
     "id": "424175-20261211164200",
@@ -46,20 +48,20 @@
         "arrestDate": "2026-12-11T16:42:00",
         "arrestingAgency": "WASH",
         "court": "SUP",
-        "billingAgency": "LCSC",
-        "bondType": "No Bail",
+        "billingAgency": null,
+        "bondType": "Referred",
         "bondAmount": null,
-        "warrantNumber": "W"
+        "warrantNumber": "REFERRED"
       },
       {
         "description": "DWLS 2ND DEGREE",
         "arrestDate": "2026-12-11T16:42:00",
         "arrestingAgency": "WASH",
         "court": "SUP",
-        "billingAgency": "LCSC",
-        "bondType": "No Bail",
+        "billingAgency": null,
+        "bondType": "Referred",
         "bondAmount": null,
-        "warrantNumber": "W"
+        "warrantNumber": "REFERRED"
       }
     ],
     "status": "in_custody",
