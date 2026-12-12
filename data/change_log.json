@@ -5,53 +5,55 @@
     "name": "TEODORO, LEONARDO NICOLAS",
     "bookedAt": "2026-12-11T11:46:00",
     "arrestingAgency": "CENT",
-    "bondTotal": null,
+    "bondTotal": 1000000,
     "charges": [
       {
         "description": "RAPE 1ST (Forcible compulsion+)",
         "arrestDate": "2026-12-11T11:46:00",
         "arrestingAgency": "CENT",
-        "court": null,
-        "billingAgency": null,
-        "bondType": null,
-        "bondAmount": null,
-        "warrantNumber": null
+        "court": "SUP",
+        "billingAgency": "LCSC",
+        "bondType": "Cash or Bond",
+        "bondAmount": 1000000,
+        "warrantNumber": "2610064021"
       },
       {
         "description": "RAPE 2ND",
         "arrestDate": "2026-12-11T11:46:00",
         "arrestingAgency": "CENT",
-        "court": null,
-        "billingAgency": null,
-        "bondType": null,
+        "court": "SUP",
+        "billingAgency": "LCSC",
+        "bondType": "Included",
         "bondAmount": null,
-        "warrantNumber": null
+        "warrantNumber": "2610064021"
       },
       {
         "description": "ASSAULT 2ND",
         "arrestDate": "2026-12-11T11:46:00",
         "arrestingAgency": "CENT",
-        "court": null,
-        "billingAgency": null,
-        "bondType": null,
+        "court": "SUP",
+        "billingAgency": "LCSC",
+        "bondType": "Included",
         "bondAmount": null,
-        "warrantNumber": null
+        "warrantNumber": "2610064021"
       },
       {
         "description": "INDECENT LIBERTIES",
         "arrestDate": "2026-12-11T11:46:00",
         "arrestingAgency": "CENT",
-        "court": null,
-        "billingAgency": null,
-        "bondType": null,
+        "court": "SUP",
+        "billingAgency": "LCSC",
+        "bondType": "Included",
         "bondAmount": null,
-        "warrantNumber": null
+        "warrantNumber": "2610064021"
       }
     ],
     "status": "in_custody",
     "firstSeen": "2026-12-11T16:17:17",
     "releasedAt": null,
-    "baseline": false
+    "baseline": false,
+    "releasedTo": null,
+    "releaseSource": null
   },
   {
     "id": "424160-20261211023200",
