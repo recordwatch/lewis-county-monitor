@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-11T15:49:15",
+  "generatedAt": "2026-12-11T16:17:17",
   "monitoringSince": "2026-10-10T15:40:09",
   "totals": {
-    "bookingsTracked": 713,
-    "bookingsObserved": 564,
+    "bookingsTracked": 714,
+    "bookingsObserved": 565,
     "releasesObserved": 581,
-    "inCustody": 132,
-    "uniquePeople": 656
+    "inCustody": 133,
+    "uniquePeople": 657
   },
   "bookingsByDay": [
     {
@@ -156,7 +156,7 @@
     },
     {
       "date": "2026-12-11",
-      "booked": 1,
+      "booked": 2,
       "released": 10
     }
   ],
@@ -164,7 +164,7 @@
     {
       "name": "DUI",
       "count": 117,
-      "pct": 8.1
+      "pct": 8
     },
     {
       "name": "DWLS 3RD DEGREE",
@@ -277,8 +277,8 @@
     },
     {
       "name": "CENT",
-      "count": 156,
-      "pct": 21.9,
+      "count": 157,
+      "pct": 22,
       "label": "Centralia Police"
     },
     {
@@ -457,12 +457,12 @@
   "bondTypes": [
     {
       "name": "Cash or Bond",
-      "count": 417,
-      "pct": 29
+      "count": 418,
+      "pct": 29.1
     },
     {
       "name": "Included",
-      "count": 258,
+      "count": 257,
       "pct": 17.9
     },
     {
@@ -472,8 +472,8 @@
     },
     {
       "name": "No Bail",
-      "count": 194,
-      "pct": 13.5
+      "count": 192,
+      "pct": 13.4
     },
     {
       "name": "Released by Court",
@@ -487,8 +487,8 @@
     },
     {
       "name": "Transferred to Prison",
-      "count": 32,
-      "pct": 2.2
+      "count": 34,
+      "pct": 2.4
     },
     {
       "name": "Dismissed",
@@ -546,15 +546,15 @@
         "count": 18
       }
     ],
-    "currentMedianDaysHeld": 32.3,
+    "currentMedianDaysHeld": 31.9,
     "currentLongestDaysHeld": 825
   },
   "bond": {
-    "withBond": 98,
+    "withBond": 99,
     "noBond": 34,
     "medianBond": 50000,
     "maxBond": 3000000,
-    "totalBond": 19016550
+    "totalBond": 19066550
   },
   "chargesPerBooking": 2
 }

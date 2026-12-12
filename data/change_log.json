@@ -1,5 +1,59 @@
 [
   {
+    "id": "423778-20261211114600",
+    "inmateNumber": "423778",
+    "name": "TEODORO, LEONARDO NICOLAS",
+    "bookedAt": "2026-12-11T11:46:00",
+    "arrestingAgency": "CENT",
+    "bondTotal": null,
+    "charges": [
+      {
+        "description": "RAPE 1ST (Forcible compulsion+)",
+        "arrestDate": "2026-12-11T11:46:00",
+        "arrestingAgency": "CENT",
+        "court": null,
+        "billingAgency": null,
+        "bondType": null,
+        "bondAmount": null,
+        "warrantNumber": null
+      },
+      {
+        "description": "RAPE 2ND",
+        "arrestDate": "2026-12-11T11:46:00",
+        "arrestingAgency": "CENT",
+        "court": null,
+        "billingAgency": null,
+        "bondType": null,
+        "bondAmount": null,
+        "warrantNumber": null
+      },
+      {
+        "description": "ASSAULT 2ND",
+        "arrestDate": "2026-12-11T11:46:00",
+        "arrestingAgency": "CENT",
+        "court": null,
+        "billingAgency": null,
+        "bondType": null,
+        "bondAmount": null,
+        "warrantNumber": null
+      },
+      {
+        "description": "INDECENT LIBERTIES",
+        "arrestDate": "2026-12-11T11:46:00",
+        "arrestingAgency": "CENT",
+        "court": null,
+        "billingAgency": null,
+        "bondType": null,
+        "bondAmount": null,
+        "warrantNumber": null
+      }
+    ],
+    "status": "in_custody",
+    "firstSeen": "2026-12-11T16:17:17",
+    "releasedAt": null,
+    "baseline": false
+  },
+  {
     "id": "424160-20261211023200",
     "inmateNumber": "424160",
     "name": "LAVALLIE, KAYLA RAE",
@@ -175,7 +229,7 @@
     "name": "SENTER, STACY DEAN",
     "bookedAt": "2026-12-10T15:44:00",
     "arrestingAgency": "CHEH",
-    "bondTotal": null,
+    "bondTotal": 50000,
     "charges": [
       {
         "description": "INDECENT EXPOSURE FELONY",
@@ -183,8 +237,8 @@
         "arrestingAgency": "CHEH",
         "court": "SUP",
         "billingAgency": "LCSC",
-        "bondType": "No Bail",
-        "bondAmount": null,
+        "bondType": "Cash or Bond",
+        "bondAmount": 50000,
         "warrantNumber": "2610064521"
       },
       {
@@ -25401,7 +25455,7 @@
         "arrestingAgency": "CHEH",
         "court": "SUP",
         "billingAgency": "LCSC",
-        "bondType": "Included",
+        "bondType": "Transferred to Prison",
         "bondAmount": null,
         "warrantNumber": "2510076421"
       },
@@ -25411,7 +25465,7 @@
         "arrestingAgency": "CHEH",
         "court": "SUP",
         "billingAgency": "LCSC",
-        "bondType": "No Bail",
+        "bondType": "Transferred to Prison",
         "bondAmount": null,
         "warrantNumber": "2510076421"
       }
