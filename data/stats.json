@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-12T19:17:15",
+  "generatedAt": "2026-12-12T19:32:16",
   "monitoringSince": "2026-10-10T15:40:09",
   "totals": {
     "bookingsTracked": 721,
@@ -333,7 +333,7 @@
     },
     {
       "name": "LCD",
-      "count": 495,
+      "count": 494,
       "pct": 34.1,
       "label": "Lewis County District Court"
     },

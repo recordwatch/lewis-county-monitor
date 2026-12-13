@@ -31,11 +31,11 @@
         "description": "UNLAW POSS OTHER ID",
         "arrestDate": "2026-12-12T08:38:00",
         "arrestingAgency": "WASH",
-        "court": "LCD",
+        "court": null,
         "billingAgency": null,
         "bondType": "Referred",
         "bondAmount": null,
-        "warrantNumber": "W"
+        "warrantNumber": "REFERRED"
       }
     ],
     "status": "in_custody",
