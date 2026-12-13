@@ -1,5 +1,29 @@
 [
   {
+    "id": "217788-20261213031000",
+    "inmateNumber": "217788",
+    "name": "MILLER, LOGAN A",
+    "bookedAt": "2026-12-13T03:10:00",
+    "arrestingAgency": "CENT",
+    "bondTotal": 1000,
+    "charges": [
+      {
+        "description": "DUI",
+        "arrestDate": "2026-12-13T03:10:00",
+        "arrestingAgency": "CENT",
+        "court": "CNM",
+        "billingAgency": "CENT",
+        "bondType": "Cash or Bond",
+        "bondAmount": 1000,
+        "warrantNumber": null
+      }
+    ],
+    "status": "in_custody",
+    "firstSeen": "2026-12-13T04:17:16",
+    "releasedAt": null,
+    "baseline": false
+  },
+  {
     "id": "7985-20261212205700",
     "inmateNumber": "7985",
     "name": "FORREST, WILLIAM STACY",
