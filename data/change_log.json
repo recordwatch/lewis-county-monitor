@@ -15,7 +15,7 @@
         "billingAgency": "CENT",
         "bondType": "Cash or Bond",
         "bondAmount": 1000,
-        "warrantNumber": null
+        "warrantNumber": "6A0443638"
       }
     ],
     "status": "in_custody",
