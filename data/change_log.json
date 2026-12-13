@@ -1,5 +1,59 @@
 [
   {
+    "id": "206944-20261213122500",
+    "inmateNumber": "206944",
+    "name": "GOOTGELD, JUSTIN ELI",
+    "bookedAt": "2026-12-13T12:25:00",
+    "arrestingAgency": "LCSO",
+    "bondTotal": null,
+    "charges": [
+      {
+        "description": "Protection Order Violation Assault",
+        "arrestDate": "2026-12-13T12:25:00",
+        "arrestingAgency": "LCSO",
+        "court": "SUP",
+        "billingAgency": "LCSC",
+        "bondType": "No Bail",
+        "bondAmount": null,
+        "warrantNumber": "w"
+      },
+      {
+        "description": "ASSAULT 2ND DV",
+        "arrestDate": "2026-12-13T12:25:00",
+        "arrestingAgency": "LCSO",
+        "court": "SUP",
+        "billingAgency": "LCSC",
+        "bondType": "Included",
+        "bondAmount": null,
+        "warrantNumber": "w"
+      },
+      {
+        "description": "UNLAWFUL IMPRISONMENT - RESTRAIN",
+        "arrestDate": "2026-12-13T12:25:00",
+        "arrestingAgency": "LCSO",
+        "court": "SUP",
+        "billingAgency": "LCSC",
+        "bondType": "Included",
+        "bondAmount": null,
+        "warrantNumber": "w"
+      },
+      {
+        "description": "INTERFERRING DV-REPORTING",
+        "arrestDate": "2026-12-13T12:25:00",
+        "arrestingAgency": "LCSO",
+        "court": null,
+        "billingAgency": null,
+        "bondType": null,
+        "bondAmount": null,
+        "warrantNumber": null
+      }
+    ],
+    "status": "in_custody",
+    "firstSeen": "2026-12-13T14:49:14",
+    "releasedAt": null,
+    "baseline": false
+  },
+  {
     "id": "217788-20261213031000",
     "inmateNumber": "217788",
     "name": "MILLER, LOGAN A",

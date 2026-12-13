@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-13T14:32:15",
+  "generatedAt": "2026-12-13T14:49:14",
   "monitoringSince": "2026-10-10T15:40:09",
   "totals": {
-    "bookingsTracked": 724,
-    "bookingsObserved": 575,
+    "bookingsTracked": 725,
+    "bookingsObserved": 576,
     "releasesObserved": 585,
-    "inCustody": 139,
-    "uniquePeople": 663
+    "inCustody": 140,
+    "uniquePeople": 664
   },
   "bookingsByDay": [
     {
@@ -156,7 +156,7 @@
     },
     {
       "date": "2026-12-13",
-      "booked": 1,
+      "booked": 2,
       "released": 0
     }
   ],
@@ -164,7 +164,7 @@
     {
       "name": "DUI",
       "count": 119,
-      "pct": 8.1
+      "pct": 8
     },
     {
       "name": "DWLS 3RD DEGREE",
@@ -234,7 +234,7 @@
     {
       "name": "THEFT 3RD DEG/FTA",
       "count": 17,
-      "pct": 1.2
+      "pct": 1.1
     },
     {
       "name": "ASSAULT 4TH DEGREE",
@@ -265,8 +265,8 @@
   "topAgencies": [
     {
       "name": "LCSO",
-      "count": 176,
-      "pct": 24.3,
+      "count": 177,
+      "pct": 24.4,
       "label": "Lewis County Sheriff's Office"
     },
     {
@@ -278,13 +278,13 @@
     {
       "name": "CENT",
       "count": 161,
-      "pct": 22.3,
+      "pct": 22.2,
       "label": "Centralia Police"
     },
     {
       "name": "WASH",
       "count": 93,
-      "pct": 12.9,
+      "pct": 12.8,
       "label": "Washington State Patrol"
     },
     {
@@ -327,14 +327,14 @@
   "courts": [
     {
       "name": "SUP",
-      "count": 535,
-      "pct": 36.8,
+      "count": 538,
+      "pct": 37,
       "label": "Lewis County Superior Court"
     },
     {
       "name": "LCD",
       "count": 495,
-      "pct": 34.1,
+      "pct": 34,
       "label": "Lewis County District Court"
     },
     {
@@ -462,18 +462,18 @@
     },
     {
       "name": "Included",
-      "count": 260,
-      "pct": 17.8
+      "count": 262,
+      "pct": 17.9
     },
     {
       "name": "Serving Time",
       "count": 226,
-      "pct": 15.5
+      "pct": 15.4
     },
     {
       "name": "No Bail",
-      "count": 198,
-      "pct": 13.5
+      "count": 199,
+      "pct": 13.6
     },
     {
       "name": "Released by Court",
@@ -546,12 +546,12 @@
         "count": 19
       }
     ],
-    "currentMedianDaysHeld": 31,
+    "currentMedianDaysHeld": 30.3,
     "currentLongestDaysHeld": 826.9
   },
   "bond": {
     "withBond": 106,
-    "noBond": 33,
+    "noBond": 34,
     "medianBond": 40050,
     "maxBond": 3000000,
     "totalBond": 20093750
