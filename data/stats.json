@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-12T22:32:15",
+  "generatedAt": "2026-12-12T22:49:14",
   "monitoringSince": "2026-10-10T15:40:09",
   "totals": {
-    "bookingsTracked": 722,
-    "bookingsObserved": 573,
+    "bookingsTracked": 723,
+    "bookingsObserved": 574,
     "releasesObserved": 585,
-    "inCustody": 137,
-    "uniquePeople": 661
+    "inCustody": 138,
+    "uniquePeople": 662
   },
   "bookingsByDay": [
     {
@@ -156,7 +156,7 @@
     },
     {
       "date": "2026-12-12",
-      "booked": 3,
+      "booked": 4,
       "released": 4
     }
   ],
@@ -168,8 +168,8 @@
     },
     {
       "name": "DWLS 3RD DEGREE",
-      "count": 83,
-      "pct": 5.6
+      "count": 84,
+      "pct": 5.7
     },
     {
       "name": "OTHER AGENCY HOLD",
@@ -177,12 +177,12 @@
       "pct": 4.9
     },
     {
-      "name": "POSS of Controlled Substance",
-      "count": 61,
-      "pct": 4.1
+      "name": "DWLS 3RD DEGREE/FTA",
+      "count": 62,
+      "pct": 4.2
     },
     {
-      "name": "DWLS 3RD DEGREE/FTA",
+      "name": "POSS of Controlled Substance",
       "count": 61,
       "pct": 4.1
     },
@@ -300,16 +300,16 @@
       "label": "Winlock Police"
     },
     {
+      "name": "NAPA",
+      "count": 9,
+      "pct": 1.2,
+      "label": "Napavine Police"
+    },
+    {
       "name": "DOC",
       "count": 9,
       "pct": 1.2,
       "label": "Dept. of Corrections"
-    },
-    {
-      "name": "NAPA",
-      "count": 8,
-      "pct": 1.1,
-      "label": "Napavine Police"
     },
     {
       "name": "MORT",
@@ -546,12 +546,12 @@
         "count": 19
       }
     ],
-    "currentMedianDaysHeld": 31.3,
+    "currentMedianDaysHeld": 30.8,
     "currentLongestDaysHeld": 826.3
   },
   "bond": {
     "withBond": 104,
-    "noBond": 33,
+    "noBond": 34,
     "medianBond": 47550,
     "maxBond": 3000000,
     "totalBond": 20074650

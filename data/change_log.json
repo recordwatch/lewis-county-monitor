@@ -1,5 +1,39 @@
 [
   {
+    "id": "7985-20261212205700",
+    "inmateNumber": "7985",
+    "name": "FORREST, WILLIAM STACY",
+    "bookedAt": "2026-12-12T20:57:00",
+    "arrestingAgency": "NAPA",
+    "bondTotal": null,
+    "charges": [
+      {
+        "description": "DWLS 3RD DEGREE/FTA",
+        "arrestDate": "2026-12-12T20:57:00",
+        "arrestingAgency": "NAPA",
+        "court": null,
+        "billingAgency": null,
+        "bondType": null,
+        "bondAmount": null,
+        "warrantNumber": null
+      },
+      {
+        "description": "DWLS 3RD DEGREE",
+        "arrestDate": "2026-12-12T20:57:00",
+        "arrestingAgency": "NAPA",
+        "court": null,
+        "billingAgency": null,
+        "bondType": null,
+        "bondAmount": null,
+        "warrantNumber": null
+      }
+    ],
+    "status": "in_custody",
+    "firstSeen": "2026-12-12T22:49:14",
+    "releasedAt": null,
+    "baseline": false
+  },
+  {
     "id": "388127-20261212083800",
     "inmateNumber": "388127",
     "name": "SORENSEN, RYKER THOMAS",
