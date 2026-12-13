@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-12T16:32:15",
+  "generatedAt": "2026-12-12T16:49:16",
   "monitoringSince": "2026-10-10T15:40:09",
   "totals": {
-    "bookingsTracked": 720,
-    "bookingsObserved": 571,
+    "bookingsTracked": 721,
+    "bookingsObserved": 572,
     "releasesObserved": 585,
-    "inCustody": 135,
-    "uniquePeople": 660
+    "inCustody": 136,
+    "uniquePeople": 661
   },
   "bookingsByDay": [
     {
@@ -156,7 +156,7 @@
     },
     {
       "date": "2026-12-12",
-      "booked": 1,
+      "booked": 2,
       "released": 4
     }
   ],
@@ -266,13 +266,13 @@
     {
       "name": "LCSO",
       "count": 176,
-      "pct": 24.5,
+      "pct": 24.4,
       "label": "Lewis County Sheriff's Office"
     },
     {
       "name": "JAIL",
       "count": 163,
-      "pct": 22.7,
+      "pct": 22.6,
       "label": "Lewis County Jail"
     },
     {
@@ -283,8 +283,8 @@
     },
     {
       "name": "WASH",
-      "count": 92,
-      "pct": 12.8,
+      "count": 93,
+      "pct": 12.9,
       "label": "Washington State Patrol"
     },
     {
@@ -327,8 +327,8 @@
   "courts": [
     {
       "name": "SUP",
-      "count": 533,
-      "pct": 36.8,
+      "count": 534,
+      "pct": 36.9,
       "label": "Lewis County Superior Court"
     },
     {
@@ -346,7 +346,7 @@
     {
       "name": "CSM",
       "count": 92,
-      "pct": 6.4,
+      "pct": 6.3,
       "label": "Chehalis Municipal Court"
     },
     {
@@ -546,12 +546,12 @@
         "count": 19
       }
     ],
-    "currentMedianDaysHeld": 31.9,
+    "currentMedianDaysHeld": 31.5,
     "currentLongestDaysHeld": 826
   },
   "bond": {
     "withBond": 103,
-    "noBond": 32,
+    "noBond": 33,
     "medianBond": 50000,
     "maxBond": 3000000,
     "totalBond": 20073650
