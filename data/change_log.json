@@ -12,16 +12,38 @@
         "arrestDate": "2026-12-12T08:38:00",
         "arrestingAgency": "WASH",
         "court": "SUP",
-        "billingAgency": null,
-        "bondType": null,
+        "billingAgency": "LCSC",
+        "bondType": "No Bail",
         "bondAmount": null,
-        "warrantNumber": null
+        "warrantNumber": "W"
+      },
+      {
+        "description": "VEHICULAR ASSAULT",
+        "arrestDate": "2026-12-12T08:38:00",
+        "arrestingAgency": "WASH",
+        "court": "SUP",
+        "billingAgency": "LCSC",
+        "bondType": "No Bail",
+        "bondAmount": null,
+        "warrantNumber": "W"
+      },
+      {
+        "description": "UNLAW POSS OTHER ID",
+        "arrestDate": "2026-12-12T08:38:00",
+        "arrestingAgency": "WASH",
+        "court": "LCD",
+        "billingAgency": null,
+        "bondType": "Referred",
+        "bondAmount": null,
+        "warrantNumber": "W"
       }
     ],
     "status": "in_custody",
     "firstSeen": "2026-12-12T16:49:16",
     "releasedAt": null,
-    "baseline": false
+    "baseline": false,
+    "releasedTo": null,
+    "releaseSource": null
   },
   {
     "id": "389604-20261212060600",
@@ -66,7 +88,7 @@
         "arrestDate": "2026-12-12T06:06:00",
         "arrestingAgency": "CENT",
         "court": "SUP",
-        "billingAgency": "LCSC",
+        "billingAgency": null,
         "bondType": "Referred",
         "bondAmount": null,
         "warrantNumber": null
@@ -76,7 +98,7 @@
         "arrestDate": "2026-12-12T06:06:00",
         "arrestingAgency": "CENT",
         "court": "SUP",
-        "billingAgency": "LCSC",
+        "billingAgency": null,
         "bondType": "Referred",
         "bondAmount": null,
         "warrantNumber": null
