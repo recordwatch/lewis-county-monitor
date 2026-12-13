@@ -25,7 +25,7 @@
         "billingAgency": null,
         "bondType": null,
         "bondAmount": null,
-        "warrantNumber": null
+        "warrantNumber": "Referred"
       }
     ],
     "status": "in_custody",
