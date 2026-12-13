@@ -113,7 +113,7 @@
     "name": "YADAO, LOUISE ANGELA",
     "bookedAt": "2026-12-12T06:44:00",
     "arrestingAgency": "CENT",
-    "bondTotal": 1000,
+    "bondTotal": 10000,
     "charges": [
       {
         "description": "ASSAULT 4TH DEGREE",
@@ -122,7 +122,7 @@
         "court": "CNM",
         "billingAgency": "CENT",
         "bondType": "Cash or Bond",
-        "bondAmount": 1000,
+        "bondAmount": 10000,
         "warrantNumber": "6A0426574"
       }
     ],
@@ -329,7 +329,7 @@
     "name": "RUSSELL, MONICA LOUISE",
     "bookedAt": "2026-12-11T13:00:00",
     "arrestingAgency": "CENT",
-    "bondTotal": 1000,
+    "bondTotal": 5000,
     "charges": [
       {
         "description": "Antiharassment Protection Order Viol",
@@ -338,7 +338,7 @@
         "court": "CNM",
         "billingAgency": "CENT",
         "bondType": "Cash or Bond",
-        "bondAmount": 1000,
+        "bondAmount": 5000,
         "warrantNumber": "6A0373448"
       }
     ],
