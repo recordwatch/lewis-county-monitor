@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-14T11:17:17",
+  "generatedAt": "2026-12-14T11:32:15",
   "monitoringSince": "2026-10-10T15:40:09",
   "totals": {
-    "bookingsTracked": 728,
-    "bookingsObserved": 579,
+    "bookingsTracked": 729,
+    "bookingsObserved": 580,
     "releasesObserved": 588,
-    "inCustody": 140,
-    "uniquePeople": 667
+    "inCustody": 141,
+    "uniquePeople": 668
   },
   "bookingsByDay": [
     {
@@ -156,7 +156,7 @@
     },
     {
       "date": "2026-12-14",
-      "booked": 0,
+      "booked": 1,
       "released": 3
     }
   ],
@@ -174,7 +174,7 @@
     {
       "name": "OTHER AGENCY HOLD",
       "count": 72,
-      "pct": 4.9
+      "pct": 4.8
     },
     {
       "name": "DWLS 3RD DEGREE/FTA",
@@ -233,8 +233,8 @@
     },
     {
       "name": "THEFT 3RD DEG/FTA",
-      "count": 17,
-      "pct": 1.1
+      "count": 18,
+      "pct": 1.2
     },
     {
       "name": "ASSAULT 4TH DEGREE",
@@ -270,16 +270,16 @@
       "label": "Lewis County Sheriff's Office"
     },
     {
+      "name": "JAIL",
+      "count": 164,
+      "pct": 22.5,
+      "label": "Lewis County Jail"
+    },
+    {
       "name": "CENT",
       "count": 163,
       "pct": 22.4,
       "label": "Centralia Police"
-    },
-    {
-      "name": "JAIL",
-      "count": 163,
-      "pct": 22.4,
-      "label": "Lewis County Jail"
     },
     {
       "name": "WASH",
@@ -327,8 +327,8 @@
   "courts": [
     {
       "name": "SUP",
-      "count": 539,
-      "pct": 36.9,
+      "count": 540,
+      "pct": 37,
       "label": "Lewis County Superior Court"
     },
     {
@@ -551,7 +551,7 @@
   },
   "bond": {
     "withBond": 104,
-    "noBond": 36,
+    "noBond": 37,
     "medianBond": 47550,
     "maxBond": 3000000,
     "totalBond": 20087750
