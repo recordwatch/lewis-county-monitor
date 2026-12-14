@@ -119,7 +119,7 @@
         "billingAgency": "LCSC",
         "bondType": "No Bail",
         "bondAmount": null,
-        "warrantNumber": "w"
+        "warrantNumber": "2610064821"
       },
       {
         "description": "ASSAULT 2ND DV",
@@ -129,7 +129,7 @@
         "billingAgency": "LCSC",
         "bondType": "Included",
         "bondAmount": null,
-        "warrantNumber": "w"
+        "warrantNumber": "2610064821"
       },
       {
         "description": "UNLAWFUL IMPRISONMENT - RESTRAIN",
@@ -139,17 +139,17 @@
         "billingAgency": "LCSC",
         "bondType": "Included",
         "bondAmount": null,
-        "warrantNumber": "w"
+        "warrantNumber": "2610064821"
       },
       {
         "description": "INTERFERRING DV-REPORTING",
         "arrestDate": "2026-12-13T12:25:00",
         "arrestingAgency": "LCSO",
-        "court": null,
-        "billingAgency": null,
-        "bondType": "Referred",
+        "court": "SUP",
+        "billingAgency": "LCSC",
+        "bondType": "Included",
         "bondAmount": null,
-        "warrantNumber": null
+        "warrantNumber": "2610064821"
       }
     ],
     "status": "in_custody",
@@ -237,7 +237,7 @@
         "billingAgency": "LCSC",
         "bondType": "No Bail",
         "bondAmount": null,
-        "warrantNumber": "W"
+        "warrantNumber": "2610064921"
       },
       {
         "description": "VEHICULAR ASSAULT",
@@ -247,17 +247,17 @@
         "billingAgency": "LCSC",
         "bondType": "No Bail",
         "bondAmount": null,
-        "warrantNumber": "W"
+        "warrantNumber": "2610064921"
       },
       {
         "description": "UNLAW POSS OTHER ID",
         "arrestDate": "2026-12-12T08:38:00",
         "arrestingAgency": "WASH",
-        "court": null,
-        "billingAgency": null,
-        "bondType": "Referred",
+        "court": "SUP",
+        "billingAgency": "LCSC",
+        "bondType": "Included",
         "bondAmount": null,
-        "warrantNumber": "REFERRED"
+        "warrantNumber": "2610064921"
       }
     ],
     "status": "in_custody",
@@ -401,17 +401,17 @@
         "billingAgency": "LCSC",
         "bondType": "No Bail",
         "bondAmount": null,
-        "warrantNumber": "W"
+        "warrantNumber": "2610064721"
       },
       {
         "description": "PHYSIC CONT W INTOX",
         "arrestDate": "2026-12-11T16:42:00",
         "arrestingAgency": "WASH",
         "court": "SUP",
-        "billingAgency": null,
-        "bondType": "Referred",
+        "billingAgency": "LCSC",
+        "bondType": "Included",
         "bondAmount": null,
-        "warrantNumber": "REFERRED"
+        "warrantNumber": "2610064721"
       },
       {
         "description": "DWLS 2ND DEGREE",
@@ -419,9 +419,9 @@
         "arrestingAgency": "WASH",
         "court": "SUP",
         "billingAgency": null,
-        "bondType": "Referred",
+        "bondType": "Included",
         "bondAmount": null,
-        "warrantNumber": "REFERRED"
+        "warrantNumber": "2610064721"
       }
     ],
     "status": "in_custody",
