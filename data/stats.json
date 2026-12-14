@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-14T14:32:18",
+  "generatedAt": "2026-12-14T14:49:16",
   "monitoringSince": "2026-10-10T15:40:09",
   "totals": {
     "bookingsTracked": 730,
@@ -357,8 +357,8 @@
     },
     {
       "name": "DOC",
-      "count": 34,
-      "pct": 2.3,
+      "count": 35,
+      "pct": 2.4,
       "label": "Dept. of Corrections"
     },
     {
@@ -458,7 +458,7 @@
     {
       "name": "Cash or Bond",
       "count": 426,
-      "pct": 29
+      "pct": 28.9
     },
     {
       "name": "Included",
@@ -467,7 +467,7 @@
     },
     {
       "name": "Serving Time",
-      "count": 226,
+      "count": 227,
       "pct": 15.4
     },
     {
