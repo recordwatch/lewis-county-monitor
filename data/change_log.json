@@ -12,8 +12,8 @@
         "arrestDate": "2026-12-14T08:50:00",
         "arrestingAgency": "JAIL",
         "court": "SUP",
-        "billingAgency": null,
-        "bondType": null,
+        "billingAgency": "LCSC",
+        "bondType": "No Bail",
         "bondAmount": null,
         "warrantNumber": "25-1-00732-21"
       }
@@ -178,12 +178,12 @@
         "warrantNumber": "6A0443638"
       }
     ],
-    "status": "in_custody",
+    "status": "released",
     "firstSeen": "2026-12-13T04:17:16",
-    "releasedAt": null,
+    "releasedAt": "2026-12-14T14:00:00",
     "baseline": false,
-    "releasedTo": null,
-    "releaseSource": null
+    "releasedTo": "CPD TX CHEHALIS TRIB",
+    "releaseSource": "official"
   },
   {
     "id": "7985-20261212205700",
@@ -810,12 +810,12 @@
         "warrantNumber": "6A0229128"
       }
     ],
-    "status": "in_custody",
+    "status": "released",
     "firstSeen": "2026-12-10T19:32:16",
-    "releasedAt": null,
+    "releasedAt": "2026-12-14T14:00:00",
     "baseline": false,
-    "releasedTo": null,
-    "releaseSource": null
+    "releasedTo": "CPD TX CHEHALIS TRIB",
+    "releaseSource": "official"
   },
   {
     "id": "210999-20261210110000",
