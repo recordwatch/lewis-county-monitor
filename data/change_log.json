@@ -1,5 +1,29 @@
 [
   {
+    "id": "294055-20261213202200",
+    "inmateNumber": "294055",
+    "name": "CROKER, RYAN LEWIS",
+    "bookedAt": "2026-12-13T20:22:00",
+    "arrestingAgency": "CENT",
+    "bondTotal": null,
+    "charges": [
+      {
+        "description": "ASSAULT 4TH DV-PREV CONVICTION",
+        "arrestDate": "2026-12-13T20:22:00",
+        "arrestingAgency": "CENT",
+        "court": "SUP",
+        "billingAgency": "LCSC",
+        "bondType": "No Bail",
+        "bondAmount": null,
+        "warrantNumber": "W"
+      }
+    ],
+    "status": "in_custody",
+    "firstSeen": "2026-12-13T21:49:16",
+    "releasedAt": null,
+    "baseline": false
+  },
+  {
     "id": "264921-20261213194000",
     "inmateNumber": "264921",
     "name": "AGUAYO, MELINA FLOR",
