@@ -21,7 +21,9 @@
     "status": "in_custody",
     "firstSeen": "2026-12-13T21:17:19",
     "releasedAt": null,
-    "baseline": false
+    "baseline": false,
+    "releasedTo": null,
+    "releaseSource": null
   },
   {
     "id": "248439-20261213165000",
@@ -45,7 +47,9 @@
     "status": "in_custody",
     "firstSeen": "2026-12-13T21:17:19",
     "releasedAt": null,
-    "baseline": false
+    "baseline": false,
+    "releasedTo": null,
+    "releaseSource": null
   },
   {
     "id": "206944-20261213122500",
