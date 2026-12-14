@@ -1,5 +1,53 @@
 [
   {
+    "id": "264921-20261213194000",
+    "inmateNumber": "264921",
+    "name": "AGUAYO, MELINA FLOR",
+    "bookedAt": "2026-12-13T19:40:00",
+    "arrestingAgency": "CENT",
+    "bondTotal": null,
+    "charges": [
+      {
+        "description": "ASSAULT 4TH DV",
+        "arrestDate": "2026-12-13T19:40:00",
+        "arrestingAgency": "CENT",
+        "court": "LCD",
+        "billingAgency": "CENT",
+        "bondType": "No Bail",
+        "bondAmount": null,
+        "warrantNumber": "6A0451927"
+      }
+    ],
+    "status": "in_custody",
+    "firstSeen": "2026-12-13T21:17:19",
+    "releasedAt": null,
+    "baseline": false
+  },
+  {
+    "id": "248439-20261213165000",
+    "inmateNumber": "248439",
+    "name": "TOBIN, EDWARD RUSSELL",
+    "bookedAt": "2026-12-13T16:50:00",
+    "arrestingAgency": "WASH",
+    "bondTotal": null,
+    "charges": [
+      {
+        "description": "DUI",
+        "arrestDate": "2026-12-13T16:50:00",
+        "arrestingAgency": "WASH",
+        "court": "LCD",
+        "billingAgency": "WSP",
+        "bondType": "No Bail",
+        "bondAmount": null,
+        "warrantNumber": "T01030409"
+      }
+    ],
+    "status": "in_custody",
+    "firstSeen": "2026-12-13T21:17:19",
+    "releasedAt": null,
+    "baseline": false
+  },
+  {
     "id": "206944-20261213122500",
     "inmateNumber": "206944",
     "name": "GOOTGELD, JUSTIN ELI",
