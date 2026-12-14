@@ -1,11 +1,11 @@
 {
-  "generatedAt": "2026-12-14T14:17:21",
+  "generatedAt": "2026-12-14T14:32:18",
   "monitoringSince": "2026-10-10T15:40:09",
   "totals": {
-    "bookingsTracked": 729,
-    "bookingsObserved": 580,
+    "bookingsTracked": 730,
+    "bookingsObserved": 581,
     "releasesObserved": 593,
-    "inCustody": 136,
+    "inCustody": 137,
     "uniquePeople": 668
   },
   "bookingsByDay": [
@@ -156,7 +156,7 @@
     },
     {
       "date": "2026-12-14",
-      "booked": 1,
+      "booked": 2,
       "released": 8
     }
   ],
@@ -169,12 +169,12 @@
     {
       "name": "DWLS 3RD DEGREE",
       "count": 84,
-      "pct": 5.7
+      "pct": 5.6
     },
     {
       "name": "OTHER AGENCY HOLD",
-      "count": 72,
-      "pct": 4.8
+      "count": 73,
+      "pct": 4.9
     },
     {
       "name": "DWLS 3RD DEGREE/FTA",
@@ -289,8 +289,8 @@
     },
     {
       "name": "CHEH",
-      "count": 81,
-      "pct": 11.1,
+      "count": 82,
+      "pct": 11.2,
       "label": "Chehalis Police"
     },
     {
@@ -546,12 +546,12 @@
         "count": 20
       }
     ],
-    "currentMedianDaysHeld": 32.5,
+    "currentMedianDaysHeld": 32,
     "currentLongestDaysHeld": 827.9
   },
   "bond": {
     "withBond": 101,
-    "noBond": 35,
+    "noBond": 36,
     "medianBond": 50000,
     "maxBond": 3000000,
     "totalBond": 20075650

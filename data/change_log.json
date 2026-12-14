@@ -1,5 +1,29 @@
 [
   {
+    "id": "335673-20261214095500",
+    "inmateNumber": "335673",
+    "name": "WHITEPLUME, RONAN LEE",
+    "bookedAt": "2026-12-14T09:55:00",
+    "arrestingAgency": "CHEH",
+    "bondTotal": null,
+    "charges": [
+      {
+        "description": "OTHER AGENCY HOLD",
+        "arrestDate": "2026-12-14T09:55:00",
+        "arrestingAgency": "CHEH",
+        "court": null,
+        "billingAgency": null,
+        "bondType": null,
+        "bondAmount": null,
+        "warrantNumber": null
+      }
+    ],
+    "status": "in_custody",
+    "firstSeen": "2026-12-14T14:32:18",
+    "releasedAt": null,
+    "baseline": false
+  },
+  {
     "id": "241945-20261214085000",
     "inmateNumber": "241945",
     "name": "HUDSON, JESSICA MARIE",
