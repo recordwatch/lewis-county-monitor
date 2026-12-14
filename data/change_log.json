@@ -39,9 +39,19 @@
         "arrestingAgency": "CENT",
         "court": "SUP",
         "billingAgency": "LCSC",
+        "bondType": "Released by Court",
+        "bondAmount": null,
+        "warrantNumber": "PINV"
+      },
+      {
+        "description": "ASSAULT 4TH DEGREE/DV",
+        "arrestDate": "2026-12-13T20:22:00",
+        "arrestingAgency": "CENT",
+        "court": "CNM",
+        "billingAgency": "CENT",
         "bondType": "No Bail",
         "bondAmount": null,
-        "warrantNumber": "W"
+        "warrantNumber": "6A0451905"
       }
     ],
     "status": "in_custody",
@@ -309,37 +319,37 @@
         "billingAgency": "LCSC",
         "bondType": "No Bail",
         "bondAmount": null,
-        "warrantNumber": "w"
+        "warrantNumber": "2610065021"
       },
       {
         "description": "DUI",
         "arrestDate": "2026-12-12T06:06:00",
         "arrestingAgency": "CENT",
         "court": "SUP",
-        "billingAgency": null,
-        "bondType": "Referred",
+        "billingAgency": "LCSC",
+        "bondType": "Included",
         "bondAmount": null,
-        "warrantNumber": null
+        "warrantNumber": "2610065032"
       },
       {
         "description": "Protection Order Violation",
         "arrestDate": "2026-12-12T06:06:00",
         "arrestingAgency": "CENT",
         "court": "SUP",
-        "billingAgency": null,
-        "bondType": "Referred",
+        "billingAgency": "LCSC",
+        "bondType": "Included",
         "bondAmount": null,
-        "warrantNumber": null
+        "warrantNumber": "2610065021"
       },
       {
         "description": "POSS of Controlled Substance",
         "arrestDate": "2026-12-12T06:06:00",
         "arrestingAgency": "CENT",
         "court": "SUP",
-        "billingAgency": null,
-        "bondType": "Referred",
+        "billingAgency": "LCSC",
+        "bondType": "Included",
         "bondAmount": null,
-        "warrantNumber": null
+        "warrantNumber": "2610065021"
       },
       {
         "description": "DWLS 3RD DEGREE",
