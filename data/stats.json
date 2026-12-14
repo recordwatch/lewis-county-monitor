@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-14T01:49:22",
+  "generatedAt": "2026-12-14T02:17:15",
   "monitoringSince": "2026-10-10T15:40:09",
   "totals": {
     "bookingsTracked": 728,
@@ -333,14 +333,14 @@
     },
     {
       "name": "LCD",
-      "count": 497,
-      "pct": 34.1,
+      "count": 496,
+      "pct": 34,
       "label": "Lewis County District Court"
     },
     {
       "name": "CNM",
-      "count": 196,
-      "pct": 13.4,
+      "count": 197,
+      "pct": 13.5,
       "label": "Centralia Municipal Court"
     },
     {
