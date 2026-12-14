@@ -1264,12 +1264,12 @@
         "warrantNumber": "1A0725148"
       }
     ],
-    "status": "in_custody",
+    "status": "released",
     "firstSeen": "2026-12-08T21:49:15",
-    "releasedAt": null,
+    "releasedAt": "2026-12-14T05:30:00",
     "baseline": false,
-    "releasedTo": null,
-    "releaseSource": null
+    "releasedTo": "SELF",
+    "releaseSource": "official"
   },
   {
     "id": "396898-20261208105000",
