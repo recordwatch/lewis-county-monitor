@@ -656,12 +656,12 @@
         "warrantNumber": "T00862388"
       }
     ],
-    "status": "in_custody",
+    "status": "released",
     "firstSeen": "2026-12-11T01:32:16",
-    "releasedAt": null,
+    "releasedAt": "2026-12-14T05:30:00",
     "baseline": false,
-    "releasedTo": null,
-    "releaseSource": null
+    "releasedTo": "TCSO JAIL",
+    "releaseSource": "official"
   },
   {
     "id": "381062-20261210164200",
