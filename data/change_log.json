@@ -908,12 +908,12 @@
         "warrantNumber": "20Y000518"
       }
     ],
-    "status": "in_custody",
+    "status": "released",
     "firstSeen": "2026-12-11T00:49:17",
-    "releasedAt": null,
+    "releasedAt": "2026-12-15T05:30:00",
     "baseline": false,
-    "releasedTo": null,
-    "releaseSource": null
+    "releasedTo": "SELF",
+    "releaseSource": "official"
   },
   {
     "id": "325359-20261211170700",
