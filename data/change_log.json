@@ -5,33 +5,35 @@
     "name": "STARKEY, STACIE SIMONE",
     "bookedAt": "2026-12-14T16:09:00",
     "arrestingAgency": "CHEH",
-    "bondTotal": null,
+    "bondTotal": 26000,
     "charges": [
       {
         "description": "OTHER AGENCY HOLD",
         "arrestDate": "2026-12-14T16:09:00",
         "arrestingAgency": "CHEH",
-        "court": null,
-        "billingAgency": null,
-        "bondType": null,
-        "bondAmount": null,
-        "warrantNumber": null
+        "court": "OSC",
+        "billingAgency": "OTAG",
+        "bondType": "Cash or Bond",
+        "bondAmount": 25000,
+        "warrantNumber": "26134114"
       },
       {
         "description": "POSS of Controlled Substance",
         "arrestDate": "2026-12-14T16:09:00",
         "arrestingAgency": "CHEH",
-        "court": null,
-        "billingAgency": null,
-        "bondType": null,
-        "bondAmount": null,
-        "warrantNumber": null
+        "court": "CSM",
+        "billingAgency": "CHEH",
+        "bondType": "Cash or Bond",
+        "bondAmount": 1000,
+        "warrantNumber": "6A0428361"
       }
     ],
     "status": "in_custody",
     "firstSeen": "2026-12-14T21:32:16",
     "releasedAt": null,
-    "baseline": false
+    "baseline": false,
+    "releasedTo": null,
+    "releaseSource": null
   },
   {
     "id": "423751-20261214142500",
@@ -46,8 +48,8 @@
         "arrestDate": "2026-12-14T14:25:00",
         "arrestingAgency": "LCSO",
         "court": "LCD",
-        "billingAgency": null,
-        "bondType": null,
+        "billingAgency": "LC",
+        "bondType": "No Bail",
         "bondAmount": null,
         "warrantNumber": "6A0426025"
       }
@@ -55,7 +57,9 @@
     "status": "in_custody",
     "firstSeen": "2026-12-14T21:32:16",
     "releasedAt": null,
-    "baseline": false
+    "baseline": false,
+    "releasedTo": null,
+    "releaseSource": null
   },
   {
     "id": "373921-20261214122800",

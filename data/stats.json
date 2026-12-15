@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-14T21:32:16",
+  "generatedAt": "2026-12-14T21:49:16",
   "monitoringSince": "2026-10-10T15:40:09",
   "totals": {
     "bookingsTracked": 734,
@@ -328,13 +328,13 @@
     {
       "name": "SUP",
       "count": 543,
-      "pct": 37,
+      "pct": 36.9,
       "label": "Lewis County Superior Court"
     },
     {
       "name": "LCD",
       "count": 499,
-      "pct": 34,
+      "pct": 33.9,
       "label": "Lewis County District Court"
     },
     {
@@ -345,7 +345,7 @@
     },
     {
       "name": "CSM",
-      "count": 92,
+      "count": 93,
       "pct": 6.3,
       "label": "Chehalis Municipal Court"
     },
@@ -375,7 +375,7 @@
     },
     {
       "name": "OSC",
-      "count": 14,
+      "count": 15,
       "pct": 1,
       "label": "OSC"
     },
@@ -457,23 +457,23 @@
   "bondTypes": [
     {
       "name": "Cash or Bond",
-      "count": 425,
-      "pct": 28.8
+      "count": 427,
+      "pct": 28.9
     },
     {
       "name": "Included",
       "count": 265,
-      "pct": 18
+      "pct": 17.9
     },
     {
       "name": "Serving Time",
       "count": 228,
-      "pct": 15.5
+      "pct": 15.4
     },
     {
       "name": "No Bail",
-      "count": 198,
-      "pct": 13.4
+      "count": 199,
+      "pct": 13.5
     },
     {
       "name": "Released by Court",
@@ -550,11 +550,11 @@
     "currentLongestDaysHeld": 828.2
   },
   "bond": {
-    "withBond": 104,
-    "noBond": 35,
+    "withBond": 105,
+    "noBond": 34,
     "medianBond": 50000,
     "maxBond": 3000000,
-    "totalBond": 21116250
+    "totalBond": 21142250
   },
   "chargesPerBooking": 2
 }
