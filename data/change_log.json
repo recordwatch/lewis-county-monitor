@@ -145,7 +145,7 @@
     "name": "GOOTGELD, JUSTIN ELI",
     "bookedAt": "2026-12-13T12:25:00",
     "arrestingAgency": "LCSO",
-    "bondTotal": null,
+    "bondTotal": 1000000,
     "charges": [
       {
         "description": "Protection Order Violation Assault",
@@ -153,8 +153,8 @@
         "arrestingAgency": "LCSO",
         "court": "SUP",
         "billingAgency": "LCSC",
-        "bondType": "No Bail",
-        "bondAmount": null,
+        "bondType": "Cash or Bond",
+        "bondAmount": 1000000,
         "warrantNumber": "2610064821"
       },
       {
