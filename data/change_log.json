@@ -1,5 +1,49 @@
 [
   {
+    "id": "373921-20261214122800",
+    "inmateNumber": "373921",
+    "name": "GEBHARDT, ETHAN ELLIS",
+    "bookedAt": "2026-12-14T12:28:00",
+    "arrestingAgency": "LCSO",
+    "bondTotal": null,
+    "charges": [
+      {
+        "description": "ASSAULT 2ND DV",
+        "arrestDate": "2026-12-14T12:28:00",
+        "arrestingAgency": "LCSO",
+        "court": null,
+        "billingAgency": null,
+        "bondType": null,
+        "bondAmount": null,
+        "warrantNumber": null
+      },
+      {
+        "description": "OBSTRUCTING A LAW ENFORCE OFCR",
+        "arrestDate": "2026-12-14T12:28:00",
+        "arrestingAgency": "LCSO",
+        "court": null,
+        "billingAgency": null,
+        "bondType": null,
+        "bondAmount": null,
+        "warrantNumber": null
+      },
+      {
+        "description": "POSS of Controlled Substance",
+        "arrestDate": "2026-12-14T12:28:00",
+        "arrestingAgency": "LCSO",
+        "court": null,
+        "billingAgency": null,
+        "bondType": null,
+        "bondAmount": null,
+        "warrantNumber": null
+      }
+    ],
+    "status": "in_custody",
+    "firstSeen": "2026-12-14T19:49:16",
+    "releasedAt": null,
+    "baseline": false
+  },
+  {
     "id": "335673-20261214095500",
     "inmateNumber": "335673",
     "name": "WHITEPLUME, RONAN LEE",
