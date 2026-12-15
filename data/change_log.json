@@ -1,5 +1,29 @@
 [
   {
+    "id": "227398-20261215115800",
+    "inmateNumber": "227398",
+    "name": "COTHREN, JASON ERIC",
+    "bookedAt": "2026-12-15T11:58:00",
+    "arrestingAgency": "CENT",
+    "bondTotal": null,
+    "charges": [
+      {
+        "description": "OTHER AGENCY HOLD",
+        "arrestDate": "2026-12-15T11:58:00",
+        "arrestingAgency": "CENT",
+        "court": "DOC",
+        "billingAgency": "SCON",
+        "bondType": "No Bail",
+        "bondAmount": null,
+        "warrantNumber": "781779 121526"
+      }
+    ],
+    "status": "in_custody",
+    "firstSeen": "2026-12-15T14:17:15",
+    "releasedAt": null,
+    "baseline": false
+  },
+  {
     "id": "325129-20261215092000",
     "inmateNumber": "325129",
     "name": "DUNIVIN, ZACHERIAH SHAWN",
@@ -41,7 +65,7 @@
     "name": "FETTERS, SETH AUSTIN",
     "bookedAt": "2026-12-14T22:32:00",
     "arrestingAgency": "LCSO",
-    "bondTotal": 3500,
+    "bondTotal": 2500,
     "charges": [
       {
         "description": "OTHER AGENCY HOLD",
@@ -60,7 +84,7 @@
         "court": "LCD",
         "billingAgency": "LC",
         "bondType": "Cash or Bond",
-        "bondAmount": 1000,
+        "bondAmount": 2500,
         "warrantNumber": "6A0446219"
       },
       {
@@ -69,8 +93,8 @@
         "arrestingAgency": "LCSO",
         "court": "LCD",
         "billingAgency": "LC",
-        "bondType": "Cash or Bond",
-        "bondAmount": 1000,
+        "bondType": "Included",
+        "bondAmount": null,
         "warrantNumber": "6A0446219"
       },
       {
@@ -79,8 +103,8 @@
         "arrestingAgency": "LCSO",
         "court": "LCD",
         "billingAgency": "LC",
-        "bondType": "Cash or Bond",
-        "bondAmount": 500,
+        "bondType": "Included",
+        "bondAmount": null,
         "warrantNumber": "6A0446219"
       },
       {
@@ -89,8 +113,8 @@
         "arrestingAgency": "LCSO",
         "court": "LCD",
         "billingAgency": "LC",
-        "bondType": "Cash or Bond",
-        "bondAmount": 1000,
+        "bondType": "Included",
+        "bondAmount": null,
         "warrantNumber": "6A0446219"
       },
       {
@@ -251,7 +275,7 @@
     "name": "KENNER, GRACE ELIZABETH",
     "bookedAt": "2026-12-14T11:28:00",
     "arrestingAgency": "LCSO",
-    "bondTotal": 1600,
+    "bondTotal": 1000,
     "charges": [
       {
         "description": "DWLS 3RD DEGREE/FTA",
@@ -260,7 +284,7 @@
         "court": "LCD",
         "billingAgency": "WSP",
         "bondType": "Cash or Bond",
-        "bondAmount": 1600,
+        "bondAmount": 1000,
         "warrantNumber": "T00815378"
       }
     ],
