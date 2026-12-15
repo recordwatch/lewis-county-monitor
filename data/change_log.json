@@ -156,12 +156,12 @@
         "warrantNumber": "5Z0738388"
       }
     ],
-    "status": "in_custody",
+    "status": "released",
     "firstSeen": "2026-12-14T23:49:16",
-    "releasedAt": null,
+    "releasedAt": "2026-12-15T15:00:00",
     "baseline": false,
-    "releasedTo": null,
-    "releaseSource": null
+    "releasedTo": "SELF",
+    "releaseSource": "official"
   },
   {
     "id": "385008-20261214160900",
@@ -218,12 +218,12 @@
         "warrantNumber": "6A0426025"
       }
     ],
-    "status": "in_custody",
+    "status": "released",
     "firstSeen": "2026-12-14T21:32:16",
-    "releasedAt": null,
+    "releasedAt": "2026-12-15T15:00:00",
     "baseline": false,
-    "releasedTo": null,
-    "releaseSource": null
+    "releasedTo": "SELF",
+    "releaseSource": "official"
   },
   {
     "id": "373921-20261214122800",
