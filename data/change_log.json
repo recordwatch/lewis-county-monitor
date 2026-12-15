@@ -2491,8 +2491,8 @@
         "arrestingAgency": "CENT",
         "court": "CNM",
         "billingAgency": "CENT",
-        "bondType": "Cash or Bond",
-        "bondAmount": 5000,
+        "bondType": "Serving Time",
+        "bondAmount": null,
         "warrantNumber": "6A0446685"
       },
       {
@@ -2501,7 +2501,7 @@
         "arrestingAgency": "CENT",
         "court": "CNM",
         "billingAgency": "CENT",
-        "bondType": "Included",
+        "bondType": "Serving Time",
         "bondAmount": null,
         "warrantNumber": "6a0446685"
       }
