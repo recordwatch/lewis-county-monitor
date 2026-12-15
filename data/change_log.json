@@ -215,27 +215,27 @@
         "billingAgency": "LCSC",
         "bondType": "No Bail",
         "bondAmount": null,
-        "warrantNumber": "W"
+        "warrantNumber": "2610065121"
       },
       {
         "description": "OBSTRUCTING A LAW ENFORCE OFCR",
         "arrestDate": "2026-12-14T12:28:00",
         "arrestingAgency": "LCSO",
-        "court": null,
-        "billingAgency": null,
-        "bondType": null,
+        "court": "SUP",
+        "billingAgency": "LCSC",
+        "bondType": "Included",
         "bondAmount": null,
-        "warrantNumber": null
+        "warrantNumber": "2610065121"
       },
       {
         "description": "POSS of Controlled Substance",
         "arrestDate": "2026-12-14T12:28:00",
         "arrestingAgency": "LCSO",
-        "court": null,
-        "billingAgency": null,
-        "bondType": null,
+        "court": "SUP",
+        "billingAgency": "LCSC",
+        "bondType": "Included",
         "bondAmount": null,
-        "warrantNumber": null
+        "warrantNumber": "2610065121"
       }
     ],
     "status": "in_custody",
@@ -20595,7 +20595,7 @@
     "name": "ANDERSON, JASON LEON",
     "bookedAt": "2026-10-08T12:40:00",
     "arrestingAgency": "LCSO",
-    "bondTotal": 502500,
+    "bondTotal": 2500,
     "charges": [
       {
         "description": "ASLT 4TH/FTA",
@@ -20623,8 +20623,8 @@
         "arrestingAgency": "LCSO",
         "court": "SUP",
         "billingAgency": "LCSC",
-        "bondType": "Cash or Bond",
-        "bondAmount": 500000,
+        "bondType": "No Bail",
+        "bondAmount": null,
         "warrantNumber": "2610054021"
       },
       {
