@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-14T19:49:16",
+  "generatedAt": "2026-12-14T20:17:17",
   "monitoringSince": "2026-10-10T15:40:09",
   "totals": {
-    "bookingsTracked": 731,
-    "bookingsObserved": 582,
+    "bookingsTracked": 732,
+    "bookingsObserved": 583,
     "releasesObserved": 594,
-    "inCustody": 137,
-    "uniquePeople": 669
+    "inCustody": 138,
+    "uniquePeople": 670
   },
   "bookingsByDay": [
     {
@@ -156,7 +156,7 @@
     },
     {
       "date": "2026-12-14",
-      "booked": 3,
+      "booked": 4,
       "released": 9
     }
   ],
@@ -177,12 +177,12 @@
       "pct": 4.9
     },
     {
-      "name": "POSS of Controlled Substance",
-      "count": 62,
+      "name": "DWLS 3RD DEGREE/FTA",
+      "count": 63,
       "pct": 4.2
     },
     {
-      "name": "DWLS 3RD DEGREE/FTA",
+      "name": "POSS of Controlled Substance",
       "count": 62,
       "pct": 4.2
     },
@@ -265,14 +265,14 @@
   "topAgencies": [
     {
       "name": "LCSO",
-      "count": 178,
-      "pct": 24.4,
+      "count": 179,
+      "pct": 24.5,
       "label": "Lewis County Sheriff's Office"
     },
     {
       "name": "JAIL",
       "count": 164,
-      "pct": 22.5,
+      "pct": 22.4,
       "label": "Lewis County Jail"
     },
     {
@@ -327,13 +327,13 @@
   "courts": [
     {
       "name": "SUP",
-      "count": 542,
+      "count": 543,
       "pct": 37,
       "label": "Lewis County Superior Court"
     },
     {
       "name": "LCD",
-      "count": 497,
+      "count": 498,
       "pct": 33.9,
       "label": "Lewis County District Court"
     },
@@ -457,13 +457,13 @@
   "bondTypes": [
     {
       "name": "Cash or Bond",
-      "count": 425,
+      "count": 426,
       "pct": 28.9
     },
     {
       "name": "Included",
       "count": 266,
-      "pct": 18.1
+      "pct": 18
     },
     {
       "name": "Serving Time",
@@ -472,8 +472,8 @@
     },
     {
       "name": "No Bail",
-      "count": 198,
-      "pct": 13.4
+      "count": 199,
+      "pct": 13.5
     },
     {
       "name": "Released by Court",
@@ -546,15 +546,15 @@
         "count": 20
       }
     ],
-    "currentMedianDaysHeld": 32.2,
-    "currentLongestDaysHeld": 828.1
+    "currentMedianDaysHeld": 31.5,
+    "currentLongestDaysHeld": 828.2
   },
   "bond": {
-    "withBond": 104,
+    "withBond": 105,
     "noBond": 33,
     "medianBond": 50000,
     "maxBond": 3000000,
-    "totalBond": 21124650
+    "totalBond": 21126250
   },
   "chargesPerBooking": 2
 }
