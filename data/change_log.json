@@ -486,12 +486,12 @@
         "warrantNumber": "T01010386"
       }
     ],
-    "status": "in_custody",
+    "status": "released",
     "firstSeen": "2026-12-12T00:17:17",
-    "releasedAt": null,
+    "releasedAt": "2026-12-14T19:30:00",
     "baseline": false,
-    "releasedTo": null,
-    "releaseSource": null
+    "releasedTo": "SELF",
+    "releaseSource": "official"
   },
   {
     "id": "11399-20261211143000",
