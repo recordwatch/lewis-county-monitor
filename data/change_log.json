@@ -335,7 +335,7 @@
     "name": "PAZ GAMEZ, DIDIER JOSE",
     "bookedAt": "2026-12-12T06:06:00",
     "arrestingAgency": "CENT",
-    "bondTotal": null,
+    "bondTotal": 100000,
     "charges": [
       {
         "description": "ATTEMPT TO ELUDE;7/27/03 OR LATER",
@@ -343,8 +343,8 @@
         "arrestingAgency": "CENT",
         "court": "SUP",
         "billingAgency": "LCSC",
-        "bondType": "No Bail",
-        "bondAmount": null,
+        "bondType": "Cash or Bond",
+        "bondAmount": 100000,
         "warrantNumber": "2610065021"
       },
       {
