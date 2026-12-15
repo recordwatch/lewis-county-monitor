@@ -1,5 +1,103 @@
 [
   {
+    "id": "289430-20261214223200",
+    "inmateNumber": "289430",
+    "name": "FETTERS, SETH AUSTIN",
+    "bookedAt": "2026-12-14T22:32:00",
+    "arrestingAgency": "LCSO",
+    "bondTotal": null,
+    "charges": [
+      {
+        "description": "OTHER AGENCY HOLD",
+        "arrestDate": "2026-12-14T22:32:00",
+        "arrestingAgency": "LCSO",
+        "court": "DOC",
+        "billingAgency": "OTAG",
+        "bondType": "No Bail",
+        "bondAmount": null,
+        "warrantNumber": "396385 12/14/2026"
+      },
+      {
+        "description": "POSS of Controlled Substance",
+        "arrestDate": "2026-12-14T22:32:00",
+        "arrestingAgency": "LCSO",
+        "court": null,
+        "billingAgency": null,
+        "bondType": null,
+        "bondAmount": null,
+        "warrantNumber": null
+      },
+      {
+        "description": "OBSTRUCTING A LAW ENFORCE OFCR",
+        "arrestDate": "2026-12-14T22:32:00",
+        "arrestingAgency": "LCSO",
+        "court": null,
+        "billingAgency": null,
+        "bondType": null,
+        "bondAmount": null,
+        "warrantNumber": null
+      },
+      {
+        "description": "RESISTING ARREST",
+        "arrestDate": "2026-12-14T22:32:00",
+        "arrestingAgency": "LCSO",
+        "court": null,
+        "billingAgency": null,
+        "bondType": null,
+        "bondAmount": null,
+        "warrantNumber": null
+      },
+      {
+        "description": "Protection Order Violation",
+        "arrestDate": "2026-12-14T22:32:00",
+        "arrestingAgency": "LCSO",
+        "court": null,
+        "billingAgency": null,
+        "bondType": null,
+        "bondAmount": null,
+        "warrantNumber": null
+      },
+      {
+        "description": "ESC COMMUNITY CUSTODY",
+        "arrestDate": "2026-12-14T22:32:00",
+        "arrestingAgency": "LCSO",
+        "court": null,
+        "billingAgency": null,
+        "bondType": null,
+        "bondAmount": null,
+        "warrantNumber": null
+      }
+    ],
+    "status": "in_custody",
+    "firstSeen": "2026-12-14T23:49:16",
+    "releasedAt": null,
+    "baseline": false
+  },
+  {
+    "id": "48092-20261214214300",
+    "inmateNumber": "48092",
+    "name": "KINNEY-SPEARS, TYLER MATTHEW",
+    "bookedAt": "2026-12-14T21:43:00",
+    "arrestingAgency": "JAIL",
+    "bondTotal": 2600,
+    "charges": [
+      {
+        "description": "DWLS 3RD DEGREE/FTA",
+        "arrestDate": "2026-12-14T21:43:00",
+        "arrestingAgency": "JAIL",
+        "court": "LCD",
+        "billingAgency": "WSP",
+        "bondType": "Cash or Bond",
+        "bondAmount": 2600,
+        "warrantNumber": "5Z0738388"
+      }
+    ],
+    "status": "in_custody",
+    "firstSeen": "2026-12-14T23:49:16",
+    "releasedAt": null,
+    "baseline": false
+  },
+  {
     "id": "385008-20261214160900",
     "inmateNumber": "385008",
     "name": "STARKEY, STACIE SIMONE",
