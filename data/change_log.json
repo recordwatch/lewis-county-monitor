@@ -15,7 +15,7 @@
         "billingAgency": "SCON",
         "bondType": "No Bail",
         "bondAmount": null,
-        "warrantNumber": "396385 12/14/2026"
+        "warrantNumber": "396385 121426"
       },
       {
         "description": "POSS of Controlled Substance",
@@ -1369,7 +1369,7 @@
     "name": "O'KEEFE, ROXANNE BRITTANY",
     "bookedAt": "2026-12-09T10:15:00",
     "arrestingAgency": "JAIL",
-    "bondTotal": 10100,
+    "bondTotal": 5000,
     "charges": [
       {
         "description": "DUI/FTA",
@@ -1380,6 +1380,16 @@
         "bondType": "Serving Time",
         "bondAmount": null,
         "warrantNumber": "23Y000008"
+      },
+      {
+        "description": "OTHER AGENCY HOLD",
+        "arrestDate": "2026-12-09T10:15:00",
+        "arrestingAgency": "JAIL",
+        "court": "OSC",
+        "billingAgency": "OTAG",
+        "bondType": "Cash or Bond",
+        "bondAmount": 5000,
+        "warrantNumber": "261045239SEA"
       }
     ],
     "status": "in_custody",

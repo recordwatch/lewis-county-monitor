@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-15T08:49:20",
+  "generatedAt": "2026-12-15T09:17:19",
   "monitoringSince": "2026-10-10T15:40:09",
   "totals": {
     "bookingsTracked": 736,
@@ -173,8 +173,8 @@
     },
     {
       "name": "OTHER AGENCY HOLD",
-      "count": 75,
-      "pct": 5
+      "count": 76,
+      "pct": 5.1
     },
     {
       "name": "POSS of Controlled Substance",
@@ -375,8 +375,8 @@
     },
     {
       "name": "OSC",
-      "count": 15,
-      "pct": 1,
+      "count": 16,
+      "pct": 1.1,
       "label": "OSC"
     },
     {
@@ -457,13 +457,13 @@
   "bondTypes": [
     {
       "name": "Cash or Bond",
-      "count": 432,
-      "pct": 29.1
+      "count": 433,
+      "pct": 29.2
     },
     {
       "name": "Included",
       "count": 265,
-      "pct": 17.9
+      "pct": 17.8
     },
     {
       "name": "Serving Time",
@@ -554,7 +554,7 @@
     "noBond": 33,
     "medianBond": 50000,
     "maxBond": 3000000,
-    "totalBond": 21123350
+    "totalBond": 21118250
   },
   "chargesPerBooking": 2
 }
