@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-14T23:49:16",
+  "generatedAt": "2026-12-15T00:17:16",
   "monitoringSince": "2026-10-10T15:40:09",
   "totals": {
     "bookingsTracked": 736,
@@ -9,11 +9,6 @@
     "uniquePeople": 672
   },
   "bookingsByDay": [
-    {
-      "date": "2026-11-15",
-      "booked": 6,
-      "released": 3
-    },
     {
       "date": "2026-11-16",
       "booked": 3,
@@ -158,6 +153,11 @@
       "date": "2026-12-14",
       "booked": 8,
       "released": 10
+    },
+    {
+      "date": "2026-12-15",
+      "booked": 0,
+      "released": 0
     }
   ],
   "topCharges": [
@@ -328,19 +328,19 @@
     {
       "name": "SUP",
       "count": 543,
-      "pct": 36.9,
+      "pct": 36.8,
       "label": "Lewis County Superior Court"
     },
     {
       "name": "LCD",
-      "count": 500,
-      "pct": 34,
+      "count": 504,
+      "pct": 34.1,
       "label": "Lewis County District Court"
     },
     {
       "name": "CNM",
       "count": 198,
-      "pct": 13.5,
+      "pct": 13.4,
       "label": "Centralia Municipal Court"
     },
     {
@@ -352,7 +352,7 @@
     {
       "name": "WLM",
       "count": 42,
-      "pct": 2.9,
+      "pct": 2.8,
       "label": "Winlock Municipal Court"
     },
     {
@@ -457,8 +457,8 @@
   "bondTypes": [
     {
       "name": "Cash or Bond",
-      "count": 428,
-      "pct": 28.9
+      "count": 432,
+      "pct": 29.1
     },
     {
       "name": "Included",
@@ -550,11 +550,11 @@
     "currentLongestDaysHeld": 828.3
   },
   "bond": {
-    "withBond": 106,
-    "noBond": 35,
+    "withBond": 107,
+    "noBond": 34,
     "medianBond": 50000,
     "maxBond": 3000000,
-    "totalBond": 21144850
+    "totalBond": 21148350
   },
   "chargesPerBooking": 2
 }

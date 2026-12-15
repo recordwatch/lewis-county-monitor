@@ -5,7 +5,7 @@
     "name": "FETTERS, SETH AUSTIN",
     "bookedAt": "2026-12-14T22:32:00",
     "arrestingAgency": "LCSO",
-    "bondTotal": null,
+    "bondTotal": 3500,
     "charges": [
       {
         "description": "OTHER AGENCY HOLD",
@@ -21,41 +21,41 @@
         "description": "POSS of Controlled Substance",
         "arrestDate": "2026-12-14T22:32:00",
         "arrestingAgency": "LCSO",
-        "court": null,
-        "billingAgency": null,
-        "bondType": null,
-        "bondAmount": null,
-        "warrantNumber": null
+        "court": "LCD",
+        "billingAgency": "LC",
+        "bondType": "Cash or Bond",
+        "bondAmount": 1000,
+        "warrantNumber": "6A0446219"
       },
       {
         "description": "OBSTRUCTING A LAW ENFORCE OFCR",
         "arrestDate": "2026-12-14T22:32:00",
         "arrestingAgency": "LCSO",
-        "court": null,
-        "billingAgency": null,
-        "bondType": null,
-        "bondAmount": null,
-        "warrantNumber": null
+        "court": "LCD",
+        "billingAgency": "LC",
+        "bondType": "Cash or Bond",
+        "bondAmount": 1000,
+        "warrantNumber": "6A0446219"
       },
       {
         "description": "RESISTING ARREST",
         "arrestDate": "2026-12-14T22:32:00",
         "arrestingAgency": "LCSO",
-        "court": null,
-        "billingAgency": null,
-        "bondType": null,
-        "bondAmount": null,
-        "warrantNumber": null
+        "court": "LCD",
+        "billingAgency": "LC",
+        "bondType": "Cash or Bond",
+        "bondAmount": 500,
+        "warrantNumber": "6A0446219"
       },
       {
         "description": "Protection Order Violation",
         "arrestDate": "2026-12-14T22:32:00",
         "arrestingAgency": "LCSO",
-        "court": null,
-        "billingAgency": null,
-        "bondType": null,
-        "bondAmount": null,
-        "warrantNumber": null
+        "court": "LCD",
+        "billingAgency": "LC",
+        "bondType": "Cash or Bond",
+        "bondAmount": 1000,
+        "warrantNumber": "6A0446219"
       },
       {
         "description": "ESC COMMUNITY CUSTODY",
@@ -71,7 +71,9 @@
     "status": "in_custody",
     "firstSeen": "2026-12-14T23:49:16",
     "releasedAt": null,
-    "baseline": false
+    "baseline": false,
+    "releasedTo": null,
+    "releaseSource": null
   },
   {
     "id": "48092-20261214214300",
@@ -95,7 +97,9 @@
     "status": "in_custody",
     "firstSeen": "2026-12-14T23:49:16",
     "releasedAt": null,
-    "baseline": false
+    "baseline": false,
+    "releasedTo": null,
+    "releaseSource": null
   },
   {
     "id": "385008-20261214160900",
