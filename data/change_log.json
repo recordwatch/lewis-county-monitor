@@ -263,7 +263,7 @@
     "name": "SORENSEN, RYKER THOMAS",
     "bookedAt": "2026-12-12T08:38:00",
     "arrestingAgency": "WASH",
-    "bondTotal": null,
+    "bondTotal": 100000,
     "charges": [
       {
         "description": "HIT AND RUN/INJ",
@@ -271,8 +271,8 @@
         "arrestingAgency": "WASH",
         "court": "SUP",
         "billingAgency": "LCSC",
-        "bondType": "No Bail",
-        "bondAmount": null,
+        "bondType": "Cash or Bond",
+        "bondAmount": 100000,
         "warrantNumber": "2610064921"
       },
       {
@@ -427,7 +427,7 @@
     "name": "FAJARDO CARDENAS, ELEAZAR JOSUE",
     "bookedAt": "2026-12-11T16:42:00",
     "arrestingAgency": "WASH",
-    "bondTotal": null,
+    "bondTotal": 50000,
     "charges": [
       {
         "description": "CRIMINAL IMPERSONATE 1",
@@ -435,8 +435,8 @@
         "arrestingAgency": "WASH",
         "court": "SUP",
         "billingAgency": "LCSC",
-        "bondType": "No Bail",
-        "bondAmount": null,
+        "bondType": "Cash or Bond",
+        "bondAmount": 50000,
         "warrantNumber": "2610064721"
       },
       {
