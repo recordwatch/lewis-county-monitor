@@ -1758,12 +1758,12 @@
         "warrantNumber": "2610045321"
       }
     ],
-    "status": "in_custody",
+    "status": "released",
     "firstSeen": "2026-12-07T22:17:16",
-    "releasedAt": null,
+    "releasedAt": "2026-12-15T09:00:00",
     "baseline": false,
-    "releasedTo": null,
-    "releaseSource": null
+    "releasedTo": "DRUG COURT",
+    "releaseSource": "official"
   },
   {
     "id": "310261-20261207164400",
