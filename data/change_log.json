@@ -231,7 +231,7 @@
     "name": "GEBHARDT, ETHAN ELLIS",
     "bookedAt": "2026-12-14T12:28:00",
     "arrestingAgency": "LCSO",
-    "bondTotal": null,
+    "bondTotal": 100000,
     "charges": [
       {
         "description": "ASSAULT 2ND DV",
@@ -239,8 +239,8 @@
         "arrestingAgency": "LCSO",
         "court": "SUP",
         "billingAgency": "LCSC",
-        "bondType": "No Bail",
-        "bondAmount": null,
+        "bondType": "Cash or Bond",
+        "bondAmount": 100000,
         "warrantNumber": "2610065121"
       },
       {
