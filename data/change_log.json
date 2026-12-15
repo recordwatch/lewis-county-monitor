@@ -1517,8 +1517,8 @@
         "arrestingAgency": "JAIL",
         "court": "SUP",
         "billingAgency": "LCSC",
-        "bondType": "Cash or Bond",
-        "bondAmount": 25000,
+        "bondType": "No Bail",
+        "bondAmount": null,
         "warrantNumber": "2610045321"
       }
     ],
@@ -8564,7 +8564,7 @@
         "arrestDate": "2026-11-12T14:00:00",
         "arrestingAgency": "LCSO",
         "court": "SUP",
-        "billingAgency": "DRC",
+        "billingAgency": "LCSC",
         "bondType": "Released by Court",
         "bondAmount": null,
         "warrantNumber": "2610052521"
