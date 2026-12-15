@@ -22307,7 +22307,7 @@
     "name": "SMATHERS, JEREMY DALE",
     "bookedAt": "2026-09-23T14:30:00",
     "arrestingAgency": "LCSO",
-    "bondTotal": 450000,
+    "bondTotal": 250000,
     "charges": [
       {
         "description": "ASSAULT 2(Deadly weapon)",
@@ -22385,8 +22385,8 @@
         "arrestingAgency": "LCSO",
         "court": "LCD",
         "billingAgency": "LC",
-        "bondType": "Cash or Bond",
-        "bondAmount": 50000,
+        "bondType": "Released by Court",
+        "bondAmount": null,
         "warrantNumber": "6A0374372"
       },
       {
@@ -22395,7 +22395,7 @@
         "arrestingAgency": "LCSO",
         "court": "LCD",
         "billingAgency": "LC",
-        "bondType": "Included",
+        "bondType": "Released by Court",
         "bondAmount": null,
         "warrantNumber": "6A0374372"
       },
@@ -22405,8 +22405,8 @@
         "arrestingAgency": "LCSO",
         "court": "LCD",
         "billingAgency": "LC",
-        "bondType": "Cash or Bond",
-        "bondAmount": 50000,
+        "bondType": "Released by Court",
+        "bondAmount": null,
         "warrantNumber": "6A0398306"
       },
       {
@@ -22415,7 +22415,7 @@
         "arrestingAgency": "LCSO",
         "court": "LCD",
         "billingAgency": "LC",
-        "bondType": "Included",
+        "bondType": "Released by Court",
         "bondAmount": null,
         "warrantNumber": "6A0398306"
       },
@@ -22425,8 +22425,8 @@
         "arrestingAgency": "LCSO",
         "court": "LCD",
         "billingAgency": "LC",
-        "bondType": "Cash or Bond",
-        "bondAmount": 50000,
+        "bondType": "Released by Court",
+        "bondAmount": null,
         "warrantNumber": "6A0398307"
       },
       {
@@ -22435,8 +22435,8 @@
         "arrestingAgency": "LCSO",
         "court": "LCD",
         "billingAgency": "LC",
-        "bondType": "Cash or Bond",
-        "bondAmount": 50000,
+        "bondType": "Released by Court",
+        "bondAmount": null,
         "warrantNumber": "6A0398309"
       },
       {
@@ -22445,7 +22445,7 @@
         "arrestingAgency": "LCSO",
         "court": "LCD",
         "billingAgency": "LC",
-        "bondType": "Included",
+        "bondType": "Released by Court",
         "bondAmount": null,
         "warrantNumber": "6A0398309"
       },
