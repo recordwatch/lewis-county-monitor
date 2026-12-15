@@ -13,19 +13,19 @@
         "arrestingAgency": "JAIL",
         "court": "LCD",
         "billingAgency": "LC",
-        "bondType": "Cash or Bond",
-        "bondAmount": 2500,
+        "bondType": "No Bail",
+        "bondAmount": null,
         "warrantNumber": "T00149556"
       },
       {
-        "description": "DWLS 3RD DEGREE",
+        "description": "POSS of Controlled Substance",
         "arrestDate": "2026-12-15T09:20:00",
         "arrestingAgency": "JAIL",
         "court": "LCD",
         "billingAgency": "LC",
-        "bondType": "Cash or Bond",
-        "bondAmount": 2500,
-        "warrantNumber": "T00149555"
+        "bondType": "No Bail",
+        "bondAmount": null,
+        "warrantNumber": "6A0364610"
       }
     ],
     "status": "in_custody",
@@ -797,7 +797,7 @@
     "name": "RUSSELL, MONICA LOUISE",
     "bookedAt": "2026-12-11T13:00:00",
     "arrestingAgency": "CENT",
-    "bondTotal": 2000,
+    "bondTotal": 10000,
     "charges": [
       {
         "description": "Antiharassment Protection Order Viol",
@@ -806,7 +806,7 @@
         "court": "CNM",
         "billingAgency": "CENT",
         "bondType": "Appearance Bond",
-        "bondAmount": 2000,
+        "bondAmount": 10000,
         "warrantNumber": "6A0373448"
       }
     ],
@@ -1387,8 +1387,8 @@
         "arrestingAgency": "JAIL",
         "court": "CNM",
         "billingAgency": "CENT",
-        "bondType": "Appearance Bond",
-        "bondAmount": 8000,
+        "bondType": "Serving Time",
+        "bondAmount": null,
         "warrantNumber": "4A0164825"
       }
     ],

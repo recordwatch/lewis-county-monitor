@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-15T10:49:17",
+  "generatedAt": "2026-12-15T11:17:21",
   "monitoringSince": "2026-10-10T15:40:09",
   "totals": {
     "bookingsTracked": 737,
@@ -168,8 +168,8 @@
     },
     {
       "name": "DWLS 3RD DEGREE",
-      "count": 86,
-      "pct": 5.7
+      "count": 85,
+      "pct": 5.6
     },
     {
       "name": "OTHER AGENCY HOLD",
@@ -178,8 +178,8 @@
     },
     {
       "name": "POSS of Controlled Substance",
-      "count": 65,
-      "pct": 4.3
+      "count": 66,
+      "pct": 4.4
     },
     {
       "name": "DWLS 3RD DEGREE/FTA",
@@ -457,8 +457,8 @@
   "bondTypes": [
     {
       "name": "Cash or Bond",
-      "count": 434,
-      "pct": 29.2
+      "count": 432,
+      "pct": 29.1
     },
     {
       "name": "Included",
@@ -467,13 +467,13 @@
     },
     {
       "name": "Serving Time",
-      "count": 228,
-      "pct": 15.3
+      "count": 229,
+      "pct": 15.4
     },
     {
       "name": "No Bail",
-      "count": 200,
-      "pct": 13.4
+      "count": 202,
+      "pct": 13.6
     },
     {
       "name": "Released by Court",
@@ -482,8 +482,8 @@
     },
     {
       "name": "Appearance Bond",
-      "count": 55,
-      "pct": 3.7
+      "count": 54,
+      "pct": 3.6
     },
     {
       "name": "Transferred to Prison",
@@ -554,7 +554,7 @@
     "noBond": 32,
     "medianBond": 50000,
     "maxBond": 3000000,
-    "totalBond": 21110250
+    "totalBond": 21118250
   },
   "chargesPerBooking": 2
 }
