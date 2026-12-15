@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-14T16:17:16",
+  "generatedAt": "2026-12-14T16:32:16",
   "monitoringSince": "2026-10-10T15:40:09",
   "totals": {
     "bookingsTracked": 730,
@@ -168,8 +168,8 @@
     },
     {
       "name": "DWLS 3RD DEGREE",
-      "count": 84,
-      "pct": 5.6
+      "count": 85,
+      "pct": 5.7
     },
     {
       "name": "OTHER AGENCY HOLD",
@@ -333,7 +333,7 @@
     },
     {
       "name": "LCD",
-      "count": 496,
+      "count": 497,
       "pct": 33.9,
       "label": "Lewis County District Court"
     },
@@ -458,7 +458,7 @@
     {
       "name": "Cash or Bond",
       "count": 422,
-      "pct": 28.7
+      "pct": 28.6
     },
     {
       "name": "Included",
@@ -467,13 +467,13 @@
     },
     {
       "name": "Serving Time",
-      "count": 227,
-      "pct": 15.4
+      "count": 228,
+      "pct": 15.5
     },
     {
       "name": "No Bail",
       "count": 201,
-      "pct": 13.7
+      "pct": 13.6
     },
     {
       "name": "Released by Court",
