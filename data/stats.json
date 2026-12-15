@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-14T21:17:14",
+  "generatedAt": "2026-12-14T21:32:16",
   "monitoringSince": "2026-10-10T15:40:09",
   "totals": {
-    "bookingsTracked": 732,
-    "bookingsObserved": 583,
+    "bookingsTracked": 734,
+    "bookingsObserved": 585,
     "releasesObserved": 595,
-    "inCustody": 137,
-    "uniquePeople": 670
+    "inCustody": 139,
+    "uniquePeople": 671
   },
   "bookingsByDay": [
     {
@@ -156,7 +156,7 @@
     },
     {
       "date": "2026-12-14",
-      "booked": 4,
+      "booked": 6,
       "released": 10
     }
   ],
@@ -173,17 +173,17 @@
     },
     {
       "name": "OTHER AGENCY HOLD",
-      "count": 73,
+      "count": 74,
       "pct": 4.9
     },
     {
-      "name": "DWLS 3RD DEGREE/FTA",
+      "name": "POSS of Controlled Substance",
       "count": 63,
       "pct": 4.2
     },
     {
-      "name": "POSS of Controlled Substance",
-      "count": 62,
+      "name": "DWLS 3RD DEGREE/FTA",
+      "count": 63,
       "pct": 4.2
     },
     {
@@ -208,8 +208,8 @@
     },
     {
       "name": "Protection Order Violation",
-      "count": 30,
-      "pct": 2
+      "count": 31,
+      "pct": 2.1
     },
     {
       "name": "ASSAULT 4TH DV",
@@ -265,8 +265,8 @@
   "topAgencies": [
     {
       "name": "LCSO",
-      "count": 179,
-      "pct": 24.5,
+      "count": 180,
+      "pct": 24.6,
       "label": "Lewis County Sheriff's Office"
     },
     {
@@ -278,19 +278,19 @@
     {
       "name": "CENT",
       "count": 163,
-      "pct": 22.3,
+      "pct": 22.2,
       "label": "Centralia Police"
     },
     {
       "name": "WASH",
       "count": 94,
-      "pct": 12.9,
+      "pct": 12.8,
       "label": "Washington State Patrol"
     },
     {
       "name": "CHEH",
-      "count": 82,
-      "pct": 11.2,
+      "count": 83,
+      "pct": 11.3,
       "label": "Chehalis Police"
     },
     {
@@ -333,8 +333,8 @@
     },
     {
       "name": "LCD",
-      "count": 498,
-      "pct": 33.9,
+      "count": 499,
+      "pct": 34,
       "label": "Lewis County District Court"
     },
     {
@@ -546,12 +546,12 @@
         "count": 20
       }
     ],
-    "currentMedianDaysHeld": 32.3,
+    "currentMedianDaysHeld": 30.8,
     "currentLongestDaysHeld": 828.2
   },
   "bond": {
     "withBond": 104,
-    "noBond": 33,
+    "noBond": 35,
     "medianBond": 50000,
     "maxBond": 3000000,
     "totalBond": 21116250
