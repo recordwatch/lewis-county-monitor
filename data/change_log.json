@@ -67,7 +67,9 @@
     "status": "in_custody",
     "firstSeen": "2026-12-14T20:17:17",
     "releasedAt": null,
-    "baseline": false
+    "baseline": false,
+    "releasedTo": null,
+    "releaseSource": null
   },
   {
     "id": "335673-20261214095500",
@@ -1540,12 +1542,12 @@
         "warrantNumber": "XZ0628561"
       }
     ],
-    "status": "in_custody",
+    "status": "released",
     "firstSeen": "2026-12-08T11:17:16",
-    "releasedAt": null,
+    "releasedAt": "2026-12-14T20:45:00",
     "baseline": false,
-    "releasedTo": null,
-    "releaseSource": null
+    "releasedTo": "SELF",
+    "releaseSource": "official"
   },
   {
     "id": "272545-20261207215300",
