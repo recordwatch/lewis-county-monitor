@@ -1,5 +1,39 @@
 [
   {
+    "id": "325129-20261215092000",
+    "inmateNumber": "325129",
+    "name": "DUNIVIN, ZACHERIAH SHAWN",
+    "bookedAt": "2026-12-15T09:20:00",
+    "arrestingAgency": "JAIL",
+    "bondTotal": 5000,
+    "charges": [
+      {
+        "description": "POSS of Controlled Substance",
+        "arrestDate": "2026-12-15T09:20:00",
+        "arrestingAgency": "JAIL",
+        "court": "LCD",
+        "billingAgency": "LC",
+        "bondType": "Cash or Bond",
+        "bondAmount": 2500,
+        "warrantNumber": "T00149556"
+      },
+      {
+        "description": "DWLS 3RD DEGREE",
+        "arrestDate": "2026-12-15T09:20:00",
+        "arrestingAgency": "JAIL",
+        "court": "LCD",
+        "billingAgency": "LC",
+        "bondType": "Cash or Bond",
+        "bondAmount": 2500,
+        "warrantNumber": "T00149555"
+      }
+    ],
+    "status": "in_custody",
+    "firstSeen": "2026-12-15T10:17:16",
+    "releasedAt": null,
+    "baseline": false
+  },
+  {
     "id": "289430-20261214223200",
     "inmateNumber": "289430",
     "name": "FETTERS, SETH AUSTIN",
@@ -558,12 +592,12 @@
         "warrantNumber": "6A0426574"
       }
     ],
-    "status": "in_custody",
+    "status": "released",
     "firstSeen": "2026-12-12T20:17:16",
-    "releasedAt": null,
+    "releasedAt": "2026-12-15T09:58:00",
     "baseline": false,
-    "releasedTo": null,
-    "releaseSource": null
+    "releasedTo": "SELF",
+    "releaseSource": "official"
   },
   {
     "id": "389604-20261212060600",
@@ -761,7 +795,7 @@
     "name": "RUSSELL, MONICA LOUISE",
     "bookedAt": "2026-12-11T13:00:00",
     "arrestingAgency": "CENT",
-    "bondTotal": 5000,
+    "bondTotal": 2000,
     "charges": [
       {
         "description": "Antiharassment Protection Order Viol",
@@ -769,8 +803,8 @@
         "arrestingAgency": "CENT",
         "court": "CNM",
         "billingAgency": "CENT",
-        "bondType": "Cash or Bond",
-        "bondAmount": 5000,
+        "bondType": "Appearance Bond",
+        "bondAmount": 2000,
         "warrantNumber": "6A0373448"
       }
     ],

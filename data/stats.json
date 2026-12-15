@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-15T09:49:15",
+  "generatedAt": "2026-12-15T10:17:16",
   "monitoringSince": "2026-10-10T15:40:09",
   "totals": {
-    "bookingsTracked": 736,
-    "bookingsObserved": 587,
-    "releasesObserved": 597,
+    "bookingsTracked": 737,
+    "bookingsObserved": 588,
+    "releasesObserved": 598,
     "inCustody": 139,
-    "uniquePeople": 672
+    "uniquePeople": 673
   },
   "bookingsByDay": [
     {
@@ -156,8 +156,8 @@
     },
     {
       "date": "2026-12-15",
-      "booked": 0,
-      "released": 2
+      "booked": 1,
+      "released": 3
     }
   ],
   "topCharges": [
@@ -168,17 +168,17 @@
     },
     {
       "name": "DWLS 3RD DEGREE",
-      "count": 85,
+      "count": 86,
       "pct": 5.7
     },
     {
       "name": "OTHER AGENCY HOLD",
       "count": 76,
-      "pct": 5.1
+      "pct": 5
     },
     {
       "name": "POSS of Controlled Substance",
-      "count": 64,
+      "count": 65,
       "pct": 4.3
     },
     {
@@ -271,14 +271,14 @@
     },
     {
       "name": "JAIL",
-      "count": 165,
-      "pct": 22.4,
+      "count": 166,
+      "pct": 22.6,
       "label": "Lewis County Jail"
     },
     {
       "name": "CENT",
       "count": 163,
-      "pct": 22.2,
+      "pct": 22.1,
       "label": "Centralia Police"
     },
     {
@@ -328,13 +328,13 @@
     {
       "name": "SUP",
       "count": 543,
-      "pct": 36.8,
+      "pct": 36.7,
       "label": "Lewis County Superior Court"
     },
     {
       "name": "LCD",
-      "count": 504,
-      "pct": 34.1,
+      "count": 506,
+      "pct": 34.2,
       "label": "Lewis County District Court"
     },
     {
@@ -395,7 +395,7 @@
   "releasedTo": [
     {
       "name": "SELF",
-      "count": 465,
+      "count": 466,
       "pct": 79.1
     },
     {
@@ -457,7 +457,7 @@
   "bondTypes": [
     {
       "name": "Cash or Bond",
-      "count": 433,
+      "count": 434,
       "pct": 29.2
     },
     {
@@ -468,12 +468,12 @@
     {
       "name": "Serving Time",
       "count": 228,
-      "pct": 15.4
+      "pct": 15.3
     },
     {
       "name": "No Bail",
       "count": 200,
-      "pct": 13.5
+      "pct": 13.4
     },
     {
       "name": "Released by Court",
@@ -482,8 +482,8 @@
     },
     {
       "name": "Appearance Bond",
-      "count": 54,
-      "pct": 3.6
+      "count": 55,
+      "pct": 3.7
     },
     {
       "name": "Transferred to Prison",
@@ -517,7 +517,7 @@
     }
   ],
   "stay": {
-    "releasedCount": 597,
+    "releasedCount": 598,
     "medianDays": 2.5,
     "meanDays": 14,
     "buckets": [
@@ -531,7 +531,7 @@
       },
       {
         "label": "3–7 days",
-        "count": 78
+        "count": 79
       },
       {
         "label": "1–4 weeks",
@@ -546,7 +546,7 @@
         "count": 20
       }
     ],
-    "currentMedianDaysHeld": 31.3,
+    "currentMedianDaysHeld": 31.4,
     "currentLongestDaysHeld": 828.7
   },
   "bond": {
@@ -554,7 +554,7 @@
     "noBond": 33,
     "medianBond": 50000,
     "maxBond": 3000000,
-    "totalBond": 21118250
+    "totalBond": 21110250
   },
   "chargesPerBooking": 2
 }
