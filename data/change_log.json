@@ -1,5 +1,29 @@
 [
   {
+    "id": "249556-20261215161500",
+    "inmateNumber": "249556",
+    "name": "SCHROEDER, CHER PATTI",
+    "bookedAt": "2026-12-15T16:15:00",
+    "arrestingAgency": "LCSO",
+    "bondTotal": 500,
+    "charges": [
+      {
+        "description": "DWLS 3RD DEGREE",
+        "arrestDate": "2026-12-15T16:15:00",
+        "arrestingAgency": "LCSO",
+        "court": "LCD",
+        "billingAgency": "LC",
+        "bondType": "Cash or Bond",
+        "bondAmount": 500,
+        "warrantNumber": "6A0450391"
+      }
+    ],
+    "status": "in_custody",
+    "firstSeen": "2026-12-15T19:32:15",
+    "releasedAt": null,
+    "baseline": false
+  },
+  {
     "id": "227398-20261215115800",
     "inmateNumber": "227398",
     "name": "COTHREN, JASON ERIC",
