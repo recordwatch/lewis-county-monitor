@@ -58,7 +58,7 @@
         "arrestDate": "2026-12-15T20:37:00",
         "arrestingAgency": "MORT",
         "court": "SUP",
-        "billingAgency": null,
+        "billingAgency": "LCSC",
         "bondType": "Included",
         "bondAmount": null,
         "warrantNumber": "W"
@@ -67,17 +67,19 @@
         "description": "POSESSION DRUGS/PRIS",
         "arrestDate": "2026-12-15T20:37:00",
         "arrestingAgency": "MORT",
-        "court": null,
-        "billingAgency": null,
-        "bondType": null,
+        "court": "SUP",
+        "billingAgency": "LCSC",
+        "bondType": "Included",
         "bondAmount": null,
-        "warrantNumber": null
+        "warrantNumber": "W"
       }
     ],
     "status": "in_custody",
     "firstSeen": "2026-12-16T01:32:18",
     "releasedAt": null,
-    "baseline": false
+    "baseline": false,
+    "releasedTo": null,
+    "releaseSource": null
   },
   {
     "id": "421225-20261215201500",

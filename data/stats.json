@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-16T01:32:18",
+  "generatedAt": "2026-12-16T01:49:16",
   "monitoringSince": "2026-10-10T15:40:09",
   "totals": {
     "bookingsTracked": 744,
@@ -327,7 +327,7 @@
   "courts": [
     {
       "name": "SUP",
-      "count": 549,
+      "count": 550,
       "pct": 36.8,
       "label": "Lewis County Superior Court"
     },
@@ -462,7 +462,7 @@
     },
     {
       "name": "Included",
-      "count": 270,
+      "count": 271,
       "pct": 18
     },
     {
