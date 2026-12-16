@@ -1650,12 +1650,12 @@
         "warrantNumber": "261045239SEA"
       }
     ],
-    "status": "in_custody",
+    "status": "released",
     "firstSeen": "2026-12-09T22:49:16",
-    "releasedAt": null,
+    "releasedAt": "2026-12-16T08:30:00",
     "baseline": false,
-    "releasedTo": null,
-    "releaseSource": null
+    "releasedTo": "RELAY TO KING CO.",
+    "releaseSource": "official"
   },
   {
     "id": "332471-20261209084700",
@@ -23846,12 +23846,12 @@
         "warrantNumber": "6A0117981"
       }
     ],
-    "status": "in_custody",
+    "status": "released",
     "firstSeen": "2026-10-10T15:40:09",
-    "releasedAt": null,
+    "releasedAt": "2026-12-16T05:30:00",
     "baseline": true,
-    "releasedTo": null,
-    "releaseSource": null
+    "releasedTo": "SELF",
+    "releaseSource": "official"
   },
   {
     "id": "285297-20260914135500",
