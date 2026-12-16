@@ -36,6 +36,50 @@
     "releaseSource": null
   },
   {
+    "id": "419170-20261215203700",
+    "inmateNumber": "419170",
+    "name": "RAYMER, AMANDA SARAH",
+    "bookedAt": "2026-12-15T20:37:00",
+    "arrestingAgency": "MORT",
+    "bondTotal": null,
+    "charges": [
+      {
+        "description": "BURG 2ND/DAY/ATT FORCE ENT",
+        "arrestDate": "2026-12-15T20:37:00",
+        "arrestingAgency": "MORT",
+        "court": "SUP",
+        "billingAgency": "LCSC",
+        "bondType": "No Bail",
+        "bondAmount": null,
+        "warrantNumber": "W"
+      },
+      {
+        "description": "Identity Theft 1st",
+        "arrestDate": "2026-12-15T20:37:00",
+        "arrestingAgency": "MORT",
+        "court": "SUP",
+        "billingAgency": null,
+        "bondType": "Included",
+        "bondAmount": null,
+        "warrantNumber": "W"
+      },
+      {
+        "description": "POSESSION DRUGS/PRIS",
+        "arrestDate": "2026-12-15T20:37:00",
+        "arrestingAgency": "MORT",
+        "court": null,
+        "billingAgency": null,
+        "bondType": null,
+        "bondAmount": null,
+        "warrantNumber": null
+      }
+    ],
+    "status": "in_custody",
+    "firstSeen": "2026-12-16T01:32:18",
+    "releasedAt": null,
+    "baseline": false
+  },
+  {
     "id": "421225-20261215201500",
     "inmateNumber": "421225",
     "name": "OGLESBY, GERALD LEE",

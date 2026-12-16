@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-16T01:17:17",
+  "generatedAt": "2026-12-16T01:32:18",
   "monitoringSince": "2026-10-10T15:40:09",
   "totals": {
-    "bookingsTracked": 743,
-    "bookingsObserved": 594,
+    "bookingsTracked": 744,
+    "bookingsObserved": 595,
     "releasesObserved": 603,
-    "inCustody": 140,
-    "uniquePeople": 677
+    "inCustody": 141,
+    "uniquePeople": 678
   },
   "bookingsByDay": [
     {
@@ -151,7 +151,7 @@
     },
     {
       "date": "2026-12-15",
-      "booked": 7,
+      "booked": 8,
       "released": 8
     },
     {
@@ -266,7 +266,7 @@
     {
       "name": "LCSO",
       "count": 183,
-      "pct": 24.7,
+      "pct": 24.6,
       "label": "Lewis County Sheriff's Office"
     },
     {
@@ -313,8 +313,8 @@
     },
     {
       "name": "MORT",
-      "count": 6,
-      "pct": 0.8,
+      "count": 7,
+      "pct": 0.9,
       "label": "Morton Police"
     },
     {
@@ -327,8 +327,8 @@
   "courts": [
     {
       "name": "SUP",
-      "count": 547,
-      "pct": 36.7,
+      "count": 549,
+      "pct": 36.8,
       "label": "Lewis County Superior Court"
     },
     {
@@ -462,8 +462,8 @@
     },
     {
       "name": "Included",
-      "count": 269,
-      "pct": 17.9
+      "count": 270,
+      "pct": 18
     },
     {
       "name": "Serving Time",
@@ -472,7 +472,7 @@
     },
     {
       "name": "No Bail",
-      "count": 202,
+      "count": 203,
       "pct": 13.5
     },
     {
@@ -546,12 +546,12 @@
         "count": 20
       }
     ],
-    "currentMedianDaysHeld": 32,
+    "currentMedianDaysHeld": 31.9,
     "currentLongestDaysHeld": 829.4
   },
   "bond": {
     "withBond": 107,
-    "noBond": 33,
+    "noBond": 34,
     "medianBond": 50000,
     "maxBond": 3000000,
     "totalBond": 20710750
