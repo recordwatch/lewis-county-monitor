@@ -52,6 +52,30 @@
     "releaseSource": null
   },
   {
+    "id": "424271-20261215160800",
+    "inmateNumber": "424271",
+    "name": "MORALES, JOSE MANUEL",
+    "bookedAt": "2026-12-15T16:08:00",
+    "arrestingAgency": "WASH",
+    "bondTotal": null,
+    "charges": [
+      {
+        "description": "FUGITIVE FRM JUSTICE",
+        "arrestDate": "2026-12-15T16:08:00",
+        "arrestingAgency": "WASH",
+        "court": "SUP",
+        "billingAgency": null,
+        "bondType": null,
+        "bondAmount": null,
+        "warrantNumber": "W"
+      }
+    ],
+    "status": "in_custody",
+    "firstSeen": "2026-12-15T21:49:16",
+    "releasedAt": null,
+    "baseline": false
+  },
+  {
     "id": "227398-20261215115800",
     "inmateNumber": "227398",
     "name": "COTHREN, JASON ERIC",
