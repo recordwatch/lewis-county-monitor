@@ -64,8 +64,8 @@
         "arrestDate": "2026-12-15T16:08:00",
         "arrestingAgency": "WASH",
         "court": "SUP",
-        "billingAgency": null,
-        "bondType": null,
+        "billingAgency": "LCSC",
+        "bondType": "No Bail",
         "bondAmount": null,
         "warrantNumber": "W"
       }
@@ -73,7 +73,9 @@
     "status": "in_custody",
     "firstSeen": "2026-12-15T21:49:16",
     "releasedAt": null,
-    "baseline": false
+    "baseline": false,
+    "releasedTo": null,
+    "releaseSource": null
   },
   {
     "id": "227398-20261215115800",
