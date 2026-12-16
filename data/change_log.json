@@ -38,7 +38,7 @@
         "arrestDate": "2026-12-16T10:00:00",
         "arrestingAgency": "JAIL",
         "court": "LCD",
-        "billingAgency": "LC",
+        "billingAgency": "WSP",
         "bondType": "Serving Time",
         "bondAmount": null,
         "warrantNumber": "T00435572"
