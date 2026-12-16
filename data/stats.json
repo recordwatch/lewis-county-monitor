@@ -1,19 +1,14 @@
 {
-  "generatedAt": "2026-12-15T23:49:15",
+  "generatedAt": "2026-12-16T00:17:16",
   "monitoringSince": "2026-10-10T15:40:09",
   "totals": {
-    "bookingsTracked": 742,
-    "bookingsObserved": 593,
-    "releasesObserved": 602,
+    "bookingsTracked": 743,
+    "bookingsObserved": 594,
+    "releasesObserved": 603,
     "inCustody": 140,
-    "uniquePeople": 676
+    "uniquePeople": 677
   },
   "bookingsByDay": [
-    {
-      "date": "2026-11-16",
-      "booked": 3,
-      "released": 3
-    },
     {
       "date": "2026-11-17",
       "booked": 10,
@@ -156,8 +151,13 @@
     },
     {
       "date": "2026-12-15",
-      "booked": 6,
-      "released": 7
+      "booked": 7,
+      "released": 8
+    },
+    {
+      "date": "2026-12-16",
+      "booked": 0,
+      "released": 0
     }
   ],
   "topCharges": [
@@ -178,13 +178,13 @@
     },
     {
       "name": "POSS of Controlled Substance",
-      "count": 66,
+      "count": 67,
       "pct": 4.4
     },
     {
       "name": "DWLS 3RD DEGREE/FTA",
-      "count": 64,
-      "pct": 4.2
+      "count": 65,
+      "pct": 4.3
     },
     {
       "name": "Drive w/o req ignition intrlck",
@@ -265,8 +265,8 @@
   "topAgencies": [
     {
       "name": "LCSO",
-      "count": 182,
-      "pct": 24.6,
+      "count": 183,
+      "pct": 24.7,
       "label": "Lewis County Sheriff's Office"
     },
     {
@@ -328,13 +328,13 @@
     {
       "name": "SUP",
       "count": 547,
-      "pct": 36.8,
+      "pct": 36.7,
       "label": "Lewis County Superior Court"
     },
     {
       "name": "LCD",
-      "count": 509,
-      "pct": 34.2,
+      "count": 512,
+      "pct": 34.3,
       "label": "Lewis County District Court"
     },
     {
@@ -346,7 +346,7 @@
     {
       "name": "CSM",
       "count": 93,
-      "pct": 6.3,
+      "pct": 6.2,
       "label": "Chehalis Municipal Court"
     },
     {
@@ -396,7 +396,7 @@
     {
       "name": "SELF",
       "count": 470,
-      "pct": 79.3
+      "pct": 79.1
     },
     {
       "name": "DOC",
@@ -457,13 +457,13 @@
   "bondTypes": [
     {
       "name": "Cash or Bond",
-      "count": 429,
-      "pct": 28.7
+      "count": 432,
+      "pct": 28.8
     },
     {
       "name": "Included",
       "count": 269,
-      "pct": 18
+      "pct": 17.9
     },
     {
       "name": "Serving Time",
@@ -517,9 +517,9 @@
     }
   ],
   "stay": {
-    "releasedCount": 602,
+    "releasedCount": 603,
     "medianDays": 2.5,
-    "meanDays": 13.9,
+    "meanDays": 14,
     "buckets": [
       {
         "label": "< 1 day",
@@ -535,7 +535,7 @@
       },
       {
         "label": "1–4 weeks",
-        "count": 114
+        "count": 115
       },
       {
         "label": "1–3 months",
@@ -554,7 +554,7 @@
     "noBond": 33,
     "medianBond": 50000,
     "maxBond": 3000000,
-    "totalBond": 20709550
+    "totalBond": 20710750
   },
   "chargesPerBooking": 2
 }
