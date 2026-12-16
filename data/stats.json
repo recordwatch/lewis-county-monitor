@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-16T10:49:16",
+  "generatedAt": "2026-12-16T11:17:22",
   "monitoringSince": "2026-10-10T15:40:09",
   "totals": {
     "bookingsTracked": 744,
@@ -462,13 +462,13 @@
     },
     {
       "name": "Included",
-      "count": 263,
-      "pct": 17.5
+      "count": 262,
+      "pct": 17.4
     },
     {
       "name": "Serving Time",
-      "count": 239,
-      "pct": 15.9
+      "count": 237,
+      "pct": 15.8
     },
     {
       "name": "No Bail",
@@ -477,8 +477,8 @@
     },
     {
       "name": "Released by Court",
-      "count": 165,
-      "pct": 11
+      "count": 168,
+      "pct": 11.2
     },
     {
       "name": "Appearance Bond",

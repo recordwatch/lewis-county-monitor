@@ -1042,7 +1042,7 @@
   {
     "id": "423778-20261211114600",
     "inmateNumber": "423778",
-    "name": "TEODORO, LEONARDO NICOLAS",
+    "name": "TEODORO NICOLAS, LEONARDO",
     "bookedAt": "2026-12-11T11:46:00",
     "arrestingAgency": "CENT",
     "bondTotal": 1000000,
@@ -7749,7 +7749,7 @@
         "arrestingAgency": "WASH",
         "court": "LCD",
         "billingAgency": "WSP",
-        "bondType": "Serving Time",
+        "bondType": "Released by Court",
         "bondAmount": null,
         "warrantNumber": "T00899627"
       },
@@ -7759,7 +7759,7 @@
         "arrestingAgency": "WASH",
         "court": "LCD",
         "billingAgency": "WSP",
-        "bondType": "Included",
+        "bondType": "Released by Court",
         "bondAmount": null,
         "warrantNumber": "T00899627"
       },
@@ -7769,7 +7769,7 @@
         "arrestingAgency": "WASH",
         "court": "LCD",
         "billingAgency": "WSP",
-        "bondType": "Serving Time",
+        "bondType": "Released by Court",
         "bondAmount": null,
         "warrantNumber": "T00899626"
       },
