@@ -2346,12 +2346,12 @@
         "warrantNumber": "2610063921"
       }
     ],
-    "status": "in_custody",
+    "status": "released",
     "firstSeen": "2026-12-06T15:32:15",
-    "releasedAt": null,
+    "releasedAt": "2026-12-16T11:00:00",
     "baseline": false,
-    "releasedTo": null,
-    "releaseSource": null
+    "releasedTo": "SELF",
+    "releaseSource": "official"
   },
   {
     "id": "423871-20261206091100",
@@ -7741,7 +7741,7 @@
     "name": "SAUCEDO-MONROY, LUIS EDSON",
     "bookedAt": "2026-11-17T20:45:00",
     "arrestingAgency": "WASH",
-    "bondTotal": 21000,
+    "bondTotal": 1000,
     "charges": [
       {
         "description": "MAKE FALSE STATEMENT",
@@ -7749,8 +7749,8 @@
         "arrestingAgency": "WASH",
         "court": "LCD",
         "billingAgency": "WSP",
-        "bondType": "Cash or Bond",
-        "bondAmount": 10000,
+        "bondType": "Serving Time",
+        "bondAmount": null,
         "warrantNumber": "T00899627"
       },
       {
@@ -7769,8 +7769,8 @@
         "arrestingAgency": "WASH",
         "court": "LCD",
         "billingAgency": "WSP",
-        "bondType": "Cash or Bond",
-        "bondAmount": 10000,
+        "bondType": "Serving Time",
+        "bondAmount": null,
         "warrantNumber": "T00899626"
       },
       {
