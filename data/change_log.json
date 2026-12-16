@@ -3012,12 +3012,12 @@
         "warrantNumber": "T01034782"
       }
     ],
-    "status": "in_custody",
+    "status": "released",
     "firstSeen": "2026-12-03T19:17:17",
-    "releasedAt": null,
+    "releasedAt": "2026-12-16T11:00:00",
     "baseline": false,
-    "releasedTo": null,
-    "releaseSource": null
+    "releasedTo": "SELF",
+    "releaseSource": "official"
   },
   {
     "id": "402261-20261203150700",
@@ -3048,12 +3048,12 @@
         "warrantNumber": "6A0448185"
       }
     ],
-    "status": "in_custody",
+    "status": "released",
     "firstSeen": "2026-12-03T22:32:18",
-    "releasedAt": null,
+    "releasedAt": "2026-12-16T11:00:00",
     "baseline": false,
-    "releasedTo": null,
-    "releaseSource": null
+    "releasedTo": "SELF",
+    "releaseSource": "official"
   },
   {
     "id": "34207-20261203140600",
@@ -22803,7 +22803,7 @@
         "arrestingAgency": "JAIL",
         "court": "SUP",
         "billingAgency": "LCSC",
-        "bondType": "Included",
+        "bondType": "Dismissed",
         "bondAmount": null,
         "warrantNumber": "2610017821"
       },
@@ -22813,7 +22813,7 @@
         "arrestingAgency": "JAIL",
         "court": "SUP",
         "billingAgency": "LCSC",
-        "bondType": "Included",
+        "bondType": "Dismissed",
         "bondAmount": null,
         "warrantNumber": "2610017821"
       }
