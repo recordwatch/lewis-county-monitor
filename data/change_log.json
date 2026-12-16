@@ -1,5 +1,29 @@
 [
   {
+    "id": "412767-20261216101400",
+    "inmateNumber": "412767",
+    "name": "ENICK, KRISTI LEANN",
+    "bookedAt": "2026-12-16T10:14:00",
+    "arrestingAgency": "JAIL",
+    "bondTotal": 25000,
+    "charges": [
+      {
+        "description": "DOSA Violation",
+        "arrestDate": "2026-12-16T10:14:00",
+        "arrestingAgency": "JAIL",
+        "court": "SUP",
+        "billingAgency": "DRC",
+        "bondType": "Cash or Bond",
+        "bondAmount": 25000,
+        "warrantNumber": null
+      }
+    ],
+    "status": "in_custody",
+    "firstSeen": "2026-12-16T14:32:17",
+    "releasedAt": null,
+    "baseline": false
+  },
+  {
     "id": "421964-20261216110030",
     "inmateNumber": "421964",
     "name": "BERG, JOSHUA ALEXANDER",
@@ -24,6 +48,30 @@
     "baseline": false,
     "releasedTo": null,
     "releaseSource": null
+  },
+  {
+    "id": "418402-20261216100000",
+    "inmateNumber": "418402",
+    "name": "MANOLAKOS, AMY VICTORIA",
+    "bookedAt": "2026-12-16T10:00:00",
+    "arrestingAgency": "JAIL",
+    "bondTotal": null,
+    "charges": [
+      {
+        "description": "DOSA Violation",
+        "arrestDate": "2026-12-16T10:00:00",
+        "arrestingAgency": "JAIL",
+        "court": "SUP",
+        "billingAgency": "LCSC",
+        "bondType": "No Bail",
+        "bondAmount": null,
+        "warrantNumber": "2610024621"
+      }
+    ],
+    "status": "in_custody",
+    "firstSeen": "2026-12-16T14:32:17",
+    "releasedAt": null,
+    "baseline": false
   },
   {
     "id": "148020-20261215205000",
