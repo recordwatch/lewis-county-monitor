@@ -39,7 +39,7 @@
         "arrestingAgency": "JAIL",
         "court": "LCD",
         "billingAgency": "LC",
-        "bondType": "No Bail",
+        "bondType": "Serving Time",
         "bondAmount": null,
         "warrantNumber": "T00149556"
       },
@@ -49,7 +49,7 @@
         "arrestingAgency": "JAIL",
         "court": "LCD",
         "billingAgency": "LC",
-        "bondType": "No Bail",
+        "bondType": "Serving Time",
         "bondAmount": null,
         "warrantNumber": "6A0364610"
       }
@@ -21145,7 +21145,7 @@
     "name": "NAHINU, PUNIKAILANI K",
     "bookedAt": "2026-10-05T11:11:00",
     "arrestingAgency": "LCSO",
-    "bondTotal": 255000,
+    "bondTotal": 250000,
     "charges": [
       {
         "description": "ASSAULT 4TH DEGREE/DV",
@@ -21168,6 +21168,26 @@
         "warrantNumber": "2610054121"
       },
       {
+        "description": "Protection Order Violation",
+        "arrestDate": "2026-10-05T11:11:00",
+        "arrestingAgency": "LCSO",
+        "court": "LCD",
+        "billingAgency": "LC",
+        "bondType": "Serving Time",
+        "bondAmount": null,
+        "warrantNumber": "26Y245"
+      },
+      {
+        "description": "Assault 4th Degree",
+        "arrestDate": "2026-10-05T11:11:00",
+        "arrestingAgency": "LCSO",
+        "court": "LCD",
+        "billingAgency": "LC",
+        "bondType": "Serving Time",
+        "bondAmount": null,
+        "warrantNumber": "26Y240"
+      },
+      {
         "description": "ASSAULT 2ND DV",
         "arrestDate": "2026-10-05T11:11:00",
         "arrestingAgency": "LCSO",
@@ -21183,8 +21203,8 @@
         "arrestingAgency": "LCSO",
         "court": "LCD",
         "billingAgency": "LC",
-        "bondType": "Cash or Bond",
-        "bondAmount": 5000,
+        "bondType": "Serving Time",
+        "bondAmount": null,
         "warrantNumber": "6A0413913"
       }
     ],
