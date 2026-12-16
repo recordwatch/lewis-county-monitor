@@ -1218,12 +1218,12 @@
         "warrantNumber": "PA2600001"
       }
     ],
-    "status": "in_custody",
+    "status": "released",
     "firstSeen": "2026-12-11T02:49:15",
-    "releasedAt": null,
+    "releasedAt": "2026-12-16T15:00:00",
     "baseline": false,
-    "releasedTo": null,
-    "releaseSource": null
+    "releasedTo": "SELF",
+    "releaseSource": "official"
   },
   {
     "id": "357847-20261210190000",
@@ -2202,12 +2202,12 @@
         "warrantNumber": "22Y000499"
       }
     ],
-    "status": "in_custody",
+    "status": "released",
     "firstSeen": "2026-12-07T13:49:16",
-    "releasedAt": null,
+    "releasedAt": "2026-12-16T15:00:00",
     "baseline": false,
-    "releasedTo": null,
-    "releaseSource": null
+    "releasedTo": "SELF",
+    "releaseSource": "official"
   },
   {
     "id": "423987-20261207090000",
