@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-16T13:32:22",
+  "generatedAt": "2026-12-16T13:49:16",
   "monitoringSince": "2026-10-10T15:40:09",
   "totals": {
     "bookingsTracked": 745,
@@ -271,14 +271,14 @@
     },
     {
       "name": "JAIL",
-      "count": 167,
-      "pct": 22.5,
+      "count": 168,
+      "pct": 22.6,
       "label": "Lewis County Jail"
     },
     {
       "name": "CENT",
       "count": 164,
-      "pct": 22.1,
+      "pct": 22,
       "label": "Centralia Police"
     },
     {
