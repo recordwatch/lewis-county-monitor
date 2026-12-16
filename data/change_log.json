@@ -1,5 +1,39 @@
 [
   {
+    "id": "421225-20261215201500",
+    "inmateNumber": "421225",
+    "name": "OGLESBY, GERALD LEE",
+    "bookedAt": "2026-12-15T20:15:00",
+    "arrestingAgency": "MOSS",
+    "bondTotal": 1000,
+    "charges": [
+      {
+        "description": "VIOL NO CONTACT ORDER-NCO post convictio",
+        "arrestDate": "2026-12-15T20:15:00",
+        "arrestingAgency": "MOSS",
+        "court": "NMC",
+        "billingAgency": "MOSS",
+        "bondType": "Cash or Bond",
+        "bondAmount": 1000,
+        "warrantNumber": "6A0436672"
+      },
+      {
+        "description": "ASSAULT 4TH DV/FTA",
+        "arrestDate": "2026-12-15T20:15:00",
+        "arrestingAgency": "MOSS",
+        "court": null,
+        "billingAgency": null,
+        "bondType": null,
+        "bondAmount": null,
+        "warrantNumber": null
+      }
+    ],
+    "status": "in_custody",
+    "firstSeen": "2026-12-15T23:49:15",
+    "releasedAt": null,
+    "baseline": false
+  },
+  {
     "id": "1290-20261215190000",
     "inmateNumber": "1290",
     "name": "LOWTHER, JAMES WAYNE",
