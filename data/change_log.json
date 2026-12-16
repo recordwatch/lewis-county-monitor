@@ -214,12 +214,12 @@
         "warrantNumber": "781779 121526"
       }
     ],
-    "status": "in_custody",
+    "status": "released",
     "firstSeen": "2026-12-15T14:17:15",
-    "releasedAt": null,
+    "releasedAt": "2026-12-16T09:00:00",
     "baseline": false,
-    "releasedTo": null,
-    "releaseSource": null
+    "releasedTo": "DOC",
+    "releaseSource": "official"
   },
   {
     "id": "325129-20261215092000",
@@ -512,12 +512,12 @@
         "warrantNumber": "428176 121426"
       }
     ],
-    "status": "in_custody",
+    "status": "released",
     "firstSeen": "2026-12-14T14:32:18",
-    "releasedAt": null,
+    "releasedAt": "2026-12-16T09:00:00",
     "baseline": false,
-    "releasedTo": null,
-    "releaseSource": null
+    "releasedTo": "DOC",
+    "releaseSource": "official"
   },
   {
     "id": "241945-20261214085000",
