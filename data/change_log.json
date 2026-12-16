@@ -1,5 +1,29 @@
 [
   {
+    "id": "1290-20261215190000",
+    "inmateNumber": "1290",
+    "name": "LOWTHER, JAMES WAYNE",
+    "bookedAt": "2026-12-15T19:00:00",
+    "arrestingAgency": "JAIL",
+    "bondTotal": null,
+    "charges": [
+      {
+        "description": "DRUG COURT SANCTIONS",
+        "arrestDate": "2026-12-15T19:00:00",
+        "arrestingAgency": "JAIL",
+        "court": "SUP",
+        "billingAgency": "DRC",
+        "bondType": "Serving Time",
+        "bondAmount": null,
+        "warrantNumber": "2610053021"
+      }
+    ],
+    "status": "in_custody",
+    "firstSeen": "2026-12-15T20:17:16",
+    "releasedAt": null,
+    "baseline": false
+  },
+  {
     "id": "249556-20261215161500",
     "inmateNumber": "249556",
     "name": "SCHROEDER, CHER PATTI",
