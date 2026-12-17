@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-17T13:49:14",
+  "generatedAt": "2026-12-17T14:17:15",
   "monitoringSince": "2026-10-10T15:40:09",
   "totals": {
     "bookingsTracked": 755,
@@ -546,7 +546,7 @@
         "count": 21
       }
     ],
-    "currentMedianDaysHeld": 35.4,
+    "currentMedianDaysHeld": 35.5,
     "currentLongestDaysHeld": 830.9
   },
   "bond": {
@@ -554,7 +554,7 @@
     "noBond": 35,
     "medianBond": 50000,
     "maxBond": 3000000,
-    "totalBond": 20372950
+    "totalBond": 20377450
   },
   "chargesPerBooking": 2
 }
