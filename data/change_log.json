@@ -12,10 +12,10 @@
         "arrestDate": "2026-12-16T10:14:00",
         "arrestingAgency": "JAIL",
         "court": "SUP",
-        "billingAgency": "DRC",
+        "billingAgency": "LCSC",
         "bondType": "Cash or Bond",
         "bondAmount": 25000,
-        "warrantNumber": null
+        "warrantNumber": "2510079921"
       }
     ],
     "status": "in_custody",
