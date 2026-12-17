@@ -5,23 +5,45 @@
     "name": "MCKEE, DOUGLAS BRIAN",
     "bookedAt": "2026-12-16T16:57:00",
     "arrestingAgency": "WASH",
-    "bondTotal": null,
+    "bondTotal": 2000,
     "charges": [
       {
         "description": "DWLS 3RD DEGREE",
         "arrestDate": "2026-12-16T16:57:00",
         "arrestingAgency": "WASH",
         "court": "LCD",
-        "billingAgency": null,
-        "bondType": null,
-        "bondAmount": null,
+        "billingAgency": "WSP",
+        "bondType": "Cash or Bond",
+        "bondAmount": 500,
+        "warrantNumber": "T01034769"
+      },
+      {
+        "description": "Trip Permit Violation",
+        "arrestDate": "2026-12-16T16:57:00",
+        "arrestingAgency": "WASH",
+        "court": "LCD",
+        "billingAgency": "WSP",
+        "bondType": "Cash or Bond",
+        "bondAmount": 1000,
+        "warrantNumber": "T01034769"
+      },
+      {
+        "description": "FAIL TRANSFER TITLE W/I 45 DAY",
+        "arrestDate": "2026-12-16T16:57:00",
+        "arrestingAgency": "WASH",
+        "court": "LCD",
+        "billingAgency": "WSP",
+        "bondType": "Cash or Bond",
+        "bondAmount": 500,
         "warrantNumber": "T01034769"
       }
     ],
     "status": "in_custody",
     "firstSeen": "2026-12-16T22:49:15",
     "releasedAt": null,
-    "baseline": false
+    "baseline": false,
+    "releasedTo": null,
+    "releaseSource": null
   },
   {
     "id": "156894-20261216142000",
