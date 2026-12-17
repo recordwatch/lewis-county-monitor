@@ -433,7 +433,7 @@
     "name": "OGLESBY, GERALD LEE",
     "bookedAt": "2026-12-15T20:15:00",
     "arrestingAgency": "MOSS",
-    "bondTotal": 6100,
+    "bondTotal": 5100,
     "charges": [
       {
         "description": "VIOL NO CONTACT ORDER-NCO post convictio",
@@ -441,8 +441,8 @@
         "arrestingAgency": "MOSS",
         "court": "NMC",
         "billingAgency": "MOSS",
-        "bondType": "Cash or Bond",
-        "bondAmount": 1000,
+        "bondType": "Released by Court",
+        "bondAmount": null,
         "warrantNumber": "6A0436672"
       },
       {
