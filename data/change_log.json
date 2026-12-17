@@ -25184,13 +25184,23 @@
         "warrantNumber": "6A0390100"
       },
       {
+        "description": "Protection Order Violation",
+        "arrestDate": "2026-08-04T20:55:00",
+        "arrestingAgency": "LCSO",
+        "court": "SUP",
+        "billingAgency": "LCSC",
+        "bondType": "Transferred to Prison",
+        "bondAmount": null,
+        "warrantNumber": "2610041121"
+      },
+      {
         "description": "UNLAWFUL IMPRISONMENT - RESTRAIN",
         "arrestDate": "2026-08-04T20:55:00",
         "arrestingAgency": "LCSO",
         "court": "SUP",
         "billingAgency": "LCSC",
-        "bondType": "Cash or Bond",
-        "bondAmount": 50000,
+        "bondType": "Transferred to Prison",
+        "bondAmount": null,
         "warrantNumber": "2610041121"
       },
       {
