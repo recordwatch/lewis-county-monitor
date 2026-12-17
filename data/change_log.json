@@ -1,5 +1,29 @@
 [
   {
+    "id": "102507-20261216134000",
+    "inmateNumber": "102507",
+    "name": "GARLINGHOUSE, DAVID WILLIAM",
+    "bookedAt": "2026-12-16T13:40:00",
+    "arrestingAgency": "LCSO",
+    "bondTotal": null,
+    "charges": [
+      {
+        "description": "DWLS 3RD DEGREE",
+        "arrestDate": "2026-12-16T13:40:00",
+        "arrestingAgency": "LCSO",
+        "court": null,
+        "billingAgency": null,
+        "bondType": null,
+        "bondAmount": null,
+        "warrantNumber": null
+      }
+    ],
+    "status": "in_custody",
+    "firstSeen": "2026-12-16T19:32:16",
+    "releasedAt": null,
+    "baseline": false
+  },
+  {
     "id": "412767-20261216101400",
     "inmateNumber": "412767",
     "name": "ENICK, KRISTI LEANN",
