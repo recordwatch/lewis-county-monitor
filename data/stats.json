@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-17T09:49:16",
+  "generatedAt": "2026-12-17T10:17:22",
   "monitoringSince": "2026-10-10T15:40:09",
   "totals": {
-    "bookingsTracked": 754,
-    "bookingsObserved": 605,
+    "bookingsTracked": 755,
+    "bookingsObserved": 606,
     "releasesObserved": 622,
-    "inCustody": 132,
-    "uniquePeople": 683
+    "inCustody": 133,
+    "uniquePeople": 684
   },
   "bookingsByDay": [
     {
@@ -156,15 +156,15 @@
     },
     {
       "date": "2026-12-17",
-      "booked": 2,
+      "booked": 3,
       "released": 2
     }
   ],
   "topCharges": [
     {
       "name": "DUI",
-      "count": 122,
-      "pct": 7.9
+      "count": 123,
+      "pct": 8
     },
     {
       "name": "DWLS 3RD DEGREE",
@@ -179,7 +179,7 @@
     {
       "name": "POSS of Controlled Substance",
       "count": 67,
-      "pct": 4.4
+      "pct": 4.3
     },
     {
       "name": "DWLS 3RD DEGREE/FTA",
@@ -266,13 +266,13 @@
     {
       "name": "LCSO",
       "count": 185,
-      "pct": 24.6,
+      "pct": 24.5,
       "label": "Lewis County Sheriff's Office"
     },
     {
       "name": "JAIL",
       "count": 170,
-      "pct": 22.6,
+      "pct": 22.5,
       "label": "Lewis County Jail"
     },
     {
@@ -283,14 +283,14 @@
     },
     {
       "name": "WASH",
-      "count": 97,
-      "pct": 12.9,
+      "count": 98,
+      "pct": 13,
       "label": "Washington State Patrol"
     },
     {
       "name": "CHEH",
       "count": 84,
-      "pct": 11.2,
+      "pct": 11.1,
       "label": "Chehalis Police"
     },
     {
@@ -327,13 +327,13 @@
   "courts": [
     {
       "name": "SUP",
-      "count": 561,
+      "count": 562,
       "pct": 37,
       "label": "Lewis County Superior Court"
     },
     {
       "name": "LCD",
-      "count": 519,
+      "count": 520,
       "pct": 34.3,
       "label": "Lewis County District Court"
     },
@@ -458,12 +458,12 @@
     {
       "name": "Cash or Bond",
       "count": 432,
-      "pct": 28.4
+      "pct": 28.3
     },
     {
       "name": "Included",
       "count": 260,
-      "pct": 17.1
+      "pct": 17
     },
     {
       "name": "Serving Time",
@@ -472,8 +472,8 @@
     },
     {
       "name": "No Bail",
-      "count": 206,
-      "pct": 13.5
+      "count": 208,
+      "pct": 13.6
     },
     {
       "name": "Released by Court",
@@ -508,7 +508,7 @@
     {
       "name": "Referred",
       "count": 16,
-      "pct": 1.1
+      "pct": 1
     },
     {
       "name": "Cash Only",
@@ -546,12 +546,12 @@
         "count": 21
       }
     ],
-    "currentMedianDaysHeld": 36.2,
+    "currentMedianDaysHeld": 35.7,
     "currentLongestDaysHeld": 830.7
   },
   "bond": {
     "withBond": 98,
-    "noBond": 34,
+    "noBond": 35,
     "medianBond": 50000,
     "maxBond": 3000000,
     "totalBond": 20473950

@@ -1,5 +1,29 @@
 [
   {
+    "id": "424317-20261217084300",
+    "inmateNumber": "424317",
+    "name": "AUSTIN, JORDAN CHRISTOPHER RYAN",
+    "bookedAt": "2026-12-17T08:43:00",
+    "arrestingAgency": "WASH",
+    "bondTotal": null,
+    "charges": [
+      {
+        "description": "DUI",
+        "arrestDate": "2026-12-17T08:43:00",
+        "arrestingAgency": "WASH",
+        "court": "LCD",
+        "billingAgency": "WSP",
+        "bondType": "No Bail",
+        "bondAmount": null,
+        "warrantNumber": "T00988231"
+      }
+    ],
+    "status": "in_custody",
+    "firstSeen": "2026-12-17T10:17:22",
+    "releasedAt": null,
+    "baseline": false
+  },
+  {
     "id": "187296-20261217064200",
     "inmateNumber": "187296",
     "name": "BRENNAN, SHILA KATHLEEN",
@@ -11,17 +35,19 @@
         "description": "BURGLARY 2ND",
         "arrestDate": "2026-12-17T06:42:00",
         "arrestingAgency": "CENT",
-        "court": null,
-        "billingAgency": null,
-        "bondType": null,
+        "court": "SUP",
+        "billingAgency": "LCSC",
+        "bondType": "No Bail",
         "bondAmount": null,
-        "warrantNumber": null
+        "warrantNumber": "W"
       }
     ],
     "status": "in_custody",
     "firstSeen": "2026-12-17T09:49:16",
     "releasedAt": null,
-    "baseline": false
+    "baseline": false,
+    "releasedTo": null,
+    "releaseSource": null
   },
   {
     "id": "71459-20261217011500",
