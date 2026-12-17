@@ -23858,12 +23858,12 @@
         "warrantNumber": "Amended"
       }
     ],
-    "status": "in_custody",
+    "status": "released",
     "firstSeen": "2026-10-10T15:40:09",
-    "releasedAt": null,
+    "releasedAt": "2026-12-17T13:30:00",
     "baseline": true,
-    "releasedTo": null,
-    "releaseSource": null
+    "releasedTo": "MULTNOMAN COUNTY",
+    "releaseSource": "official"
   },
   {
     "id": "8689-20260920195600",
