@@ -1,19 +1,14 @@
 {
-  "generatedAt": "2026-12-16T23:49:16",
+  "generatedAt": "2026-12-17T00:17:16",
   "monitoringSince": "2026-10-10T15:40:09",
   "totals": {
-    "bookingsTracked": 751,
-    "bookingsObserved": 602,
+    "bookingsTracked": 752,
+    "bookingsObserved": 603,
     "releasesObserved": 620,
-    "inCustody": 131,
+    "inCustody": 132,
     "uniquePeople": 682
   },
   "bookingsByDay": [
-    {
-      "date": "2026-11-17",
-      "booked": 10,
-      "released": 8
-    },
     {
       "date": "2026-11-18",
       "booked": 13,
@@ -156,14 +151,19 @@
     },
     {
       "date": "2026-12-16",
-      "booked": 7,
+      "booked": 8,
       "released": 17
+    },
+    {
+      "date": "2026-12-17",
+      "booked": 0,
+      "released": 0
     }
   ],
   "topCharges": [
     {
       "name": "DUI",
-      "count": 121,
+      "count": 122,
       "pct": 7.9
     },
     {
@@ -272,19 +272,19 @@
     {
       "name": "JAIL",
       "count": 170,
-      "pct": 22.7,
+      "pct": 22.6,
       "label": "Lewis County Jail"
     },
     {
       "name": "CENT",
       "count": 164,
-      "pct": 21.9,
+      "pct": 21.8,
       "label": "Centralia Police"
     },
     {
       "name": "WASH",
-      "count": 96,
-      "pct": 12.8,
+      "count": 97,
+      "pct": 12.9,
       "label": "Washington State Patrol"
     },
     {
@@ -333,7 +333,7 @@
     },
     {
       "name": "LCD",
-      "count": 518,
+      "count": 519,
       "pct": 34.3,
       "label": "Lewis County District Court"
     },
@@ -346,7 +346,7 @@
     {
       "name": "CSM",
       "count": 93,
-      "pct": 6.2,
+      "pct": 6.1,
       "label": "Chehalis Municipal Court"
     },
     {
@@ -472,7 +472,7 @@
     },
     {
       "name": "No Bail",
-      "count": 205,
+      "count": 206,
       "pct": 13.5
     },
     {
@@ -546,12 +546,12 @@
         "count": 21
       }
     ],
-    "currentMedianDaysHeld": 36.2,
+    "currentMedianDaysHeld": 35.8,
     "currentLongestDaysHeld": 830.3
   },
   "bond": {
     "withBond": 98,
-    "noBond": 33,
+    "noBond": 34,
     "medianBond": 50000,
     "maxBond": 3000000,
     "totalBond": 20478150

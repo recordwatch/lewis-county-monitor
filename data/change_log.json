@@ -1,5 +1,29 @@
 [
   {
+    "id": "229155-20261216225100",
+    "inmateNumber": "229155",
+    "name": "TAYLOR, HEATHER NICOLE",
+    "bookedAt": "2026-12-16T22:51:00",
+    "arrestingAgency": "WASH",
+    "bondTotal": null,
+    "charges": [
+      {
+        "description": "DUI",
+        "arrestDate": "2026-12-16T22:51:00",
+        "arrestingAgency": "WASH",
+        "court": "LCD",
+        "billingAgency": "WSP",
+        "bondType": "No Bail",
+        "bondAmount": null,
+        "warrantNumber": "T00899644"
+      }
+    ],
+    "status": "in_custody",
+    "firstSeen": "2026-12-17T00:17:16",
+    "releasedAt": null,
+    "baseline": false
+  },
+  {
     "id": "424306-20261216165700",
     "inmateNumber": "424306",
     "name": "MCKEE, DOUGLAS BRIAN",
