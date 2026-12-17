@@ -216,6 +216,26 @@
         "bondType": "Cash or Bond",
         "bondAmount": 5100,
         "warrantNumber": "6A0300432"
+      },
+      {
+        "description": "RES BURG/DAY/NO FORCE",
+        "arrestDate": "2026-12-15T20:15:00",
+        "arrestingAgency": "MOSS",
+        "court": "SUP",
+        "billingAgency": "LCSC",
+        "bondType": "No Bail",
+        "bondAmount": null,
+        "warrantNumber": "2610056221"
+      },
+      {
+        "description": "VIOL NO CONT ORD/FTA",
+        "arrestDate": "2026-12-15T20:15:00",
+        "arrestingAgency": "MOSS",
+        "court": "SUP",
+        "billingAgency": "LCSC",
+        "bondType": "Included",
+        "bondAmount": null,
+        "warrantNumber": "2610056221"
       }
     ],
     "status": "in_custody",
