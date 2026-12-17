@@ -1,5 +1,39 @@
 [
   {
+    "id": "71459-20261217011500",
+    "inmateNumber": "71459",
+    "name": "CHOWN, MICHAEL RYAN",
+    "bookedAt": "2026-12-17T01:15:00",
+    "arrestingAgency": "LCSO",
+    "bondTotal": 16000,
+    "charges": [
+      {
+        "description": "THEFT 3RD DEG/FTA",
+        "arrestDate": "2026-12-17T01:15:00",
+        "arrestingAgency": "LCSO",
+        "court": "CNM",
+        "billingAgency": "CENT",
+        "bondType": "Cash or Bond",
+        "bondAmount": 8000,
+        "warrantNumber": "5A0574506"
+      },
+      {
+        "description": "DWLS 3RD DEGREE/FTA",
+        "arrestDate": "2026-12-17T01:15:00",
+        "arrestingAgency": "LCSO",
+        "court": "CNM",
+        "billingAgency": "CENT",
+        "bondType": "Cash or Bond",
+        "bondAmount": 8000,
+        "warrantNumber": "5A0130486"
+      }
+    ],
+    "status": "in_custody",
+    "firstSeen": "2026-12-17T02:32:18",
+    "releasedAt": null,
+    "baseline": false
+  },
+  {
     "id": "229155-20261216225100",
     "inmateNumber": "229155",
     "name": "TAYLOR, HEATHER NICOLE",
@@ -5276,12 +5310,12 @@
         "warrantNumber": "6A0241786"
       }
     ],
-    "status": "in_custody",
+    "status": "released",
     "firstSeen": "2026-11-28T15:49:14",
-    "releasedAt": null,
+    "releasedAt": "2026-12-17T05:30:00",
     "baseline": false,
-    "releasedTo": null,
-    "releaseSource": null
+    "releasedTo": "SELF",
+    "releaseSource": "official"
   },
   {
     "id": "423866-20261128105700",
