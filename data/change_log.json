@@ -18,12 +18,12 @@
         "warrantNumber": "6A0450393"
       }
     ],
-    "status": "in_custody",
+    "status": "released",
     "firstSeen": "2026-12-16T19:32:16",
-    "releasedAt": null,
+    "releasedAt": "2026-12-16T19:28:53",
     "baseline": false,
-    "releasedTo": null,
-    "releaseSource": null
+    "releasedTo": "SELF (BAIL)",
+    "releaseSource": "official"
   },
   {
     "id": "412767-20261216101400",
@@ -2738,13 +2738,23 @@
     "bondTotal": 25000,
     "charges": [
       {
+        "description": "OTHER AGENCY HOLD",
+        "arrestDate": "2026-12-05T12:15:00",
+        "arrestingAgency": "CENT",
+        "court": "OSC",
+        "billingAgency": "OTAG",
+        "bondType": "No Bail",
+        "bondAmount": null,
+        "warrantNumber": "2610063308"
+      },
+      {
         "description": "MAL MISCH 2ND/risk of pub service interu",
         "arrestDate": "2026-12-05T12:15:00",
         "arrestingAgency": "CENT",
         "court": "SUP",
         "billingAgency": "LCSC",
-        "bondType": "Cash or Bond",
-        "bondAmount": 25000,
+        "bondType": "Released by Court",
+        "bondAmount": null,
         "warrantNumber": "2610063621"
       }
     ],
@@ -8718,12 +8728,12 @@
         "warrantNumber": "6A0428358"
       }
     ],
-    "status": "in_custody",
+    "status": "released",
     "firstSeen": "2026-11-14T13:49:20",
-    "releasedAt": null,
+    "releasedAt": "2026-12-16T19:45:00",
     "baseline": false,
-    "releasedTo": null,
-    "releaseSource": null
+    "releasedTo": "SELF",
+    "releaseSource": "official"
   },
   {
     "id": "423568-20261114074000",
