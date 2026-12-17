@@ -119,7 +119,7 @@
     "name": "RAYMER, AMANDA SARAH",
     "bookedAt": "2026-12-15T20:37:00",
     "arrestingAgency": "MORT",
-    "bondTotal": null,
+    "bondTotal": 25000,
     "charges": [
       {
         "description": "BURG 2ND/DAY/ATT FORCE ENT",
@@ -127,9 +127,9 @@
         "arrestingAgency": "MORT",
         "court": "SUP",
         "billingAgency": "LCSC",
-        "bondType": "No Bail",
+        "bondType": "Released by Court",
         "bondAmount": null,
-        "warrantNumber": "W"
+        "warrantNumber": "NOT FILED"
       },
       {
         "description": "Identity Theft 1st",
@@ -137,9 +137,9 @@
         "arrestingAgency": "MORT",
         "court": "SUP",
         "billingAgency": "LCSC",
-        "bondType": "Included",
+        "bondType": "Released by Court",
         "bondAmount": null,
-        "warrantNumber": "W"
+        "warrantNumber": "NOT FILED"
       },
       {
         "description": "POSESSION DRUGS/PRIS",
@@ -147,9 +147,39 @@
         "arrestingAgency": "MORT",
         "court": "SUP",
         "billingAgency": "LCSC",
+        "bondType": "Cash or Bond",
+        "bondAmount": 25000,
+        "warrantNumber": "2610065321"
+      },
+      {
+        "description": "ID Theft II",
+        "arrestDate": "2026-12-15T20:37:00",
+        "arrestingAgency": "MORT",
+        "court": "SUP",
+        "billingAgency": "LCSC",
         "bondType": "Included",
         "bondAmount": null,
-        "warrantNumber": "W"
+        "warrantNumber": "2610065321"
+      },
+      {
+        "description": "CRIM ATEMPT MIS.",
+        "arrestDate": "2026-12-15T20:37:00",
+        "arrestingAgency": "MORT",
+        "court": "SUP",
+        "billingAgency": "LCSC",
+        "bondType": "Included",
+        "bondAmount": null,
+        "warrantNumber": "CRIM"
+      },
+      {
+        "description": "POSS WEAPON BY PRISIONER",
+        "arrestDate": "2026-12-15T20:37:00",
+        "arrestingAgency": "MORT",
+        "court": "SUP",
+        "billingAgency": "LCSC",
+        "bondType": "Included",
+        "bondAmount": null,
+        "warrantNumber": "2610065321"
       }
     ],
     "status": "in_custody",
@@ -21467,8 +21497,8 @@
         "arrestingAgency": "LCSO",
         "court": "SUP",
         "billingAgency": "LCSC",
-        "bondType": "Cash or Bond",
-        "bondAmount": 250000,
+        "bondType": "Serving Time",
+        "bondAmount": null,
         "warrantNumber": "2610056121"
       },
       {
@@ -26885,9 +26915,9 @@
         "arrestingAgency": "LCSO",
         "court": "SUP",
         "billingAgency": "LCSC",
-        "bondType": "Cash or Bond",
-        "bondAmount": 500000,
-        "warrantNumber": "2510043921"
+        "bondType": "Dismissed",
+        "bondAmount": null,
+        "warrantNumber": "DISMISSED"
       },
       {
         "description": "UNLAWFUL IMPRISONMENT - RESTRAIN",
@@ -26897,7 +26927,27 @@
         "billingAgency": "LCSC",
         "bondType": "Dismissed",
         "bondAmount": null,
-        "warrantNumber": "dismissed"
+        "warrantNumber": "2510043921"
+      },
+      {
+        "description": "ASSLT 3rd DEGREE (Subs pain/suffering)",
+        "arrestDate": "2025-07-13T22:56:00",
+        "arrestingAgency": "LCSO",
+        "court": "SUP",
+        "billingAgency": "LCSC",
+        "bondType": "Transferred to Prison",
+        "bondAmount": null,
+        "warrantNumber": "2510043921"
+      },
+      {
+        "description": "ASSAULT 4TH DV - Prev Conv Intimate Partner",
+        "arrestDate": "2025-07-13T22:56:00",
+        "arrestingAgency": "LCSO",
+        "court": "SUP",
+        "billingAgency": "LCSC",
+        "bondType": "Transferred to Prison",
+        "bondAmount": null,
+        "warrantNumber": "2510043921"
       }
     ],
     "status": "in_custody",
