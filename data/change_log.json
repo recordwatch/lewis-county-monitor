@@ -83,7 +83,7 @@
     "name": "HAMILTON, RUSSELL LEE",
     "bookedAt": "2026-12-15T20:50:00",
     "arrestingAgency": "LCSO",
-    "bondTotal": 6100,
+    "bondTotal": 5000,
     "charges": [
       {
         "description": "DWLS 3RD DEGREE/FTA",
@@ -92,7 +92,7 @@
         "court": "LCD",
         "billingAgency": "LC",
         "bondType": "Cash or Bond",
-        "bondAmount": 5100,
+        "bondAmount": 2500,
         "warrantNumber": "5A0891041"
       },
       {
@@ -102,7 +102,7 @@
         "court": "LCD",
         "billingAgency": "LC",
         "bondType": "Cash or Bond",
-        "bondAmount": 1000,
+        "bondAmount": 2500,
         "warrantNumber": "6A0446220"
       }
     ],
@@ -263,7 +263,7 @@
         "billingAgency": "LCSC",
         "bondType": "No Bail",
         "bondAmount": null,
-        "warrantNumber": "W"
+        "warrantNumber": "2610065221"
       }
     ],
     "status": "in_custody",
@@ -8299,7 +8299,7 @@
         "arrestingAgency": "LCSO",
         "court": "SUP",
         "billingAgency": "LCSC",
-        "bondType": "Included",
+        "bondType": "Released by Court",
         "bondAmount": null,
         "warrantNumber": "2610060621"
       },
@@ -8309,8 +8309,8 @@
         "arrestingAgency": "LCSO",
         "court": "WLM",
         "billingAgency": "WINL",
-        "bondType": "Cash or Bond",
-        "bondAmount": 3000,
+        "bondType": "Released by Court",
+        "bondAmount": null,
         "warrantNumber": "6A0379547"
       },
       {
@@ -8319,7 +8319,7 @@
         "arrestingAgency": "LCSO",
         "court": "WLM",
         "billingAgency": "WINL",
-        "bondType": "Included",
+        "bondType": "Released by Court",
         "bondAmount": null,
         "warrantNumber": "6A0379547"
       },
@@ -8339,8 +8339,8 @@
         "arrestingAgency": "LCSO",
         "court": "SUP",
         "billingAgency": "LCSC",
-        "bondType": "Cash or Bond",
-        "bondAmount": 75000,
+        "bondType": "Released by Court",
+        "bondAmount": null,
         "warrantNumber": "2610060621"
       },
       {
@@ -8349,7 +8349,7 @@
         "arrestingAgency": "LCSO",
         "court": "SUP",
         "billingAgency": "LCSC",
-        "bondType": "Included",
+        "bondType": "Released by Court",
         "bondAmount": null,
         "warrantNumber": "2610060621"
       },
@@ -9791,7 +9791,7 @@
         "arrestingAgency": "JAIL",
         "court": "LCD",
         "billingAgency": "LC",
-        "bondType": "No Bail",
+        "bondType": "Released by Court",
         "bondAmount": null,
         "warrantNumber": "24Y316"
       },
@@ -9801,7 +9801,7 @@
         "arrestingAgency": "JAIL",
         "court": "LCD",
         "billingAgency": "LC",
-        "bondType": "Included",
+        "bondType": "Released by Court",
         "bondAmount": null,
         "warrantNumber": "24Y316"
       },
