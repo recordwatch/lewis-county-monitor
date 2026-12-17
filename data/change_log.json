@@ -93,16 +93,26 @@
     "name": "TAYLOR, HEATHER NICOLE",
     "bookedAt": "2026-12-16T22:51:00",
     "arrestingAgency": "WASH",
-    "bondTotal": null,
+    "bondTotal": 50000,
     "charges": [
       {
         "description": "DUI",
         "arrestDate": "2026-12-16T22:51:00",
         "arrestingAgency": "WASH",
         "court": "LCD",
-        "billingAgency": "WSP",
+        "billingAgency": "LC",
         "bondType": "No Bail",
         "bondAmount": null,
+        "warrantNumber": "6A0019490"
+      },
+      {
+        "description": "DUI",
+        "arrestDate": "2026-12-16T22:51:00",
+        "arrestingAgency": "WASH",
+        "court": "LCD",
+        "billingAgency": "WSP",
+        "bondType": "Cash or Bond",
+        "bondAmount": 50000,
         "warrantNumber": "T00899644"
       }
     ],
@@ -119,7 +129,7 @@
     "name": "MCKEE, DOUGLAS BRIAN",
     "bookedAt": "2026-12-16T16:57:00",
     "arrestingAgency": "WASH",
-    "bondTotal": 6500,
+    "bondTotal": 5000,
     "charges": [
       {
         "description": "DWLS 3RD DEGREE",
@@ -137,8 +147,8 @@
         "arrestingAgency": "WASH",
         "court": "LCD",
         "billingAgency": "WSP",
-        "bondType": "Cash or Bond",
-        "bondAmount": 1000,
+        "bondType": "Included",
+        "bondAmount": null,
         "warrantNumber": "T01034769"
       },
       {
@@ -147,8 +157,8 @@
         "arrestingAgency": "WASH",
         "court": "LCD",
         "billingAgency": "WSP",
-        "bondType": "Cash or Bond",
-        "bondAmount": 500,
+        "bondType": "Included",
+        "bondAmount": null,
         "warrantNumber": "T01034769"
       }
     ],

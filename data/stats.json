@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-17T14:17:15",
+  "generatedAt": "2026-12-17T14:32:18",
   "monitoringSince": "2026-10-10T15:40:09",
   "totals": {
     "bookingsTracked": 755,
@@ -163,7 +163,7 @@
   "topCharges": [
     {
       "name": "DUI",
-      "count": 123,
+      "count": 124,
       "pct": 8
     },
     {
@@ -333,7 +333,7 @@
     },
     {
       "name": "LCD",
-      "count": 520,
+      "count": 521,
       "pct": 34.3,
       "label": "Lewis County District Court"
     },
@@ -457,13 +457,13 @@
   "bondTypes": [
     {
       "name": "Cash or Bond",
-      "count": 431,
-      "pct": 28.3
+      "count": 430,
+      "pct": 28.2
     },
     {
       "name": "Included",
-      "count": 260,
-      "pct": 17
+      "count": 262,
+      "pct": 17.2
     },
     {
       "name": "Serving Time",
@@ -550,11 +550,11 @@
     "currentLongestDaysHeld": 830.9
   },
   "bond": {
-    "withBond": 97,
-    "noBond": 35,
+    "withBond": 98,
+    "noBond": 34,
     "medianBond": 50000,
     "maxBond": 3000000,
-    "totalBond": 20377450
+    "totalBond": 20425950
   },
   "chargesPerBooking": 2
 }
