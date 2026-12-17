@@ -1,5 +1,29 @@
 [
   {
+    "id": "187296-20261217064200",
+    "inmateNumber": "187296",
+    "name": "BRENNAN, SHILA KATHLEEN",
+    "bookedAt": "2026-12-17T06:42:00",
+    "arrestingAgency": "CENT",
+    "bondTotal": null,
+    "charges": [
+      {
+        "description": "BURGLARY 2ND",
+        "arrestDate": "2026-12-17T06:42:00",
+        "arrestingAgency": "CENT",
+        "court": null,
+        "billingAgency": null,
+        "bondType": null,
+        "bondAmount": null,
+        "warrantNumber": null
+      }
+    ],
+    "status": "in_custody",
+    "firstSeen": "2026-12-17T09:49:16",
+    "releasedAt": null,
+    "baseline": false
+  },
+  {
     "id": "71459-20261217011500",
     "inmateNumber": "71459",
     "name": "CHOWN, MICHAEL RYAN",
@@ -230,12 +254,12 @@
         "warrantNumber": "T00435572"
       }
     ],
-    "status": "in_custody",
+    "status": "released",
     "firstSeen": "2026-12-16T12:17:17",
-    "releasedAt": null,
+    "releasedAt": "2026-12-17T10:00:00",
     "baseline": false,
-    "releasedTo": null,
-    "releaseSource": null
+    "releasedTo": "SELF",
+    "releaseSource": "official"
   },
   {
     "id": "418402-20261216100000",

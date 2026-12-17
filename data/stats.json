@@ -1,10 +1,10 @@
 {
-  "generatedAt": "2026-12-17T09:32:18",
+  "generatedAt": "2026-12-17T09:49:16",
   "monitoringSince": "2026-10-10T15:40:09",
   "totals": {
-    "bookingsTracked": 753,
-    "bookingsObserved": 604,
-    "releasesObserved": 621,
+    "bookingsTracked": 754,
+    "bookingsObserved": 605,
+    "releasesObserved": 622,
     "inCustody": 132,
     "uniquePeople": 683
   },
@@ -156,8 +156,8 @@
     },
     {
       "date": "2026-12-17",
-      "booked": 1,
-      "released": 1
+      "booked": 2,
+      "released": 2
     }
   ],
   "topCharges": [
@@ -277,8 +277,8 @@
     },
     {
       "name": "CENT",
-      "count": 164,
-      "pct": 21.8,
+      "count": 165,
+      "pct": 21.9,
       "label": "Centralia Police"
     },
     {
@@ -395,7 +395,7 @@
   "releasedTo": [
     {
       "name": "SELF",
-      "count": 484,
+      "count": 485,
       "pct": 79.1
     },
     {
@@ -517,7 +517,7 @@
     }
   ],
   "stay": {
-    "releasedCount": 621,
+    "releasedCount": 622,
     "medianDays": 2.5,
     "meanDays": 13.9,
     "buckets": [
@@ -527,7 +527,7 @@
       },
       {
         "label": "1–3 days",
-        "count": 179
+        "count": 180
       },
       {
         "label": "3–7 days",
