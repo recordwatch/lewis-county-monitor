@@ -67,7 +67,7 @@
     "name": "MONTES, VALENTINE",
     "bookedAt": "2026-12-18T04:19:00",
     "arrestingAgency": "WASH",
-    "bondTotal": null,
+    "bondTotal": 250000,
     "charges": [
       {
         "description": "DUI",
@@ -75,8 +75,8 @@
         "arrestingAgency": "WASH",
         "court": "LCD",
         "billingAgency": "WSP",
-        "bondType": "No Bail",
-        "bondAmount": null,
+        "bondType": "Cash or Bond",
+        "bondAmount": 250000,
         "warrantNumber": "T01053577"
       }
     ],
@@ -319,8 +319,8 @@
         "arrestingAgency": "LCSO",
         "court": "LCD",
         "billingAgency": "LC",
-        "bondType": "Cash or Bond",
-        "bondAmount": 1000,
+        "bondType": "No Bail",
+        "bondAmount": null,
         "warrantNumber": "6A0426027"
       }
     ],
