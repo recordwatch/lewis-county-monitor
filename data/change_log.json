@@ -158,12 +158,12 @@
         "warrantNumber": "6A0453140"
       }
     ],
-    "status": "in_custody",
+    "status": "released",
     "firstSeen": "2026-12-18T01:32:22",
-    "releasedAt": null,
+    "releasedAt": "2026-12-18T14:56:43",
     "baseline": false,
-    "releasedTo": null,
-    "releaseSource": null
+    "releasedTo": "SELF",
+    "releaseSource": "official"
   },
   {
     "id": "186610-20261217212400",
