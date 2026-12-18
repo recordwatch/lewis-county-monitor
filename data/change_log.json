@@ -1,5 +1,39 @@
 [
   {
+    "id": "219586-20261218093000",
+    "inmateNumber": "219586",
+    "name": "ISGUERRA, DAVID",
+    "bookedAt": "2026-12-18T09:30:00",
+    "arrestingAgency": "WASH",
+    "bondTotal": 1500,
+    "charges": [
+      {
+        "description": "DWLS 3RD DEGREE",
+        "arrestDate": "2026-12-18T09:30:00",
+        "arrestingAgency": "WASH",
+        "court": "LCD",
+        "billingAgency": "WSP",
+        "bondType": "Cash or Bond",
+        "bondAmount": 500,
+        "warrantNumber": "T01030410"
+      },
+      {
+        "description": "Drive w/o req ignition intrlck",
+        "arrestDate": "2026-12-18T09:30:00",
+        "arrestingAgency": "WASH",
+        "court": "LCD",
+        "billingAgency": "WSP",
+        "bondType": "Cash or Bond",
+        "bondAmount": 1000,
+        "warrantNumber": "T01030410"
+      }
+    ],
+    "status": "in_custody",
+    "firstSeen": "2026-12-18T10:17:21",
+    "releasedAt": null,
+    "baseline": false
+  },
+  {
     "id": "154995-20261218030200",
     "inmateNumber": "154995",
     "name": "JACKSON, DARRELL RAY",
