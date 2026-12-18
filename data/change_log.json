@@ -1,5 +1,29 @@
 [
   {
+    "id": "351327-20261217120800",
+    "inmateNumber": "351327",
+    "name": "LEE, MELODY JEAN",
+    "bookedAt": "2026-12-17T12:08:00",
+    "arrestingAgency": "TOLE",
+    "bondTotal": null,
+    "charges": [
+      {
+        "description": "HARASS TELEPHONE CAL/FTA",
+        "arrestDate": "2026-12-17T12:08:00",
+        "arrestingAgency": "TOLE",
+        "court": null,
+        "billingAgency": null,
+        "bondType": null,
+        "bondAmount": null,
+        "warrantNumber": null
+      }
+    ],
+    "status": "in_custody",
+    "firstSeen": "2026-12-17T19:32:27",
+    "releasedAt": null,
+    "baseline": false
+  },
+  {
     "id": "424317-20261217084300",
     "inmateNumber": "424317",
     "name": "AUSTIN, JORDAN CHRISTOPHER RYAN",

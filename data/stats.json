@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-17T19:17:26",
+  "generatedAt": "2026-12-17T19:32:27",
   "monitoringSince": "2026-10-10T15:40:09",
   "totals": {
-    "bookingsTracked": 755,
-    "bookingsObserved": 606,
+    "bookingsTracked": 756,
+    "bookingsObserved": 607,
     "releasesObserved": 624,
-    "inCustody": 131,
-    "uniquePeople": 684
+    "inCustody": 132,
+    "uniquePeople": 685
   },
   "bookingsByDay": [
     {
@@ -156,7 +156,7 @@
     },
     {
       "date": "2026-12-17",
-      "booked": 3,
+      "booked": 4,
       "released": 4
     }
   ],
@@ -214,12 +214,12 @@
     {
       "name": "RESISTING ARREST",
       "count": 27,
-      "pct": 1.8
+      "pct": 1.7
     },
     {
       "name": "ASSAULT 4TH DV",
       "count": 27,
-      "pct": 1.8
+      "pct": 1.7
     },
     {
       "name": "OBSTRUCTING A LAW ENFORCE OFCR",
@@ -319,8 +319,8 @@
     },
     {
       "name": "TOLE",
-      "count": 2,
-      "pct": 0.3,
+      "count": 3,
+      "pct": 0.4,
       "label": "TOLE"
     }
   ],
@@ -546,12 +546,12 @@
         "count": 21
       }
     ],
-    "currentMedianDaysHeld": 36.1,
+    "currentMedianDaysHeld": 35.7,
     "currentLongestDaysHeld": 831.1
   },
   "bond": {
     "withBond": 98,
-    "noBond": 33,
+    "noBond": 34,
     "medianBond": 50000,
     "maxBond": 3000000,
     "totalBond": 20425950
