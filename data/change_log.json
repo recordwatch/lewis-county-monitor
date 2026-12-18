@@ -1,5 +1,77 @@
 [
   {
+    "id": "73648-20261217222000",
+    "inmateNumber": "73648",
+    "name": "THAYER, DONALD LEEROY",
+    "bookedAt": "2026-12-17T22:20:00",
+    "arrestingAgency": "CHEH",
+    "bondTotal": null,
+    "charges": [
+      {
+        "description": "ESC COMMUNITY CUSTODY/FTA",
+        "arrestDate": "2026-12-17T22:20:00",
+        "arrestingAgency": "CHEH",
+        "court": "DOC",
+        "billingAgency": "SCON",
+        "bondType": "Serving Time",
+        "bondAmount": null,
+        "warrantNumber": "447603 12-17-26"
+      }
+    ],
+    "status": "in_custody",
+    "firstSeen": "2026-12-18T00:17:19",
+    "releasedAt": null,
+    "baseline": false
+  },
+  {
+    "id": "186610-20261217212400",
+    "inmateNumber": "186610",
+    "name": "HILL, BRYAN JACOB",
+    "bookedAt": "2026-12-17T21:24:00",
+    "arrestingAgency": "CHEH",
+    "bondTotal": null,
+    "charges": [
+      {
+        "description": "CRIM TRESPASS 1ST",
+        "arrestDate": "2026-12-17T21:24:00",
+        "arrestingAgency": "CHEH",
+        "court": null,
+        "billingAgency": null,
+        "bondType": null,
+        "bondAmount": null,
+        "warrantNumber": null
+      }
+    ],
+    "status": "in_custody",
+    "firstSeen": "2026-12-18T00:17:19",
+    "releasedAt": null,
+    "baseline": false
+  },
+  {
+    "id": "424339-20261217191600",
+    "inmateNumber": "424339",
+    "name": "PHILLIPS, ADAM WAYNE",
+    "bookedAt": "2026-12-17T19:16:00",
+    "arrestingAgency": "CENT",
+    "bondTotal": null,
+    "charges": [
+      {
+        "description": "MAL MISCH 3RD DV",
+        "arrestDate": "2026-12-17T19:16:00",
+        "arrestingAgency": "CENT",
+        "court": null,
+        "billingAgency": null,
+        "bondType": null,
+        "bondAmount": null,
+        "warrantNumber": null
+      }
+    ],
+    "status": "in_custody",
+    "firstSeen": "2026-12-18T00:17:19",
+    "releasedAt": null,
+    "baseline": false
+  },
+  {
     "id": "130352-20261217160600",
     "inmateNumber": "130352",
     "name": "MOHR, ISAIAH EUGENE",

@@ -1,19 +1,14 @@
 {
-  "generatedAt": "2026-12-17T23:49:19",
+  "generatedAt": "2026-12-18T00:17:19",
   "monitoringSince": "2026-10-10T15:40:09",
   "totals": {
-    "bookingsTracked": 762,
-    "bookingsObserved": 613,
+    "bookingsTracked": 765,
+    "bookingsObserved": 616,
     "releasesObserved": 630,
-    "inCustody": 132,
-    "uniquePeople": 689
+    "inCustody": 135,
+    "uniquePeople": 690
   },
   "bookingsByDay": [
-    {
-      "date": "2026-11-18",
-      "booked": 13,
-      "released": 17
-    },
     {
       "date": "2026-11-19",
       "booked": 12,
@@ -156,8 +151,13 @@
     },
     {
       "date": "2026-12-17",
-      "booked": 10,
+      "booked": 13,
       "released": 4
+    },
+    {
+      "date": "2026-12-18",
+      "booked": 0,
+      "released": 6
     }
   ],
   "topCharges": [
@@ -194,12 +194,12 @@
     {
       "name": "ASSAULT 4TH DEGREE/DV",
       "count": 38,
-      "pct": 2.5
+      "pct": 2.4
     },
     {
       "name": "POSS of Controlled Substance-Gross Misdemeanor/FTA",
       "count": 38,
-      "pct": 2.5
+      "pct": 2.4
     },
     {
       "name": "Protection Order Violation",
@@ -247,6 +247,11 @@
       "pct": 1.1
     },
     {
+      "name": "CRIM TRESPASS 1ST",
+      "count": 16,
+      "pct": 1
+    },
+    {
       "name": "DUI/FTA",
       "count": 16,
       "pct": 1
@@ -255,42 +260,37 @@
       "name": "DWLS 2ND DEGREE",
       "count": 16,
       "pct": 1
-    },
-    {
-      "name": "HARRASSMENT-DEATH THREAT",
-      "count": 16,
-      "pct": 1
     }
   ],
   "topAgencies": [
     {
       "name": "LCSO",
       "count": 187,
-      "pct": 24.6,
+      "pct": 24.5,
       "label": "Lewis County Sheriff's Office"
     },
     {
       "name": "JAIL",
       "count": 173,
-      "pct": 22.7,
+      "pct": 22.6,
       "label": "Lewis County Jail"
     },
     {
       "name": "CENT",
-      "count": 166,
-      "pct": 21.8,
+      "count": 167,
+      "pct": 21.9,
       "label": "Centralia Police"
     },
     {
       "name": "WASH",
       "count": 98,
-      "pct": 12.9,
+      "pct": 12.8,
       "label": "Washington State Patrol"
     },
     {
       "name": "CHEH",
-      "count": 84,
-      "pct": 11,
+      "count": 86,
+      "pct": 11.3,
       "label": "Chehalis Police"
     },
     {
@@ -357,8 +357,8 @@
     },
     {
       "name": "DOC",
-      "count": 37,
-      "pct": 2.4,
+      "count": 38,
+      "pct": 2.5,
       "label": "Dept. of Corrections"
     },
     {
@@ -467,7 +467,7 @@
     },
     {
       "name": "Serving Time",
-      "count": 242,
+      "count": 243,
       "pct": 15.8
     },
     {
@@ -546,12 +546,12 @@
         "count": 25
       }
     ],
-    "currentMedianDaysHeld": 30.1,
+    "currentMedianDaysHeld": 29.6,
     "currentLongestDaysHeld": 831.3
   },
   "bond": {
     "withBond": 95,
-    "noBond": 37,
+    "noBond": 40,
     "medianBond": 50000,
     "maxBond": 3000000,
     "totalBond": 19327950
