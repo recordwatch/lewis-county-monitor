@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-18T13:49:20",
+  "generatedAt": "2026-12-18T14:17:36",
   "monitoringSince": "2026-10-10T15:40:09",
   "totals": {
     "bookingsTracked": 770,
@@ -457,8 +457,8 @@
   "bondTypes": [
     {
       "name": "Cash or Bond",
-      "count": 435,
-      "pct": 28.2
+      "count": 434,
+      "pct": 28.1
     },
     {
       "name": "Included",
@@ -472,8 +472,8 @@
     },
     {
       "name": "No Bail",
-      "count": 213,
-      "pct": 13.8
+      "count": 214,
+      "pct": 13.9
     },
     {
       "name": "Released by Court",

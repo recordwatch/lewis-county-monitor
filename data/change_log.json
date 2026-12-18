@@ -25287,8 +25287,8 @@
         "arrestingAgency": "LCSO",
         "court": "SUP",
         "billingAgency": "LCSC",
-        "bondType": "Cash or Bond",
-        "bondAmount": 500000,
+        "bondType": "No Bail",
+        "bondAmount": null,
         "warrantNumber": "2610044521"
       }
     ],
