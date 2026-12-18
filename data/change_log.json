@@ -37,17 +37,19 @@
         "description": "DRUG COURT SANCTIONS",
         "arrestDate": "2026-12-17T15:33:00",
         "arrestingAgency": "LCSO",
-        "court": null,
-        "billingAgency": null,
-        "bondType": null,
+        "court": "SUP",
+        "billingAgency": "DRC",
+        "bondType": "No Bail",
         "bondAmount": null,
-        "warrantNumber": null
+        "warrantNumber": "2510040421"
       }
     ],
     "status": "in_custody",
     "firstSeen": "2026-12-17T22:49:21",
     "releasedAt": null,
-    "baseline": false
+    "baseline": false,
+    "releasedTo": null,
+    "releaseSource": null
   },
   {
     "id": "102507-20261217134000",
@@ -22238,12 +22240,12 @@
         "warrantNumber": "2610053121"
       }
     ],
-    "status": "in_custody",
+    "status": "released",
     "firstSeen": "2026-10-10T15:40:09",
-    "releasedAt": null,
+    "releasedAt": "2026-12-18T08:30:00",
     "baseline": true,
-    "releasedTo": null,
-    "releaseSource": null
+    "releasedTo": "CHAIN TO PRISON",
+    "releaseSource": "official"
   },
   {
     "id": "35051-20261003161500",
@@ -25702,12 +25704,12 @@
         "warrantNumber": null
       }
     ],
-    "status": "in_custody",
+    "status": "released",
     "firstSeen": "2026-10-10T15:40:09",
-    "releasedAt": null,
+    "releasedAt": "2026-12-18T08:30:00",
     "baseline": true,
-    "releasedTo": null,
-    "releaseSource": null
+    "releasedTo": "CHAIN TO PRISON",
+    "releaseSource": "official"
   },
   {
     "id": "313628-20260803151800",
@@ -27148,12 +27150,12 @@
         "warrantNumber": "2510076421"
       }
     ],
-    "status": "in_custody",
+    "status": "released",
     "firstSeen": "2026-10-10T15:40:09",
-    "releasedAt": null,
+    "releasedAt": "2026-12-18T08:30:00",
     "baseline": true,
-    "releasedTo": null,
-    "releaseSource": null
+    "releasedTo": "CHAIN TO PRISON",
+    "releaseSource": "official"
   },
   {
     "id": "44801-20251127195500",
@@ -27408,12 +27410,12 @@
         "warrantNumber": "2510043921"
       }
     ],
-    "status": "in_custody",
+    "status": "released",
     "firstSeen": "2026-10-10T15:40:09",
-    "releasedAt": null,
+    "releasedAt": "2026-12-18T08:30:00",
     "baseline": true,
-    "releasedTo": null,
-    "releaseSource": null
+    "releasedTo": "CHAIN TO PRISON",
+    "releaseSource": "official"
   },
   {
     "id": "47371-20250530123000",
