@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-18T00:17:19",
+  "generatedAt": "2026-12-18T00:32:21",
   "monitoringSince": "2026-10-10T15:40:09",
   "totals": {
     "bookingsTracked": 765,
@@ -345,8 +345,8 @@
     },
     {
       "name": "CSM",
-      "count": 93,
-      "pct": 6.1,
+      "count": 94,
+      "pct": 6.2,
       "label": "Chehalis Municipal Court"
     },
     {
@@ -457,8 +457,8 @@
   "bondTypes": [
     {
       "name": "Cash or Bond",
-      "count": 430,
-      "pct": 28
+      "count": 431,
+      "pct": 28.1
     },
     {
       "name": "Included",
@@ -483,7 +483,7 @@
     {
       "name": "Appearance Bond",
       "count": 56,
-      "pct": 3.7
+      "pct": 3.6
     },
     {
       "name": "Transferred to Prison",
@@ -550,11 +550,11 @@
     "currentLongestDaysHeld": 831.3
   },
   "bond": {
-    "withBond": 95,
-    "noBond": 40,
+    "withBond": 96,
+    "noBond": 39,
     "medianBond": 50000,
     "maxBond": 3000000,
-    "totalBond": 19327950
+    "totalBond": 19328950
   },
   "chargesPerBooking": 2
 }

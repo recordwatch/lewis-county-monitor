@@ -21,7 +21,9 @@
     "status": "in_custody",
     "firstSeen": "2026-12-18T00:17:19",
     "releasedAt": null,
-    "baseline": false
+    "baseline": false,
+    "releasedTo": null,
+    "releaseSource": null
   },
   {
     "id": "186610-20261217212400",
@@ -29,23 +31,25 @@
     "name": "HILL, BRYAN JACOB",
     "bookedAt": "2026-12-17T21:24:00",
     "arrestingAgency": "CHEH",
-    "bondTotal": null,
+    "bondTotal": 1000,
     "charges": [
       {
         "description": "CRIM TRESPASS 1ST",
         "arrestDate": "2026-12-17T21:24:00",
         "arrestingAgency": "CHEH",
-        "court": null,
-        "billingAgency": null,
-        "bondType": null,
-        "bondAmount": null,
-        "warrantNumber": null
+        "court": "CSM",
+        "billingAgency": "CHEH",
+        "bondType": "Cash or Bond",
+        "bondAmount": 1000,
+        "warrantNumber": "6A0453150"
       }
     ],
     "status": "in_custody",
     "firstSeen": "2026-12-18T00:17:19",
     "releasedAt": null,
-    "baseline": false
+    "baseline": false,
+    "releasedTo": null,
+    "releaseSource": null
   },
   {
     "id": "424339-20261217191600",
@@ -69,7 +73,9 @@
     "status": "in_custody",
     "firstSeen": "2026-12-18T00:17:19",
     "releasedAt": null,
-    "baseline": false
+    "baseline": false,
+    "releasedTo": null,
+    "releaseSource": null
   },
   {
     "id": "130352-20261217160600",
