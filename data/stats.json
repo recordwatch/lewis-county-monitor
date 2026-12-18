@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-17T22:32:21",
+  "generatedAt": "2026-12-17T22:49:21",
   "monitoringSince": "2026-10-10T15:40:09",
   "totals": {
-    "bookingsTracked": 761,
-    "bookingsObserved": 612,
+    "bookingsTracked": 762,
+    "bookingsObserved": 613,
     "releasesObserved": 624,
-    "inCustody": 137,
-    "uniquePeople": 688
+    "inCustody": 138,
+    "uniquePeople": 689
   },
   "bookingsByDay": [
     {
@@ -156,7 +156,7 @@
     },
     {
       "date": "2026-12-17",
-      "booked": 9,
+      "booked": 10,
       "released": 4
     }
   ],
@@ -242,12 +242,12 @@
       "pct": 1.1
     },
     {
-      "name": "DUI/FTA",
-      "count": 16,
-      "pct": 1
+      "name": "DRUG COURT SANCTIONS",
+      "count": 17,
+      "pct": 1.1
     },
     {
-      "name": "DRUG COURT SANCTIONS",
+      "name": "DUI/FTA",
       "count": 16,
       "pct": 1
     },
@@ -265,14 +265,14 @@
   "topAgencies": [
     {
       "name": "LCSO",
-      "count": 186,
-      "pct": 24.5,
+      "count": 187,
+      "pct": 24.6,
       "label": "Lewis County Sheriff's Office"
     },
     {
       "name": "JAIL",
       "count": 173,
-      "pct": 22.8,
+      "pct": 22.7,
       "label": "Lewis County Jail"
     },
     {
@@ -290,7 +290,7 @@
     {
       "name": "CHEH",
       "count": 84,
-      "pct": 11.1,
+      "pct": 11,
       "label": "Chehalis Police"
     },
     {
@@ -546,12 +546,12 @@
         "count": 21
       }
     ],
-    "currentMedianDaysHeld": 33.8,
+    "currentMedianDaysHeld": 33,
     "currentLongestDaysHeld": 831.3
   },
   "bond": {
     "withBond": 100,
-    "noBond": 37,
+    "noBond": 38,
     "medianBond": 50000,
     "maxBond": 3000000,
     "totalBond": 20427950

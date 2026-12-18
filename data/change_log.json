@@ -21,6 +21,32 @@
     "status": "in_custody",
     "firstSeen": "2026-12-17T22:32:21",
     "releasedAt": null,
+    "baseline": false,
+    "releasedTo": null,
+    "releaseSource": null
+  },
+  {
+    "id": "175805-20261217153300",
+    "inmateNumber": "175805",
+    "name": "DUBAY, JUSTIN MICHAEL",
+    "bookedAt": "2026-12-17T15:33:00",
+    "arrestingAgency": "LCSO",
+    "bondTotal": null,
+    "charges": [
+      {
+        "description": "DRUG COURT SANCTIONS",
+        "arrestDate": "2026-12-17T15:33:00",
+        "arrestingAgency": "LCSO",
+        "court": null,
+        "billingAgency": null,
+        "bondType": null,
+        "bondAmount": null,
+        "warrantNumber": null
+      }
+    ],
+    "status": "in_custody",
+    "firstSeen": "2026-12-17T22:49:21",
+    "releasedAt": null,
     "baseline": false
   },
   {
