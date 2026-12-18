@@ -78,6 +78,30 @@
     "releaseSource": null
   },
   {
+    "id": "328204-20261217100000",
+    "inmateNumber": "328204",
+    "name": "RODGERS, CLARENCE J",
+    "bookedAt": "2026-12-17T10:00:00",
+    "arrestingAgency": "JAIL",
+    "bondTotal": null,
+    "charges": [
+      {
+        "description": "Mental Health Sanctions",
+        "arrestDate": "2026-12-17T10:00:00",
+        "arrestingAgency": "JAIL",
+        "court": "SUP",
+        "billingAgency": "LCSC",
+        "bondType": "Serving Time",
+        "bondAmount": null,
+        "warrantNumber": "2610024521"
+      }
+    ],
+    "status": "in_custody",
+    "firstSeen": "2026-12-17T21:17:20",
+    "releasedAt": null,
+    "baseline": false
+  },
+  {
     "id": "424317-20261217084300",
     "inmateNumber": "424317",
     "name": "AUSTIN, JORDAN CHRISTOPHER RYAN",
