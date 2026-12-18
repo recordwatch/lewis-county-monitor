@@ -1,11 +1,11 @@
 {
-  "generatedAt": "2026-12-18T11:49:22",
+  "generatedAt": "2026-12-18T12:17:27",
   "monitoringSince": "2026-10-10T15:40:09",
   "totals": {
-    "bookingsTracked": 769,
-    "bookingsObserved": 620,
+    "bookingsTracked": 770,
+    "bookingsObserved": 621,
     "releasesObserved": 630,
-    "inCustody": 139,
+    "inCustody": 140,
     "uniquePeople": 694
   },
   "bookingsByDay": [
@@ -156,7 +156,7 @@
     },
     {
       "date": "2026-12-18",
-      "booked": 3,
+      "booked": 4,
       "released": 6
     }
   ],
@@ -237,12 +237,12 @@
       "pct": 1.2
     },
     {
-      "name": "ASSAULT 4TH DEGREE",
-      "count": 17,
-      "pct": 1.1
+      "name": "DRUG COURT SANCTIONS",
+      "count": 18,
+      "pct": 1.2
     },
     {
-      "name": "DRUG COURT SANCTIONS",
+      "name": "ASSAULT 4TH DEGREE",
       "count": 17,
       "pct": 1.1
     },
@@ -266,19 +266,19 @@
     {
       "name": "LCSO",
       "count": 188,
-      "pct": 24.5,
+      "pct": 24.4,
       "label": "Lewis County Sheriff's Office"
     },
     {
       "name": "JAIL",
-      "count": 173,
-      "pct": 22.5,
+      "count": 174,
+      "pct": 22.6,
       "label": "Lewis County Jail"
     },
     {
       "name": "CENT",
       "count": 168,
-      "pct": 21.9,
+      "pct": 21.8,
       "label": "Centralia Police"
     },
     {
@@ -327,14 +327,14 @@
   "courts": [
     {
       "name": "SUP",
-      "count": 565,
-      "pct": 36.8,
+      "count": 566,
+      "pct": 36.9,
       "label": "Lewis County Superior Court"
     },
     {
       "name": "LCD",
       "count": 527,
-      "pct": 34.4,
+      "pct": 34.3,
       "label": "Lewis County District Court"
     },
     {
@@ -467,7 +467,7 @@
     },
     {
       "name": "Serving Time",
-      "count": 243,
+      "count": 244,
       "pct": 15.8
     },
     {
@@ -498,12 +498,12 @@
     {
       "name": "Amended",
       "count": 27,
-      "pct": 1.8
+      "pct": 1.7
     },
     {
       "name": "Released Time Served",
       "count": 27,
-      "pct": 1.8
+      "pct": 1.7
     },
     {
       "name": "Referred",
@@ -546,12 +546,12 @@
         "count": 25
       }
     ],
-    "currentMedianDaysHeld": 29.1,
+    "currentMedianDaysHeld": 28.4,
     "currentLongestDaysHeld": 831.8
   },
   "bond": {
     "withBond": 99,
-    "noBond": 40,
+    "noBond": 41,
     "medianBond": 50000,
     "maxBond": 3000000,
     "totalBond": 19331950

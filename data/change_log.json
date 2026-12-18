@@ -1,5 +1,29 @@
 [
   {
+    "id": "153344-20261218105000",
+    "inmateNumber": "153344",
+    "name": "CYR, JOHNNY RAY",
+    "bookedAt": "2026-12-18T10:50:00",
+    "arrestingAgency": "JAIL",
+    "bondTotal": null,
+    "charges": [
+      {
+        "description": "DRUG COURT SANCTIONS",
+        "arrestDate": "2026-12-18T10:50:00",
+        "arrestingAgency": "JAIL",
+        "court": "SUP",
+        "billingAgency": "DRC",
+        "bondType": "Serving Time",
+        "bondAmount": null,
+        "warrantNumber": "26-1-379-21"
+      }
+    ],
+    "status": "in_custody",
+    "firstSeen": "2026-12-18T12:17:27",
+    "releasedAt": null,
+    "baseline": false
+  },
+  {
     "id": "219586-20261218093000",
     "inmateNumber": "219586",
     "name": "ISGUERRA, DAVID",
