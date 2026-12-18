@@ -1,5 +1,29 @@
 [
   {
+    "id": "130352-20261217160600",
+    "inmateNumber": "130352",
+    "name": "MOHR, ISAIAH EUGENE",
+    "bookedAt": "2026-12-17T16:06:00",
+    "arrestingAgency": "CENT",
+    "bondTotal": 1000,
+    "charges": [
+      {
+        "description": "ASSAULT 4TH DEGREE",
+        "arrestDate": "2026-12-17T16:06:00",
+        "arrestingAgency": "CENT",
+        "court": "CNM",
+        "billingAgency": "CENT",
+        "bondType": "Cash or Bond",
+        "bondAmount": 1000,
+        "warrantNumber": "6A0453047"
+      }
+    ],
+    "status": "in_custody",
+    "firstSeen": "2026-12-17T22:32:21",
+    "releasedAt": null,
+    "baseline": false
+  },
+  {
     "id": "102507-20261217134000",
     "inmateNumber": "102507",
     "name": "GARLINGHOUSE, DAVID WILLIAM",
