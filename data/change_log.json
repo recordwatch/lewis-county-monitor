@@ -36,6 +36,30 @@
     "releaseSource": null
   },
   {
+    "id": "48454-20261218041900",
+    "inmateNumber": "48454",
+    "name": "MONTES, VALENTINE",
+    "bookedAt": "2026-12-18T04:19:00",
+    "arrestingAgency": "WASH",
+    "bondTotal": null,
+    "charges": [
+      {
+        "description": "DUI",
+        "arrestDate": "2026-12-18T04:19:00",
+        "arrestingAgency": "WASH",
+        "court": "LCD",
+        "billingAgency": "WSP",
+        "bondType": "No Bail",
+        "bondAmount": null,
+        "warrantNumber": "T01053577"
+      }
+    ],
+    "status": "in_custody",
+    "firstSeen": "2026-12-18T10:49:21",
+    "releasedAt": null,
+    "baseline": false
+  },
+  {
     "id": "154995-20261218030200",
     "inmateNumber": "154995",
     "name": "JACKSON, DARRELL RAY",
