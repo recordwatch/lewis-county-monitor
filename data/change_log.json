@@ -1,5 +1,29 @@
 [
   {
+    "id": "102507-20261217134000",
+    "inmateNumber": "102507",
+    "name": "GARLINGHOUSE, DAVID WILLIAM",
+    "bookedAt": "2026-12-17T13:40:00",
+    "arrestingAgency": "JAIL",
+    "bondTotal": null,
+    "charges": [
+      {
+        "description": "DWLS 3RD DEGREE",
+        "arrestDate": "2026-12-17T13:40:00",
+        "arrestingAgency": "JAIL",
+        "court": "LCD",
+        "billingAgency": "LC",
+        "bondType": "Serving Time",
+        "bondAmount": null,
+        "warrantNumber": "6A0418161"
+      }
+    ],
+    "status": "in_custody",
+    "firstSeen": "2026-12-17T21:32:21",
+    "releasedAt": null,
+    "baseline": false
+  },
+  {
     "id": "98288-20261217132500",
     "inmateNumber": "98288",
     "name": "WHITMIRE, GALEN ROBERT",
@@ -99,7 +123,9 @@
     "status": "in_custody",
     "firstSeen": "2026-12-17T21:17:20",
     "releasedAt": null,
-    "baseline": false
+    "baseline": false,
+    "releasedTo": null,
+    "releaseSource": null
   },
   {
     "id": "424317-20261217084300",

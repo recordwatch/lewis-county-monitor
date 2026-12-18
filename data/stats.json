@@ -1,11 +1,11 @@
 {
-  "generatedAt": "2026-12-17T21:17:20",
+  "generatedAt": "2026-12-17T21:32:21",
   "monitoringSince": "2026-10-10T15:40:09",
   "totals": {
-    "bookingsTracked": 759,
-    "bookingsObserved": 610,
+    "bookingsTracked": 760,
+    "bookingsObserved": 611,
     "releasesObserved": 624,
-    "inCustody": 135,
+    "inCustody": 136,
     "uniquePeople": 687
   },
   "bookingsByDay": [
@@ -156,7 +156,7 @@
     },
     {
       "date": "2026-12-17",
-      "booked": 7,
+      "booked": 8,
       "released": 4
     }
   ],
@@ -168,8 +168,8 @@
     },
     {
       "name": "DWLS 3RD DEGREE",
-      "count": 88,
-      "pct": 5.7
+      "count": 89,
+      "pct": 5.8
     },
     {
       "name": "OTHER AGENCY HOLD",
@@ -271,14 +271,14 @@
     },
     {
       "name": "JAIL",
-      "count": 172,
-      "pct": 22.7,
+      "count": 173,
+      "pct": 22.8,
       "label": "Lewis County Jail"
     },
     {
       "name": "CENT",
       "count": 165,
-      "pct": 21.8,
+      "pct": 21.7,
       "label": "Centralia Police"
     },
     {
@@ -328,12 +328,12 @@
     {
       "name": "SUP",
       "count": 564,
-      "pct": 37.1,
+      "pct": 37,
       "label": "Lewis County Superior Court"
     },
     {
       "name": "LCD",
-      "count": 522,
+      "count": 523,
       "pct": 34.3,
       "label": "Lewis County District Court"
     },
@@ -467,7 +467,7 @@
     },
     {
       "name": "Serving Time",
-      "count": 241,
+      "count": 242,
       "pct": 15.8
     },
     {
@@ -551,7 +551,7 @@
   },
   "bond": {
     "withBond": 99,
-    "noBond": 36,
+    "noBond": 37,
     "medianBond": 50000,
     "maxBond": 3000000,
     "totalBond": 20426950
