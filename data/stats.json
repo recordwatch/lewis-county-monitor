@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-18T03:32:21",
+  "generatedAt": "2026-12-18T03:49:30",
   "monitoringSince": "2026-10-10T15:40:09",
   "totals": {
     "bookingsTracked": 766,
@@ -173,8 +173,8 @@
     },
     {
       "name": "OTHER AGENCY HOLD",
-      "count": 78,
-      "pct": 5
+      "count": 79,
+      "pct": 5.1
     },
     {
       "name": "POSS of Controlled Substance",
