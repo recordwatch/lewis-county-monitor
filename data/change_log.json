@@ -311,7 +311,7 @@
     "name": "WHITMIRE, GALEN ROBERT",
     "bookedAt": "2026-12-17T13:25:00",
     "arrestingAgency": "LCSO",
-    "bondTotal": 1000,
+    "bondTotal": 5000,
     "charges": [
       {
         "description": "POSS of Controlled Substance",
@@ -319,8 +319,8 @@
         "arrestingAgency": "LCSO",
         "court": "LCD",
         "billingAgency": "LC",
-        "bondType": "No Bail",
-        "bondAmount": null,
+        "bondType": "Cash or Bond",
+        "bondAmount": 5000,
         "warrantNumber": "6A0426027"
       }
     ],
@@ -428,12 +428,12 @@
         "warrantNumber": "T00988231"
       }
     ],
-    "status": "in_custody",
+    "status": "released",
     "firstSeen": "2026-12-17T10:17:22",
-    "releasedAt": null,
+    "releasedAt": "2026-12-18T15:00:00",
     "baseline": false,
     "releasedTo": null,
-    "releaseSource": null
+    "releaseSource": "official"
   },
   {
     "id": "187296-20261217064200",
