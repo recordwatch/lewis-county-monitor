@@ -11,15 +11,41 @@
         "description": "HARASS TELEPHONE CAL/FTA",
         "arrestDate": "2026-12-17T12:08:00",
         "arrestingAgency": "TOLE",
-        "court": null,
-        "billingAgency": null,
-        "bondType": null,
+        "court": "WLM",
+        "billingAgency": "WINL",
+        "bondType": "No Bail",
         "bondAmount": null,
-        "warrantNumber": null
+        "warrantNumber": "26CR108377"
       }
     ],
     "status": "in_custody",
     "firstSeen": "2026-12-17T19:32:27",
+    "releasedAt": null,
+    "baseline": false,
+    "releasedTo": null,
+    "releaseSource": null
+  },
+  {
+    "id": "101300-20261217112000",
+    "inmateNumber": "101300",
+    "name": "BAGLEY, STRATTON TROY",
+    "bookedAt": "2026-12-17T11:20:00",
+    "arrestingAgency": "JAIL",
+    "bondTotal": null,
+    "charges": [
+      {
+        "description": "UNLAW POSS FIREARM 2ND",
+        "arrestDate": "2026-12-17T11:20:00",
+        "arrestingAgency": "JAIL",
+        "court": "SUP",
+        "billingAgency": "LCSC",
+        "bondType": "Serving Time",
+        "bondAmount": null,
+        "warrantNumber": "2610035021"
+      }
+    ],
+    "status": "in_custody",
+    "firstSeen": "2026-12-17T19:39:33",
     "releasedAt": null,
     "baseline": false
   },
