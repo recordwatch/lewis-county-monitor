@@ -1,5 +1,29 @@
 [
   {
+    "id": "154995-20261218030200",
+    "inmateNumber": "154995",
+    "name": "JACKSON, DARRELL RAY",
+    "bookedAt": "2026-12-18T03:02:00",
+    "arrestingAgency": "LCSO",
+    "bondTotal": null,
+    "charges": [
+      {
+        "description": "OTHER AGENCY HOLD",
+        "arrestDate": "2026-12-18T03:02:00",
+        "arrestingAgency": "LCSO",
+        "court": "DOC",
+        "billingAgency": "SCON",
+        "bondType": "Serving Time",
+        "bondAmount": null,
+        "warrantNumber": "12182026 330352"
+      }
+    ],
+    "status": "in_custody",
+    "firstSeen": "2026-12-18T04:17:17",
+    "releasedAt": null,
+    "baseline": false
+  },
+  {
     "id": "73648-20261217222000",
     "inmateNumber": "73648",
     "name": "THAYER, DONALD LEEROY",
