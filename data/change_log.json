@@ -161,7 +161,7 @@
     "name": "GARLINGHOUSE, DAVID WILLIAM",
     "bookedAt": "2026-12-17T13:40:00",
     "arrestingAgency": "JAIL",
-    "bondTotal": null,
+    "bondTotal": 500,
     "charges": [
       {
         "description": "DWLS 3RD DEGREE",
@@ -172,6 +172,16 @@
         "bondType": "No Bail",
         "bondAmount": null,
         "warrantNumber": "6A0418161"
+      },
+      {
+        "description": "DWLS 3RD DEGREE",
+        "arrestDate": "2026-12-17T13:40:00",
+        "arrestingAgency": "JAIL",
+        "court": "LCD",
+        "billingAgency": "LC",
+        "bondType": "Cash or Bond",
+        "bondAmount": 500,
+        "warrantNumber": "6A0450393"
       }
     ],
     "status": "in_custody",

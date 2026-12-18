@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-18T01:49:21",
+  "generatedAt": "2026-12-18T02:15:15",
   "monitoringSince": "2026-10-10T15:40:09",
   "totals": {
     "bookingsTracked": 766,
@@ -168,8 +168,8 @@
     },
     {
       "name": "DWLS 3RD DEGREE",
-      "count": 89,
-      "pct": 5.7
+      "count": 90,
+      "pct": 5.8
     },
     {
       "name": "OTHER AGENCY HOLD",
@@ -328,12 +328,12 @@
     {
       "name": "SUP",
       "count": 565,
-      "pct": 37,
+      "pct": 36.9,
       "label": "Lewis County Superior Court"
     },
     {
       "name": "LCD",
-      "count": 523,
+      "count": 524,
       "pct": 34.2,
       "label": "Lewis County District Court"
     },
@@ -457,8 +457,8 @@
   "bondTypes": [
     {
       "name": "Cash or Bond",
-      "count": 432,
-      "pct": 28.1
+      "count": 433,
+      "pct": 28.2
     },
     {
       "name": "Included",
@@ -550,11 +550,11 @@
     "currentLongestDaysHeld": 831.4
   },
   "bond": {
-    "withBond": 97,
-    "noBond": 39,
+    "withBond": 98,
+    "noBond": 38,
     "medianBond": 50000,
     "maxBond": 3000000,
-    "totalBond": 19329950
+    "totalBond": 19330450
   },
   "chargesPerBooking": 2
 }
