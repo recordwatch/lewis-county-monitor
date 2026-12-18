@@ -54,12 +54,12 @@
         "warrantNumber": "T01030410"
       }
     ],
-    "status": "in_custody",
+    "status": "released",
     "firstSeen": "2026-12-18T10:17:21",
-    "releasedAt": null,
+    "releasedAt": "2026-12-18T15:10:15",
     "baseline": false,
-    "releasedTo": null,
-    "releaseSource": null
+    "releasedTo": "SELF",
+    "releaseSource": "official"
   },
   {
     "id": "48454-20261218041900",
@@ -236,12 +236,12 @@
         "warrantNumber": "6A0453047"
       }
     ],
-    "status": "in_custody",
+    "status": "released",
     "firstSeen": "2026-12-17T22:32:21",
-    "releasedAt": null,
+    "releasedAt": "2026-12-18T15:03:59",
     "baseline": false,
-    "releasedTo": null,
-    "releaseSource": null
+    "releasedTo": "SELF",
+    "releaseSource": "official"
   },
   {
     "id": "175805-20261217153300",
