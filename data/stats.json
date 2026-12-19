@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-19T11:37:35",
+  "generatedAt": "2026-12-19T11:49:21",
   "monitoringSince": "2026-10-10T15:40:09",
   "totals": {
-    "bookingsTracked": 781,
-    "bookingsObserved": 632,
+    "bookingsTracked": 782,
+    "bookingsObserved": 633,
     "releasesObserved": 639,
-    "inCustody": 142,
-    "uniquePeople": 701
+    "inCustody": 143,
+    "uniquePeople": 702
   },
   "bookingsByDay": [
     {
@@ -151,7 +151,7 @@
     },
     {
       "date": "2026-12-18",
-      "booked": 13,
+      "booked": 14,
       "released": 14
     },
     {
@@ -164,7 +164,7 @@
     {
       "name": "DUI",
       "count": 129,
-      "pct": 8.2
+      "pct": 8.1
     },
     {
       "name": "DWLS 3RD DEGREE",
@@ -265,8 +265,8 @@
   "topAgencies": [
     {
       "name": "LCSO",
-      "count": 192,
-      "pct": 24.6,
+      "count": 193,
+      "pct": 24.7,
       "label": "Lewis County Sheriff's Office"
     },
     {
@@ -546,12 +546,12 @@
         "count": 25
       }
     ],
-    "currentMedianDaysHeld": 27.2,
+    "currentMedianDaysHeld": 25.8,
     "currentLongestDaysHeld": 832.8
   },
   "bond": {
     "withBond": 102,
-    "noBond": 40,
+    "noBond": 41,
     "medianBond": 40050,
     "maxBond": 3000000,
     "totalBond": 19537050
