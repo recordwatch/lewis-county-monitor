@@ -21,7 +21,9 @@
     "status": "in_custody",
     "firstSeen": "2026-12-18T22:32:19",
     "releasedAt": null,
-    "baseline": false
+    "baseline": false,
+    "releasedTo": null,
+    "releaseSource": null
   },
   {
     "id": "424356-20261218151200",
@@ -160,6 +162,30 @@
     "baseline": false,
     "releasedTo": null,
     "releaseSource": null
+  },
+  {
+    "id": "364521-20261218145000",
+    "inmateNumber": "364521",
+    "name": "HOMAN-SHEARER, KENYON KAIL",
+    "bookedAt": "2026-12-18T14:50:00",
+    "arrestingAgency": "JAIL",
+    "bondTotal": null,
+    "charges": [
+      {
+        "description": "DUI",
+        "arrestDate": "2026-12-18T14:50:00",
+        "arrestingAgency": "JAIL",
+        "court": "LCD",
+        "billingAgency": "WSP",
+        "bondType": null,
+        "bondAmount": null,
+        "warrantNumber": "T00929161"
+      }
+    ],
+    "status": "in_custody",
+    "firstSeen": "2026-12-18T22:49:21",
+    "releasedAt": null,
+    "baseline": false
   },
   {
     "id": "232335-20261218132500",
