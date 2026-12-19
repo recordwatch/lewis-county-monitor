@@ -18,12 +18,36 @@
         "warrantNumber": "6A0449041"
       }
     ],
-    "status": "in_custody",
+    "status": "released",
     "firstSeen": "2026-12-18T22:32:19",
-    "releasedAt": null,
+    "releasedAt": "2026-12-18T23:00:00",
     "baseline": false,
-    "releasedTo": null,
-    "releaseSource": null
+    "releasedTo": "SELF",
+    "releaseSource": "official"
+  },
+  {
+    "id": "233784-20261218173900",
+    "inmateNumber": "233784",
+    "name": "LAYTON, BRENNA MARIE",
+    "bookedAt": "2026-12-18T17:39:00",
+    "arrestingAgency": "JAIL",
+    "bondTotal": null,
+    "charges": [
+      {
+        "description": "Mental Health Sanctions",
+        "arrestDate": "2026-12-18T17:39:00",
+        "arrestingAgency": "JAIL",
+        "court": "SUP",
+        "billingAgency": "LCSC",
+        "bondType": "Serving Time",
+        "bondAmount": null,
+        "warrantNumber": "26-1-00439-21"
+      }
+    ],
+    "status": "in_custody",
+    "firstSeen": "2026-12-18T23:17:24",
+    "releasedAt": null,
+    "baseline": false
   },
   {
     "id": "424356-20261218151200",
@@ -169,7 +193,7 @@
     "name": "HOMAN-SHEARER, KENYON KAIL",
     "bookedAt": "2026-12-18T14:50:00",
     "arrestingAgency": "JAIL",
-    "bondTotal": null,
+    "bondTotal": 10000,
     "charges": [
       {
         "description": "DUI",
@@ -177,15 +201,37 @@
         "arrestingAgency": "JAIL",
         "court": "LCD",
         "billingAgency": "WSP",
-        "bondType": null,
+        "bondType": "Cash or Bond",
+        "bondAmount": 5000,
+        "warrantNumber": "T00929161"
+      },
+      {
+        "description": "HIT RUN UNATTENDED",
+        "arrestDate": "2026-12-18T14:50:00",
+        "arrestingAgency": "JAIL",
+        "court": "LCD",
+        "billingAgency": "WSP",
+        "bondType": "Included",
         "bondAmount": null,
         "warrantNumber": "T00929161"
+      },
+      {
+        "description": "DWLS 2ND DEGREE",
+        "arrestDate": "2026-12-18T14:50:00",
+        "arrestingAgency": "JAIL",
+        "court": "LCD",
+        "billingAgency": "LC",
+        "bondType": "Cash or Bond",
+        "bondAmount": 5000,
+        "warrantNumber": "6A0306936"
       }
     ],
     "status": "in_custody",
     "firstSeen": "2026-12-18T22:49:21",
     "releasedAt": null,
-    "baseline": false
+    "baseline": false,
+    "releasedTo": null,
+    "releaseSource": null
   },
   {
     "id": "232335-20261218132500",
@@ -219,7 +265,7 @@
     "name": "MCCRORY, DARYL PHILLIP",
     "bookedAt": "2026-12-18T11:40:00",
     "arrestingAgency": "LCSO",
-    "bondTotal": null,
+    "bondTotal": 1000,
     "charges": [
       {
         "description": "DUI",
@@ -237,8 +283,8 @@
         "arrestingAgency": "LCSO",
         "court": "LCD",
         "billingAgency": "LC",
-        "bondType": "No Bail",
-        "bondAmount": null,
+        "bondType": "Cash or Bond",
+        "bondAmount": 1000,
         "warrantNumber": "6A0450395"
       }
     ],
