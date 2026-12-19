@@ -441,7 +441,7 @@
     "name": "BRENNAN, SHILA KATHLEEN",
     "bookedAt": "2026-12-17T06:42:00",
     "arrestingAgency": "CENT",
-    "bondTotal": null,
+    "bondTotal": 5000,
     "charges": [
       {
         "description": "BURGLARY 2ND",
@@ -449,9 +449,9 @@
         "arrestingAgency": "CENT",
         "court": "SUP",
         "billingAgency": "LCSC",
-        "bondType": "No Bail",
-        "bondAmount": null,
-        "warrantNumber": "W"
+        "bondType": "Cash or Bond",
+        "bondAmount": 5000,
+        "warrantNumber": "2610065421"
       }
     ],
     "status": "in_custody",
