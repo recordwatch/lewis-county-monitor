@@ -41,7 +41,7 @@
     "name": "ANGLEMYER-ANDERSON, KENNETH RODERICK",
     "bookedAt": "2026-12-18T14:50:00",
     "arrestingAgency": "JAIL",
-    "bondTotal": 1000,
+    "bondTotal": 1500,
     "charges": [
       {
         "description": "DWLS 3RD DEGREE",
@@ -62,12 +62,24 @@
         "bondType": "Cash or Bond",
         "bondAmount": 500,
         "warrantNumber": "6A0449038"
+      },
+      {
+        "description": "DWLS 3RD DEGREE",
+        "arrestDate": "2026-12-18T14:50:00",
+        "arrestingAgency": "JAIL",
+        "court": "LCD",
+        "billingAgency": "LC",
+        "bondType": "Cash or Bond",
+        "bondAmount": 500,
+        "warrantNumber": "6A0420579"
       }
     ],
     "status": "in_custody",
     "firstSeen": "2026-12-18T20:49:24",
     "releasedAt": null,
-    "baseline": false
+    "baseline": false,
+    "releasedTo": null,
+    "releaseSource": null
   },
   {
     "id": "232335-20261218132500",
