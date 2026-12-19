@@ -124,6 +124,40 @@
     "releaseSource": null
   },
   {
+    "id": "113893-20261218191000",
+    "inmateNumber": "113893",
+    "name": "MURRAY, DANIEL JAMES",
+    "bookedAt": "2026-12-18T19:10:00",
+    "arrestingAgency": "JAIL",
+    "bondTotal": null,
+    "charges": [
+      {
+        "description": "HIT RUN UNATTENDED",
+        "arrestDate": "2026-12-18T19:10:00",
+        "arrestingAgency": "JAIL",
+        "court": "LCD",
+        "billingAgency": "LC",
+        "bondType": "Serving Time",
+        "bondAmount": null,
+        "warrantNumber": "4A0055396"
+      },
+      {
+        "description": "DWLS 3RD DEGREE",
+        "arrestDate": "2026-12-18T19:10:00",
+        "arrestingAgency": "JAIL",
+        "court": "LCD",
+        "billingAgency": "LC",
+        "bondType": "Serving Time",
+        "bondAmount": null,
+        "warrantNumber": "4A0055396"
+      }
+    ],
+    "status": "in_custody",
+    "firstSeen": "2026-12-19T15:32:22",
+    "releasedAt": null,
+    "baseline": false
+  },
+  {
     "id": "301546-20261218174400",
     "inmateNumber": "301546",
     "name": "DOTSON, KAYLEENA RENEE",

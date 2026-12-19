@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-19T15:17:20",
+  "generatedAt": "2026-12-19T15:32:22",
   "monitoringSince": "2026-10-10T15:40:09",
   "totals": {
-    "bookingsTracked": 782,
-    "bookingsObserved": 633,
+    "bookingsTracked": 783,
+    "bookingsObserved": 634,
     "releasesObserved": 639,
-    "inCustody": 143,
-    "uniquePeople": 702
+    "inCustody": 144,
+    "uniquePeople": 703
   },
   "bookingsByDay": [
     {
@@ -151,7 +151,7 @@
     },
     {
       "date": "2026-12-18",
-      "booked": 14,
+      "booked": 15,
       "released": 14
     },
     {
@@ -168,7 +168,7 @@
     },
     {
       "name": "DWLS 3RD DEGREE",
-      "count": 96,
+      "count": 97,
       "pct": 6.1
     },
     {
@@ -271,8 +271,8 @@
     },
     {
       "name": "JAIL",
-      "count": 178,
-      "pct": 22.8,
+      "count": 179,
+      "pct": 22.9,
       "label": "Lewis County Jail"
     },
     {
@@ -328,13 +328,13 @@
     {
       "name": "SUP",
       "count": 568,
-      "pct": 36.5,
+      "pct": 36.4,
       "label": "Lewis County Superior Court"
     },
     {
       "name": "LCD",
-      "count": 544,
-      "pct": 34.9,
+      "count": 546,
+      "pct": 35,
       "label": "Lewis County District Court"
     },
     {
@@ -463,12 +463,12 @@
     {
       "name": "Included",
       "count": 264,
-      "pct": 16.9
+      "pct": 16.8
     },
     {
       "name": "Serving Time",
-      "count": 245,
-      "pct": 15.7
+      "count": 247,
+      "pct": 15.8
     },
     {
       "name": "No Bail",
@@ -546,12 +546,12 @@
         "count": 25
       }
     ],
-    "currentMedianDaysHeld": 26,
-    "currentLongestDaysHeld": 832.9
+    "currentMedianDaysHeld": 25.8,
+    "currentLongestDaysHeld": 833
   },
   "bond": {
     "withBond": 103,
-    "noBond": 40,
+    "noBond": 41,
     "medianBond": 35000,
     "maxBond": 3000000,
     "totalBond": 19542150
