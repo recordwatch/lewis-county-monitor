@@ -5630,6 +5630,16 @@
         "bondType": null,
         "bondAmount": null,
         "warrantNumber": null
+      },
+      {
+        "description": "ASSAULT 3RD",
+        "arrestDate": "2026-11-29T20:17:00",
+        "arrestingAgency": "LCSO",
+        "court": "SUP",
+        "billingAgency": "LCSC",
+        "bondType": "No Bail",
+        "bondAmount": null,
+        "warrantNumber": "W"
       }
     ],
     "status": "in_custody",
