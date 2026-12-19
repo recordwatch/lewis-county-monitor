@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-19T15:32:22",
+  "generatedAt": "2026-12-19T15:49:21",
   "monitoringSince": "2026-10-10T15:40:09",
   "totals": {
     "bookingsTracked": 783,
@@ -188,8 +188,8 @@
     },
     {
       "name": "Drive w/o req ignition intrlck",
-      "count": 43,
-      "pct": 2.7
+      "count": 44,
+      "pct": 2.8
     },
     {
       "name": "POSS of Controlled Substance-Gross Misdemeanor/FTA",
@@ -333,8 +333,8 @@
     },
     {
       "name": "LCD",
-      "count": 546,
-      "pct": 35,
+      "count": 547,
+      "pct": 35.1,
       "label": "Lewis County District Court"
     },
     {
@@ -458,7 +458,7 @@
     {
       "name": "Cash or Bond",
       "count": 449,
-      "pct": 28.7
+      "pct": 28.6
     },
     {
       "name": "Included",
@@ -467,7 +467,7 @@
     },
     {
       "name": "Serving Time",
-      "count": 247,
+      "count": 248,
       "pct": 15.8
     },
     {

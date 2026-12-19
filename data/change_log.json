@@ -150,12 +150,24 @@
         "bondType": "Serving Time",
         "bondAmount": null,
         "warrantNumber": "4A0055396"
+      },
+      {
+        "description": "Drive w/o req ignition intrlck",
+        "arrestDate": "2026-12-18T19:10:00",
+        "arrestingAgency": "JAIL",
+        "court": "LCD",
+        "billingAgency": "LC",
+        "bondType": "Serving Time",
+        "bondAmount": null,
+        "warrantNumber": "4A0055396"
       }
     ],
     "status": "in_custody",
     "firstSeen": "2026-12-19T15:32:22",
     "releasedAt": null,
-    "baseline": false
+    "baseline": false,
+    "releasedTo": null,
+    "releaseSource": null
   },
   {
     "id": "301546-20261218174400",
