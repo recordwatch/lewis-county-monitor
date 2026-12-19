@@ -1,11 +1,11 @@
 {
-  "generatedAt": "2026-12-18T21:17:21",
+  "generatedAt": "2026-12-18T21:32:22",
   "monitoringSince": "2026-10-10T15:40:09",
   "totals": {
-    "bookingsTracked": 773,
-    "bookingsObserved": 624,
+    "bookingsTracked": 774,
+    "bookingsObserved": 625,
     "releasesObserved": 636,
-    "inCustody": 137,
+    "inCustody": 138,
     "uniquePeople": 696
   },
   "bookingsByDay": [
@@ -156,7 +156,7 @@
     },
     {
       "date": "2026-12-18",
-      "booked": 7,
+      "booked": 8,
       "released": 12
     }
   ],
@@ -178,8 +178,8 @@
     },
     {
       "name": "POSS of Controlled Substance",
-      "count": 68,
-      "pct": 4.3
+      "count": 69,
+      "pct": 4.4
     },
     {
       "name": "DWLS 3RD DEGREE/FTA",
@@ -239,7 +239,7 @@
     {
       "name": "DRUG COURT SANCTIONS",
       "count": 18,
-      "pct": 1.2
+      "pct": 1.1
     },
     {
       "name": "ASSAULT 4TH DEGREE",
@@ -266,19 +266,19 @@
     {
       "name": "LCSO",
       "count": 188,
-      "pct": 24.4,
+      "pct": 24.3,
       "label": "Lewis County Sheriff's Office"
     },
     {
       "name": "JAIL",
-      "count": 175,
-      "pct": 22.7,
+      "count": 176,
+      "pct": 22.8,
       "label": "Lewis County Jail"
     },
     {
       "name": "CENT",
       "count": 168,
-      "pct": 21.8,
+      "pct": 21.7,
       "label": "Centralia Police"
     },
     {
@@ -333,8 +333,8 @@
     },
     {
       "name": "LCD",
-      "count": 532,
-      "pct": 34.5,
+      "count": 533,
+      "pct": 34.6,
       "label": "Lewis County District Court"
     },
     {
@@ -457,7 +457,7 @@
   "bondTypes": [
     {
       "name": "Cash or Bond",
-      "count": 441,
+      "count": 442,
       "pct": 28.5
     },
     {
@@ -468,7 +468,7 @@
     {
       "name": "Serving Time",
       "count": 244,
-      "pct": 15.8
+      "pct": 15.7
     },
     {
       "name": "No Bail",
@@ -478,7 +478,7 @@
     {
       "name": "Released by Court",
       "count": 179,
-      "pct": 11.6
+      "pct": 11.5
     },
     {
       "name": "Appearance Bond",
@@ -546,15 +546,15 @@
         "count": 25
       }
     ],
-    "currentMedianDaysHeld": 30.3,
+    "currentMedianDaysHeld": 29.9,
     "currentLongestDaysHeld": 832.2
   },
   "bond": {
-    "withBond": 99,
+    "withBond": 100,
     "noBond": 38,
-    "medianBond": 50000,
+    "medianBond": 47550,
     "maxBond": 3000000,
-    "totalBond": 19499450
+    "totalBond": 19501450
   },
   "chargesPerBooking": 2
 }

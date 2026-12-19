@@ -82,6 +82,30 @@
     "releaseSource": null
   },
   {
+    "id": "218220-20261218145000",
+    "inmateNumber": "218220",
+    "name": "SAYLOR, KARREN EILEEN",
+    "bookedAt": "2026-12-18T14:50:00",
+    "arrestingAgency": "JAIL",
+    "bondTotal": 2000,
+    "charges": [
+      {
+        "description": "POSS of Controlled Substance",
+        "arrestDate": "2026-12-18T14:50:00",
+        "arrestingAgency": "JAIL",
+        "court": "LCD",
+        "billingAgency": "LC",
+        "bondType": "Cash or Bond",
+        "bondAmount": 2000,
+        "warrantNumber": "6A0435116"
+      }
+    ],
+    "status": "in_custody",
+    "firstSeen": "2026-12-18T21:32:22",
+    "releasedAt": null,
+    "baseline": false
+  },
+  {
     "id": "232335-20261218132500",
     "inmateNumber": "232335",
     "name": "LAMPHERE, BARBARA DALE",
