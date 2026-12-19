@@ -1,5 +1,29 @@
 [
   {
+    "id": "64267-20261218213000",
+    "inmateNumber": "64267",
+    "name": "KING, RANDALL CHARLES",
+    "bookedAt": "2026-12-18T21:30:00",
+    "arrestingAgency": "LCSO",
+    "bondTotal": 1000,
+    "charges": [
+      {
+        "description": "DWLS 1ST DEGREE",
+        "arrestDate": "2026-12-18T21:30:00",
+        "arrestingAgency": "LCSO",
+        "court": "LCD",
+        "billingAgency": "LC",
+        "bondType": "Cash or Bond",
+        "bondAmount": 1000,
+        "warrantNumber": "6A0449041"
+      }
+    ],
+    "status": "in_custody",
+    "firstSeen": "2026-12-18T22:32:19",
+    "releasedAt": null,
+    "baseline": false
+  },
+  {
     "id": "424356-20261218151200",
     "inmateNumber": "424356",
     "name": "MELTON, RYAN TYLER",

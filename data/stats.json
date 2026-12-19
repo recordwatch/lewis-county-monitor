@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-18T22:17:19",
+  "generatedAt": "2026-12-18T22:32:19",
   "monitoringSince": "2026-10-10T15:40:09",
   "totals": {
-    "bookingsTracked": 775,
-    "bookingsObserved": 626,
+    "bookingsTracked": 776,
+    "bookingsObserved": 627,
     "releasesObserved": 637,
-    "inCustody": 138,
-    "uniquePeople": 697
+    "inCustody": 139,
+    "uniquePeople": 698
   },
   "bookingsByDay": [
     {
@@ -156,7 +156,7 @@
     },
     {
       "date": "2026-12-18",
-      "booked": 9,
+      "booked": 10,
       "released": 13
     }
   ],
@@ -265,8 +265,8 @@
   "topAgencies": [
     {
       "name": "LCSO",
-      "count": 189,
-      "pct": 24.4,
+      "count": 190,
+      "pct": 24.5,
       "label": "Lewis County Sheriff's Office"
     },
     {
@@ -333,7 +333,7 @@
     },
     {
       "name": "LCD",
-      "count": 538,
+      "count": 539,
       "pct": 34.8,
       "label": "Lewis County District Court"
     },
@@ -457,7 +457,7 @@
   "bondTypes": [
     {
       "name": "Cash or Bond",
-      "count": 443,
+      "count": 444,
       "pct": 28.5
     },
     {
@@ -546,15 +546,15 @@
         "count": 25
       }
     ],
-    "currentMedianDaysHeld": 29.9,
-    "currentLongestDaysHeld": 832.2
+    "currentMedianDaysHeld": 29.5,
+    "currentLongestDaysHeld": 832.3
   },
   "bond": {
-    "withBond": 99,
+    "withBond": 100,
     "noBond": 39,
-    "medianBond": 50000,
+    "medianBond": 47550,
     "maxBond": 3000000,
-    "totalBond": 19510050
+    "totalBond": 19511050
   },
   "chargesPerBooking": 2
 }
