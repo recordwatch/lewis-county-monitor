@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-18T21:33:09",
+  "generatedAt": "2026-12-18T21:49:17",
   "monitoringSince": "2026-10-10T15:40:09",
   "totals": {
-    "bookingsTracked": 774,
-    "bookingsObserved": 625,
+    "bookingsTracked": 775,
+    "bookingsObserved": 626,
     "releasesObserved": 636,
-    "inCustody": 138,
-    "uniquePeople": 696
+    "inCustody": 139,
+    "uniquePeople": 697
   },
   "bookingsByDay": [
     {
@@ -156,14 +156,14 @@
     },
     {
       "date": "2026-12-18",
-      "booked": 8,
+      "booked": 9,
       "released": 12
     }
   ],
   "topCharges": [
     {
       "name": "DUI",
-      "count": 125,
+      "count": 126,
       "pct": 8
     },
     {
@@ -178,8 +178,8 @@
     },
     {
       "name": "POSS of Controlled Substance",
-      "count": 69,
-      "pct": 4.4
+      "count": 70,
+      "pct": 4.5
     },
     {
       "name": "DWLS 3RD DEGREE/FTA",
@@ -188,7 +188,7 @@
     },
     {
       "name": "Drive w/o req ignition intrlck",
-      "count": 42,
+      "count": 43,
       "pct": 2.7
     },
     {
@@ -265,14 +265,14 @@
   "topAgencies": [
     {
       "name": "LCSO",
-      "count": 188,
-      "pct": 24.3,
+      "count": 189,
+      "pct": 24.4,
       "label": "Lewis County Sheriff's Office"
     },
     {
       "name": "JAIL",
       "count": 176,
-      "pct": 22.8,
+      "pct": 22.7,
       "label": "Lewis County Jail"
     },
     {
@@ -284,13 +284,13 @@
     {
       "name": "WASH",
       "count": 101,
-      "pct": 13.1,
+      "pct": 13,
       "label": "Washington State Patrol"
     },
     {
       "name": "CHEH",
       "count": 87,
-      "pct": 11.3,
+      "pct": 11.2,
       "label": "Chehalis Police"
     },
     {
@@ -328,19 +328,19 @@
     {
       "name": "SUP",
       "count": 566,
-      "pct": 36.7,
+      "pct": 36.6,
       "label": "Lewis County Superior Court"
     },
     {
       "name": "LCD",
-      "count": 533,
-      "pct": 34.6,
+      "count": 537,
+      "pct": 34.7,
       "label": "Lewis County District Court"
     },
     {
       "name": "CNM",
       "count": 203,
-      "pct": 13.2,
+      "pct": 13.1,
       "label": "Centralia Municipal Court"
     },
     {
@@ -462,7 +462,7 @@
     },
     {
       "name": "Included",
-      "count": 262,
+      "count": 263,
       "pct": 16.9
     },
     {
@@ -472,8 +472,8 @@
     },
     {
       "name": "No Bail",
-      "count": 212,
-      "pct": 13.7
+      "count": 214,
+      "pct": 13.8
     },
     {
       "name": "Released by Court",
@@ -546,12 +546,12 @@
         "count": 25
       }
     ],
-    "currentMedianDaysHeld": 29.9,
+    "currentMedianDaysHeld": 29.5,
     "currentLongestDaysHeld": 832.2
   },
   "bond": {
     "withBond": 100,
-    "noBond": 38,
+    "noBond": 39,
     "medianBond": 47550,
     "maxBond": 3000000,
     "totalBond": 19501450
