@@ -11,7 +11,7 @@
         "description": "DWLS 3RD DEGREE",
         "arrestDate": "2026-12-18T15:12:00",
         "arrestingAgency": "WASH",
-        "court": null,
+        "court": "LCD",
         "billingAgency": "WSP",
         "bondType": "Cash or Bond",
         "bondAmount": 1000,
@@ -34,6 +34,40 @@
     "baseline": false,
     "releasedTo": null,
     "releaseSource": null
+  },
+  {
+    "id": "423144-20261218145000",
+    "inmateNumber": "423144",
+    "name": "ANGLEMYER-ANDERSON, KENNETH RODERICK",
+    "bookedAt": "2026-12-18T14:50:00",
+    "arrestingAgency": "JAIL",
+    "bondTotal": 1000,
+    "charges": [
+      {
+        "description": "DWLS 3RD DEGREE",
+        "arrestDate": "2026-12-18T14:50:00",
+        "arrestingAgency": "JAIL",
+        "court": "LCD",
+        "billingAgency": "LC",
+        "bondType": "Cash or Bond",
+        "bondAmount": 500,
+        "warrantNumber": "6A0390652"
+      },
+      {
+        "description": "DWLS 3RD DEGREE",
+        "arrestDate": "2026-12-18T14:50:00",
+        "arrestingAgency": "JAIL",
+        "court": "LCD",
+        "billingAgency": "LC",
+        "bondType": "Cash or Bond",
+        "bondAmount": 500,
+        "warrantNumber": "6A0449038"
+      }
+    ],
+    "status": "in_custody",
+    "firstSeen": "2026-12-18T20:49:24",
+    "releasedAt": null,
+    "baseline": false
   },
   {
     "id": "232335-20261218132500",
