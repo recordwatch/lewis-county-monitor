@@ -1,5 +1,63 @@
 [
   {
+    "id": "424356-20261218151200",
+    "inmateNumber": "424356",
+    "name": "MELTON, RYAN TYLER",
+    "bookedAt": "2026-12-18T15:12:00",
+    "arrestingAgency": "WASH",
+    "bondTotal": 1500,
+    "charges": [
+      {
+        "description": "DWLS 3RD DEGREE",
+        "arrestDate": "2026-12-18T15:12:00",
+        "arrestingAgency": "WASH",
+        "court": null,
+        "billingAgency": "WSP",
+        "bondType": "Cash or Bond",
+        "bondAmount": 1000,
+        "warrantNumber": "T01034781"
+      },
+      {
+        "description": "Fail to Transfer - late penalty",
+        "arrestDate": "2026-12-18T15:12:00",
+        "arrestingAgency": "WASH",
+        "court": "LCD",
+        "billingAgency": "WSP",
+        "bondType": "Cash or Bond",
+        "bondAmount": 500,
+        "warrantNumber": "T01034781"
+      }
+    ],
+    "status": "in_custody",
+    "firstSeen": "2026-12-18T19:17:23",
+    "releasedAt": null,
+    "baseline": false
+  },
+  {
+    "id": "232335-20261218132500",
+    "inmateNumber": "232335",
+    "name": "LAMPHERE, BARBARA DALE",
+    "bookedAt": "2026-12-18T13:25:00",
+    "arrestingAgency": "CHEH",
+    "bondTotal": null,
+    "charges": [
+      {
+        "description": "OTHER AGENCY HOLD",
+        "arrestDate": "2026-12-18T13:25:00",
+        "arrestingAgency": "CHEH",
+        "court": "DOC",
+        "billingAgency": "SCON",
+        "bondType": "No Bail",
+        "bondAmount": null,
+        "warrantNumber": "2310066821"
+      }
+    ],
+    "status": "in_custody",
+    "firstSeen": "2026-12-18T19:17:23",
+    "releasedAt": null,
+    "baseline": false
+  },
+  {
     "id": "153344-20261218105000",
     "inmateNumber": "153344",
     "name": "CYR, JOHNNY RAY",
@@ -1246,12 +1304,12 @@
         "warrantNumber": "2610065121"
       }
     ],
-    "status": "in_custody",
+    "status": "released",
     "firstSeen": "2026-12-14T19:49:16",
-    "releasedAt": null,
+    "releasedAt": "2026-12-18T19:00:00",
     "baseline": false,
-    "releasedTo": null,
-    "releaseSource": null
+    "releasedTo": "SELF",
+    "releaseSource": "official"
   },
   {
     "id": "424167-20261214112800",
