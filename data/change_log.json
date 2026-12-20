@@ -52,6 +52,30 @@
     "releaseSource": null
   },
   {
+    "id": "91609-20261219165000",
+    "inmateNumber": "91609",
+    "name": "NYBERG, ROGER JOSEPH",
+    "bookedAt": "2026-12-19T16:50:00",
+    "arrestingAgency": "LCSO",
+    "bondTotal": null,
+    "charges": [
+      {
+        "description": "ASSAULT 2ND DV",
+        "arrestDate": "2026-12-19T16:50:00",
+        "arrestingAgency": "LCSO",
+        "court": null,
+        "billingAgency": null,
+        "bondType": null,
+        "bondAmount": null,
+        "warrantNumber": null
+      }
+    ],
+    "status": "in_custody",
+    "firstSeen": "2026-12-20T02:17:22",
+    "releasedAt": null,
+    "baseline": false
+  },
+  {
     "id": "424340-20261219151400",
     "inmateNumber": "424340",
     "name": "CARPENTER, CASEY LOU",

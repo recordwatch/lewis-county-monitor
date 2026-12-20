@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-20T01:49:22",
+  "generatedAt": "2026-12-20T02:17:22",
   "monitoringSince": "2026-10-10T15:40:09",
   "totals": {
-    "bookingsTracked": 789,
-    "bookingsObserved": 640,
+    "bookingsTracked": 790,
+    "bookingsObserved": 641,
     "releasesObserved": 643,
-    "inCustody": 146,
-    "uniquePeople": 708
+    "inCustody": 147,
+    "uniquePeople": 709
   },
   "bookingsByDay": [
     {
@@ -151,7 +151,7 @@
     },
     {
       "date": "2026-12-19",
-      "booked": 8,
+      "booked": 9,
       "released": 2
     },
     {
@@ -265,8 +265,8 @@
   "topAgencies": [
     {
       "name": "LCSO",
-      "count": 195,
-      "pct": 24.7,
+      "count": 196,
+      "pct": 24.8,
       "label": "Lewis County Sheriff's Office"
     },
     {
@@ -546,12 +546,12 @@
         "count": 25
       }
     ],
-    "currentMedianDaysHeld": 25.3,
+    "currentMedianDaysHeld": 24.8,
     "currentLongestDaysHeld": 833.4
   },
   "bond": {
     "withBond": 105,
-    "noBond": 41,
+    "noBond": 42,
     "medianBond": 26000,
     "maxBond": 3000000,
     "totalBond": 19494050
