@@ -21,7 +21,9 @@
     "status": "in_custody",
     "firstSeen": "2026-12-20T02:49:21",
     "releasedAt": null,
-    "baseline": false
+    "baseline": false,
+    "releasedTo": null,
+    "releaseSource": null
   },
   {
     "id": "418790-20261219233700",
@@ -169,7 +171,7 @@
         "billingAgency": "CENT",
         "bondType": "Appearance Bond",
         "bondAmount": 4000,
-        "warrantNumber": "26cr140330"
+        "warrantNumber": "6A0017064"
       },
       {
         "description": "CRIM TRESPASS 2ND/FTA",
@@ -179,7 +181,7 @@
         "billingAgency": "CENT",
         "bondType": "Appearance Bond",
         "bondAmount": 4000,
-        "warrantNumber": "26cr116677"
+        "warrantNumber": "6A0366543"
       }
     ],
     "status": "in_custody",
