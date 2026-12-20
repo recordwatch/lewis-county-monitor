@@ -26,6 +26,30 @@
     "releaseSource": null
   },
   {
+    "id": "317768-20261219144300",
+    "inmateNumber": "317768",
+    "name": "CONRAD, DEBRA ANN",
+    "bookedAt": "2026-12-19T14:43:00",
+    "arrestingAgency": "CENT",
+    "bondTotal": null,
+    "charges": [
+      {
+        "description": "OTHER AGENCY HOLD",
+        "arrestDate": "2026-12-19T14:43:00",
+        "arrestingAgency": "CENT",
+        "court": null,
+        "billingAgency": null,
+        "bondType": null,
+        "bondAmount": null,
+        "warrantNumber": null
+      }
+    ],
+    "status": "in_custody",
+    "firstSeen": "2026-12-19T20:32:22",
+    "releasedAt": null,
+    "baseline": false
+  },
+  {
     "id": "47394-20261219104000",
     "inmateNumber": "47394",
     "name": "GREENE, ZACHARY KEITH",

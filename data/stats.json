@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-19T20:17:36",
+  "generatedAt": "2026-12-19T20:32:22",
   "monitoringSince": "2026-10-10T15:40:09",
   "totals": {
-    "bookingsTracked": 786,
-    "bookingsObserved": 637,
+    "bookingsTracked": 787,
+    "bookingsObserved": 638,
     "releasesObserved": 639,
-    "inCustody": 147,
-    "uniquePeople": 706
+    "inCustody": 148,
+    "uniquePeople": 707
   },
   "bookingsByDay": [
     {
@@ -156,7 +156,7 @@
     },
     {
       "date": "2026-12-19",
-      "booked": 5,
+      "booked": 6,
       "released": 1
     }
   ],
@@ -173,8 +173,8 @@
     },
     {
       "name": "OTHER AGENCY HOLD",
-      "count": 81,
-      "pct": 5.1
+      "count": 82,
+      "pct": 5.2
     },
     {
       "name": "POSS of Controlled Substance",
@@ -184,7 +184,7 @@
     {
       "name": "DWLS 3RD DEGREE/FTA",
       "count": 66,
-      "pct": 4.2
+      "pct": 4.1
     },
     {
       "name": "Drive w/o req ignition intrlck",
@@ -277,14 +277,14 @@
     },
     {
       "name": "CENT",
-      "count": 169,
-      "pct": 21.5,
+      "count": 170,
+      "pct": 21.6,
       "label": "Centralia Police"
     },
     {
       "name": "WASH",
       "count": 101,
-      "pct": 12.9,
+      "pct": 12.8,
       "label": "Washington State Patrol"
     },
     {
@@ -546,12 +546,12 @@
         "count": 25
       }
     ],
-    "currentMedianDaysHeld": 25.5,
+    "currentMedianDaysHeld": 25.4,
     "currentLongestDaysHeld": 833.2
   },
   "bond": {
     "withBond": 104,
-    "noBond": 43,
+    "noBond": 44,
     "medianBond": 32500,
     "maxBond": 3000000,
     "totalBond": 19542650
