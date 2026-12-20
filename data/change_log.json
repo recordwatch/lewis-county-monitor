@@ -1,5 +1,63 @@
 [
   {
+    "id": "424340-20261219151400",
+    "inmateNumber": "424340",
+    "name": "CARPENTER, CASEY LOU",
+    "bookedAt": "2026-12-19T15:14:00",
+    "arrestingAgency": "LCSO",
+    "bondTotal": null,
+    "charges": [
+      {
+        "description": "DISORDERLY CONDUCT",
+        "arrestDate": "2026-12-19T15:14:00",
+        "arrestingAgency": "LCSO",
+        "court": null,
+        "billingAgency": null,
+        "bondType": null,
+        "bondAmount": null,
+        "warrantNumber": null
+      }
+    ],
+    "status": "in_custody",
+    "firstSeen": "2026-12-19T19:17:23",
+    "releasedAt": null,
+    "baseline": false
+  },
+  {
+    "id": "47394-20261219104000",
+    "inmateNumber": "47394",
+    "name": "GREENE, ZACHARY KEITH",
+    "bookedAt": "2026-12-19T10:40:00",
+    "arrestingAgency": "CENT",
+    "bondTotal": null,
+    "charges": [
+      {
+        "description": "POSS of Controlled Substance-Gross Misdemeanor/FTA",
+        "arrestDate": "2026-12-19T10:40:00",
+        "arrestingAgency": "CENT",
+        "court": null,
+        "billingAgency": null,
+        "bondType": null,
+        "bondAmount": null,
+        "warrantNumber": null
+      },
+      {
+        "description": "CRIM TRESPASS 2ND/FTA",
+        "arrestDate": "2026-12-19T10:40:00",
+        "arrestingAgency": "CENT",
+        "court": null,
+        "billingAgency": null,
+        "bondType": null,
+        "bondAmount": null,
+        "warrantNumber": null
+      }
+    ],
+    "status": "in_custody",
+    "firstSeen": "2026-12-19T19:17:23",
+    "releasedAt": null,
+    "baseline": false
+  },
+  {
     "id": "333572-20261219035300",
     "inmateNumber": "333572",
     "name": "HARREL, RYAN COLIN",
@@ -24,6 +82,30 @@
     "baseline": false,
     "releasedTo": null,
     "releaseSource": null
+  },
+  {
+    "id": "424371-20261219032600",
+    "inmateNumber": "424371",
+    "name": "ALVAREZ, ANTONIO ANGEL",
+    "bookedAt": "2026-12-19T03:26:00",
+    "arrestingAgency": "LCSO",
+    "bondTotal": null,
+    "charges": [
+      {
+        "description": "DUI",
+        "arrestDate": "2026-12-19T03:26:00",
+        "arrestingAgency": "LCSO",
+        "court": "LCD",
+        "billingAgency": "LC",
+        "bondType": "No Bail",
+        "bondAmount": null,
+        "warrantNumber": "6A0426032"
+      }
+    ],
+    "status": "in_custody",
+    "firstSeen": "2026-12-19T19:17:23",
+    "releasedAt": null,
+    "baseline": false
   },
   {
     "id": "424369-20261219014500",
