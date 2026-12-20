@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-19T20:32:22",
+  "generatedAt": "2026-12-19T20:49:27",
   "monitoringSince": "2026-10-10T15:40:09",
   "totals": {
     "bookingsTracked": 787,
@@ -173,8 +173,8 @@
     },
     {
       "name": "OTHER AGENCY HOLD",
-      "count": 82,
-      "pct": 5.2
+      "count": 81,
+      "pct": 5.1
     },
     {
       "name": "POSS of Controlled Substance",
@@ -328,13 +328,13 @@
     {
       "name": "SUP",
       "count": 568,
-      "pct": 36.4,
+      "pct": 36.3,
       "label": "Lewis County Superior Court"
     },
     {
       "name": "LCD",
-      "count": 549,
-      "pct": 35.1,
+      "count": 550,
+      "pct": 35.2,
       "label": "Lewis County District Court"
     },
     {
@@ -457,7 +457,7 @@
   "bondTypes": [
     {
       "name": "Cash or Bond",
-      "count": 450,
+      "count": 451,
       "pct": 28.7
     },
     {
@@ -550,11 +550,11 @@
     "currentLongestDaysHeld": 833.2
   },
   "bond": {
-    "withBond": 104,
-    "noBond": 44,
-    "medianBond": 32500,
+    "withBond": 105,
+    "noBond": 43,
+    "medianBond": 30000,
     "maxBond": 3000000,
-    "totalBond": 19542650
+    "totalBond": 19545250
   },
   "chargesPerBooking": 2
 }

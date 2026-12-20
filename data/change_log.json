@@ -31,23 +31,25 @@
     "name": "CONRAD, DEBRA ANN",
     "bookedAt": "2026-12-19T14:43:00",
     "arrestingAgency": "CENT",
-    "bondTotal": null,
+    "bondTotal": 2600,
     "charges": [
       {
-        "description": "OTHER AGENCY HOLD",
+        "description": "RNDR CRIM ASSIST 2/FTA",
         "arrestDate": "2026-12-19T14:43:00",
         "arrestingAgency": "CENT",
-        "court": null,
-        "billingAgency": null,
-        "bondType": null,
-        "bondAmount": null,
-        "warrantNumber": null
+        "court": "LCD",
+        "billingAgency": "LC",
+        "bondType": "Cash or Bond",
+        "bondAmount": 2600,
+        "warrantNumber": "26Y000317"
       }
     ],
     "status": "in_custody",
     "firstSeen": "2026-12-19T20:32:22",
     "releasedAt": null,
-    "baseline": false
+    "baseline": false,
+    "releasedTo": null,
+    "releaseSource": null
   },
   {
     "id": "47394-20261219104000",
