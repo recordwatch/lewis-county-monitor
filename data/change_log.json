@@ -1,5 +1,29 @@
 [
   {
+    "id": "395236-20261220000900",
+    "inmateNumber": "395236",
+    "name": "MORGAN, JESSE JO",
+    "bookedAt": "2026-12-20T00:09:00",
+    "arrestingAgency": "WASH",
+    "bondTotal": null,
+    "charges": [
+      {
+        "description": "DUI",
+        "arrestDate": "2026-12-20T00:09:00",
+        "arrestingAgency": "WASH",
+        "court": "LCD",
+        "billingAgency": "WSP",
+        "bondType": "No Bail",
+        "bondAmount": null,
+        "warrantNumber": "T01046593"
+      }
+    ],
+    "status": "in_custody",
+    "firstSeen": "2026-12-20T02:49:21",
+    "releasedAt": null,
+    "baseline": false
+  },
+  {
     "id": "418790-20261219233700",
     "inmateNumber": "418790",
     "name": "ORTON, BREANN D",
