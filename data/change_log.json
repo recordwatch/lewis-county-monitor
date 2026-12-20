@@ -63,7 +63,7 @@
         "description": "OTHER AGENCY HOLD",
         "arrestDate": "2026-12-19T22:53:00",
         "arrestingAgency": "CHEH",
-        "court": "CSM",
+        "court": "OSC",
         "billingAgency": "OTAG",
         "bondType": "Cash or Bond",
         "bondAmount": 5000,
@@ -73,7 +73,9 @@
     "status": "in_custody",
     "firstSeen": "2026-12-20T03:32:21",
     "releasedAt": null,
-    "baseline": false
+    "baseline": false,
+    "releasedTo": null,
+    "releaseSource": null
   },
   {
     "id": "371131-20261219220300",
