@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-20T15:32:24",
+  "generatedAt": "2026-12-20T15:49:20",
   "monitoringSince": "2026-10-10T15:40:09",
   "totals": {
     "bookingsTracked": 792,
@@ -179,7 +179,7 @@
     {
       "name": "POSS of Controlled Substance",
       "count": 71,
-      "pct": 4.4
+      "pct": 4.5
     },
     {
       "name": "DWLS 3RD DEGREE/FTA",
@@ -193,8 +193,8 @@
     },
     {
       "name": "POSS of Controlled Substance-Gross Misdemeanor/FTA",
-      "count": 41,
-      "pct": 2.6
+      "count": 40,
+      "pct": 2.5
     },
     {
       "name": "ASSAULT 4TH DEGREE/DV",
