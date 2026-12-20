@@ -52,6 +52,30 @@
     "releaseSource": "official"
   },
   {
+    "id": "413835-20261219225300",
+    "inmateNumber": "413835",
+    "name": "JERNIGAN-PARISH, AARON MICHAEL",
+    "bookedAt": "2026-12-19T22:53:00",
+    "arrestingAgency": "CHEH",
+    "bondTotal": 5000,
+    "charges": [
+      {
+        "description": "OTHER AGENCY HOLD",
+        "arrestDate": "2026-12-19T22:53:00",
+        "arrestingAgency": "CHEH",
+        "court": "CSM",
+        "billingAgency": "OTAG",
+        "bondType": "Cash or Bond",
+        "bondAmount": 5000,
+        "warrantNumber": "2610061318"
+      }
+    ],
+    "status": "in_custody",
+    "firstSeen": "2026-12-20T03:32:21",
+    "releasedAt": null,
+    "baseline": false
+  },
+  {
     "id": "371131-20261219220300",
     "inmateNumber": "371131",
     "name": "ADDISON, RAECHEL MARIE",
