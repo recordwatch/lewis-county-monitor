@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-20T02:17:22",
+  "generatedAt": "2026-12-20T02:32:36",
   "monitoringSince": "2026-10-10T15:40:09",
   "totals": {
     "bookingsTracked": 790,
@@ -327,8 +327,8 @@
   "courts": [
     {
       "name": "SUP",
-      "count": 568,
-      "pct": 36.2,
+      "count": 569,
+      "pct": 36.3,
       "label": "Lewis County Superior Court"
     },
     {
@@ -458,7 +458,7 @@
     {
       "name": "Cash or Bond",
       "count": 453,
-      "pct": 28.8
+      "pct": 28.7
     },
     {
       "name": "Included",
@@ -472,7 +472,7 @@
     },
     {
       "name": "No Bail",
-      "count": 217,
+      "count": 218,
       "pct": 13.8
     },
     {
