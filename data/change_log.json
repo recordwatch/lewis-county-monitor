@@ -1,5 +1,29 @@
 [
   {
+    "id": "371131-20261219220300",
+    "inmateNumber": "371131",
+    "name": "ADDISON, RAECHEL MARIE",
+    "bookedAt": "2026-12-19T22:03:00",
+    "arrestingAgency": "MORT",
+    "bondTotal": 1000,
+    "charges": [
+      {
+        "description": "DWLS 1ST DEGREE",
+        "arrestDate": "2026-12-19T22:03:00",
+        "arrestingAgency": "MORT",
+        "court": "NMC",
+        "billingAgency": "NAPA",
+        "bondType": "Cash or Bond",
+        "bondAmount": 1000,
+        "warrantNumber": "6A0436673"
+      }
+    ],
+    "status": "in_custody",
+    "firstSeen": "2026-12-20T00:17:17",
+    "releasedAt": null,
+    "baseline": false
+  },
+  {
     "id": "424340-20261219151400",
     "inmateNumber": "424340",
     "name": "CARPENTER, CASEY LOU",
@@ -12530,12 +12554,12 @@
         "warrantNumber": "6A0300430"
       }
     ],
-    "status": "in_custody",
+    "status": "released",
     "firstSeen": "2026-11-05T12:17:19",
-    "releasedAt": null,
+    "releasedAt": "2026-12-20T05:30:00",
     "baseline": false,
-    "releasedTo": null,
-    "releaseSource": null
+    "releasedTo": "SELF",
+    "releaseSource": "official"
   },
   {
     "id": "423368-20261104192400",
