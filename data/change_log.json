@@ -174,12 +174,12 @@
         "warrantNumber": "26Y000317"
       }
     ],
-    "status": "in_custody",
+    "status": "released",
     "firstSeen": "2026-12-19T20:32:22",
-    "releasedAt": null,
+    "releasedAt": "2026-12-20T14:31:52",
     "baseline": false,
-    "releasedTo": null,
-    "releaseSource": null
+    "releasedTo": "SELF",
+    "releaseSource": "official"
   },
   {
     "id": "47394-20261219104000",
