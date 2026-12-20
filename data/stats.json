@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-19T23:32:29",
+  "generatedAt": "2026-12-19T23:49:19",
   "monitoringSince": "2026-10-10T15:40:09",
   "totals": {
     "bookingsTracked": 787,
@@ -334,13 +334,13 @@
     {
       "name": "LCD",
       "count": 550,
-      "pct": 35.2,
+      "pct": 35.1,
       "label": "Lewis County District Court"
     },
     {
       "name": "CNM",
-      "count": 204,
-      "pct": 13.1,
+      "count": 206,
+      "pct": 13.2,
       "label": "Centralia Municipal Court"
     },
     {
@@ -352,7 +352,7 @@
     {
       "name": "WLM",
       "count": 43,
-      "pct": 2.8,
+      "pct": 2.7,
       "label": "Winlock Municipal Court"
     },
     {
@@ -482,8 +482,8 @@
     },
     {
       "name": "Appearance Bond",
-      "count": 57,
-      "pct": 3.6
+      "count": 59,
+      "pct": 3.8
     },
     {
       "name": "Transferred to Prison",
@@ -550,11 +550,11 @@
     "currentLongestDaysHeld": 833.3
   },
   "bond": {
-    "withBond": 105,
-    "noBond": 42,
-    "medianBond": 30000,
+    "withBond": 106,
+    "noBond": 41,
+    "medianBond": 28000,
     "maxBond": 3000000,
-    "totalBond": 19545250
+    "totalBond": 19553250
   },
   "chargesPerBooking": 2
 }

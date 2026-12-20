@@ -57,27 +57,27 @@
     "name": "GREENE, ZACHARY KEITH",
     "bookedAt": "2026-12-19T10:40:00",
     "arrestingAgency": "CENT",
-    "bondTotal": null,
+    "bondTotal": 8000,
     "charges": [
       {
         "description": "POSS of Controlled Substance-Gross Misdemeanor/FTA",
         "arrestDate": "2026-12-19T10:40:00",
         "arrestingAgency": "CENT",
-        "court": null,
-        "billingAgency": null,
-        "bondType": null,
-        "bondAmount": null,
-        "warrantNumber": null
+        "court": "CNM",
+        "billingAgency": "CENT",
+        "bondType": "Appearance Bond",
+        "bondAmount": 4000,
+        "warrantNumber": "26cr140330"
       },
       {
         "description": "CRIM TRESPASS 2ND/FTA",
         "arrestDate": "2026-12-19T10:40:00",
         "arrestingAgency": "CENT",
-        "court": null,
-        "billingAgency": null,
-        "bondType": null,
-        "bondAmount": null,
-        "warrantNumber": null
+        "court": "CNM",
+        "billingAgency": "CENT",
+        "bondType": "Appearance Bond",
+        "bondAmount": 4000,
+        "warrantNumber": "26cr116677"
       }
     ],
     "status": "in_custody",
