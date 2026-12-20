@@ -21,7 +21,9 @@
     "status": "in_custody",
     "firstSeen": "2026-12-20T00:17:17",
     "releasedAt": null,
-    "baseline": false
+    "baseline": false,
+    "releasedTo": null,
+    "releaseSource": null
   },
   {
     "id": "424340-20261219151400",
@@ -7232,12 +7234,12 @@
         "warrantNumber": "26Y000284"
       }
     ],
-    "status": "in_custody",
+    "status": "released",
     "firstSeen": "2026-11-24T22:17:20",
-    "releasedAt": null,
+    "releasedAt": "2026-12-20T05:30:00",
     "baseline": false,
-    "releasedTo": null,
-    "releaseSource": null
+    "releasedTo": "SELF",
+    "releaseSource": "official"
   },
   {
     "id": "402222-20261124131500",
