@@ -688,12 +688,12 @@
         "warrantNumber": "12182026 330352"
       }
     ],
-    "status": "in_custody",
+    "status": "released",
     "firstSeen": "2026-12-18T04:17:17",
-    "releasedAt": null,
+    "releasedAt": "2026-12-19T21:10:12",
     "baseline": false,
-    "releasedTo": null,
-    "releaseSource": null
+    "releasedTo": "SELF",
+    "releaseSource": "official"
   },
   {
     "id": "73648-20261217222000",
