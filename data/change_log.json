@@ -1,5 +1,29 @@
 [
   {
+    "id": "418790-20261219233700",
+    "inmateNumber": "418790",
+    "name": "ORTON, BREANN D",
+    "bookedAt": "2026-12-19T23:37:00",
+    "arrestingAgency": "CENT",
+    "bondTotal": 1000,
+    "charges": [
+      {
+        "description": "DUI",
+        "arrestDate": "2026-12-19T23:37:00",
+        "arrestingAgency": "CENT",
+        "court": "CNM",
+        "billingAgency": "CENT",
+        "bondType": "Cash or Bond",
+        "bondAmount": 1000,
+        "warrantNumber": "6A0453141"
+      }
+    ],
+    "status": "in_custody",
+    "firstSeen": "2026-12-20T00:49:21",
+    "releasedAt": null,
+    "baseline": false
+  },
+  {
     "id": "371131-20261219220300",
     "inmateNumber": "371131",
     "name": "ADDISON, RAECHEL MARIE",
