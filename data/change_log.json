@@ -5990,6 +5990,16 @@
         "warrantNumber": null
       },
       {
+        "description": "ASSAULT 3RD/POLICE OFFICER",
+        "arrestDate": "2026-11-29T20:17:00",
+        "arrestingAgency": "LCSO",
+        "court": "SUP",
+        "billingAgency": "LCSC",
+        "bondType": "No Bail",
+        "bondAmount": null,
+        "warrantNumber": "W"
+      },
+      {
         "description": "ASSAULT 3RD",
         "arrestDate": "2026-11-29T20:17:00",
         "arrestingAgency": "LCSO",
