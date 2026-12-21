@@ -9322,12 +9322,12 @@
         "warrantNumber": "T00869800"
       }
     ],
-    "status": "in_custody",
+    "status": "released",
     "firstSeen": "2026-11-17T22:17:16",
-    "releasedAt": null,
+    "releasedAt": "2026-12-20T22:11:18",
     "baseline": false,
-    "releasedTo": null,
-    "releaseSource": null
+    "releasedTo": "RELAY THURSTON",
+    "releaseSource": "official"
   },
   {
     "id": "333-20261117202000",
