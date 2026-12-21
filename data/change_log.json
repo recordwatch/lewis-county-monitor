@@ -4226,12 +4226,12 @@
         "warrantNumber": "6a0446685"
       }
     ],
-    "status": "in_custody",
+    "status": "released",
     "firstSeen": "2026-12-04T22:49:14",
-    "releasedAt": null,
+    "releasedAt": "2026-12-21T05:30:00",
     "baseline": false,
-    "releasedTo": null,
-    "releaseSource": null
+    "releasedTo": "SELF",
+    "releaseSource": "official"
   },
   {
     "id": "150908-20261204162100",
@@ -9318,7 +9318,7 @@
         "court": "ODC",
         "billingAgency": "OTAG",
         "bondType": "Cash or Bond",
-        "bondAmount": 1000,
+        "bondAmount": null,
         "warrantNumber": "T00869800"
       }
     ],
