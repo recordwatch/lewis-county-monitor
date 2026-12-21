@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-21T11:32:21",
+  "generatedAt": "2026-12-21T11:49:21",
   "monitoringSince": "2026-10-10T15:40:09",
   "totals": {
-    "bookingsTracked": 792,
-    "bookingsObserved": 643,
+    "bookingsTracked": 793,
+    "bookingsObserved": 644,
     "releasesObserved": 648,
-    "inCustody": 144,
-    "uniquePeople": 711
+    "inCustody": 145,
+    "uniquePeople": 712
   },
   "bookingsByDay": [
     {
@@ -156,7 +156,7 @@
     },
     {
       "date": "2026-12-21",
-      "booked": 0,
+      "booked": 1,
       "released": 2
     }
   ],
@@ -266,13 +266,13 @@
     {
       "name": "LCSO",
       "count": 196,
-      "pct": 24.8,
+      "pct": 24.7,
       "label": "Lewis County Sheriff's Office"
     },
     {
       "name": "JAIL",
-      "count": 179,
-      "pct": 22.6,
+      "count": 180,
+      "pct": 22.7,
       "label": "Lewis County Jail"
     },
     {
@@ -290,7 +290,7 @@
     {
       "name": "CHEH",
       "count": 89,
-      "pct": 11.3,
+      "pct": 11.2,
       "label": "Chehalis Police"
     },
     {
@@ -333,7 +333,7 @@
     },
     {
       "name": "LCD",
-      "count": 551,
+      "count": 552,
       "pct": 35.1,
       "label": "Lewis County District Court"
     },
@@ -457,7 +457,7 @@
   "bondTypes": [
     {
       "name": "Cash or Bond",
-      "count": 454,
+      "count": 455,
       "pct": 28.8
     },
     {
@@ -546,15 +546,15 @@
         "count": 25
       }
     ],
-    "currentMedianDaysHeld": 26.7,
+    "currentMedianDaysHeld": 26.2,
     "currentLongestDaysHeld": 834.8
   },
   "bond": {
-    "withBond": 103,
+    "withBond": 104,
     "noBond": 41,
-    "medianBond": 35000,
+    "medianBond": 32500,
     "maxBond": 3000000,
-    "totalBond": 19540950
+    "totalBond": 19551050
   },
   "chargesPerBooking": 2
 }
