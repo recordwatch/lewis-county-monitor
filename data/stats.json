@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-22T02:49:35",
+  "generatedAt": "2026-12-22T03:17:38",
   "monitoringSince": "2026-10-10T15:40:09",
   "totals": {
-    "bookingsTracked": 796,
-    "bookingsObserved": 647,
+    "bookingsTracked": 797,
+    "bookingsObserved": 648,
     "releasesObserved": 656,
-    "inCustody": 140,
-    "uniquePeople": 715
+    "inCustody": 141,
+    "uniquePeople": 716
   },
   "bookingsByDay": [
     {
@@ -156,14 +156,14 @@
     },
     {
       "date": "2026-12-22",
-      "booked": 2,
+      "booked": 3,
       "released": 3
     }
   ],
   "topCharges": [
     {
       "name": "DUI",
-      "count": 132,
+      "count": 133,
       "pct": 8.3
     },
     {
@@ -189,7 +189,7 @@
     {
       "name": "Drive w/o req ignition intrlck",
       "count": 44,
-      "pct": 2.8
+      "pct": 2.7
     },
     {
       "name": "POSS of Controlled Substance-Gross Misdemeanor/FTA",
@@ -266,7 +266,7 @@
     {
       "name": "LCSO",
       "count": 197,
-      "pct": 24.8,
+      "pct": 24.7,
       "label": "Lewis County Sheriff's Office"
     },
     {
@@ -278,13 +278,13 @@
     {
       "name": "CENT",
       "count": 173,
-      "pct": 21.8,
+      "pct": 21.7,
       "label": "Centralia Police"
     },
     {
       "name": "WASH",
-      "count": 102,
-      "pct": 12.8,
+      "count": 103,
+      "pct": 12.9,
       "label": "Washington State Patrol"
     },
     {
@@ -328,13 +328,13 @@
     {
       "name": "SUP",
       "count": 571,
-      "pct": 36.3,
+      "pct": 36.2,
       "label": "Lewis County Superior Court"
     },
     {
       "name": "LCD",
-      "count": 553,
-      "pct": 35.1,
+      "count": 554,
+      "pct": 35.2,
       "label": "Lewis County District Court"
     },
     {
@@ -472,8 +472,8 @@
     },
     {
       "name": "No Bail",
-      "count": 220,
-      "pct": 13.9
+      "count": 221,
+      "pct": 14
     },
     {
       "name": "Released by Court",
@@ -546,12 +546,12 @@
         "count": 25
       }
     ],
-    "currentMedianDaysHeld": 27.9,
+    "currentMedianDaysHeld": 27.8,
     "currentLongestDaysHeld": 835.4
   },
   "bond": {
     "withBond": 101,
-    "noBond": 39,
+    "noBond": 40,
     "medianBond": 45100,
     "maxBond": 3000000,
     "totalBond": 19535450
