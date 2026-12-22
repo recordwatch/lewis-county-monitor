@@ -30,7 +30,7 @@ confirmed, noting the date and evidence.
 ## What it is
 A public jail roster monitor for Lewis County, WA, built from the same
 template as `recordwatch/cowlitz-county-monitor` (itself modeled on the Kitsap
-monitor). Scrapes the jail roster every 30 minutes, tracks bookings and
+monitor). Scrapes the jail roster about every 20 minutes, tracks bookings and
 releases, and serves a static site.
 
 ## Sources
@@ -68,7 +68,7 @@ releases, and serves a static site.
   parses (`YYYY-MM-DDTHH:MM:SS`) counts as a match, since `toLocalIso()`
   returns the raw text when it doesn't (fixed 2026-12-09; 0 bad values in
   the data then). Not found, unparseable or ambiguous →
-  `releaseSource: 'observed'` (scrape time, ~30 min accuracy), and later runs
+  `releaseSource: 'observed'` (scrape time, ~20 min accuracy), and later runs
   retry the match for two days. The next-booking bound was added 2026-12-09:
   without it the retry stamped a person's one real release onto a false
   release of the same stay. That left 6 split bookings with both halves
@@ -114,8 +114,8 @@ releases, and serves a static site.
 ## Scheduling (important)
 - GitHub's own `schedule:` cron is unreliable for small repos — Kitsap's
   measured gaps were 3–9 hours (median ~5.5 h), not 30 minutes.
-- The real trigger is an external **cron-job.org** job that POSTs every 30
-  minutes to
+- The real trigger is an external **cron-job.org** job that POSTs about
+  every 20 minutes (measured 2026-12-21: median gap 17 min over the last 100 runs) to
   `https://api.github.com/repos/recordwatch/lewis-county-monitor/actions/workflows/scrape.yml/dispatches`
   with body `{"ref":"main"}`. The workflow's own `schedule:` stays as a backup.
 - It authenticates with a fine-grained GitHub token (Actions: read & write on
