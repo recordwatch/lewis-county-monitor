@@ -6161,9 +6161,9 @@
         "arrestingAgency": "LCSO",
         "court": "SUP",
         "billingAgency": "LCSC",
-        "bondType": "No Bail",
+        "bondType": "Released by Court",
         "bondAmount": null,
-        "warrantNumber": "W"
+        "warrantNumber": "not charged"
       },
       {
         "description": "ASSAULT 3RD",
@@ -6173,7 +6173,7 @@
         "billingAgency": "LCSC",
         "bondType": "Cash or Bond",
         "bondAmount": 25000,
-        "warrantNumber": "W"
+        "warrantNumber": "2610065821"
       }
     ],
     "status": "in_custody",
