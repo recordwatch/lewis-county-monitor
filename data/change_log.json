@@ -9148,12 +9148,12 @@
         "warrantNumber": "6A0217538"
       }
     ],
-    "status": "in_custody",
+    "status": "released",
     "firstSeen": "2026-11-18T20:49:14",
-    "releasedAt": null,
+    "releasedAt": "2026-12-22T05:30:00",
     "baseline": false,
-    "releasedTo": null,
-    "releaseSource": null
+    "releasedTo": "SELF",
+    "releaseSource": "official"
   },
   {
     "id": "250568-20261118120000",
