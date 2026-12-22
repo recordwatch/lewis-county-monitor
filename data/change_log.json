@@ -1,5 +1,29 @@
 [
   {
+    "id": "378925-20261222004400",
+    "inmateNumber": "378925",
+    "name": "LUPO, RACHEL NICOLE",
+    "bookedAt": "2026-12-22T00:44:00",
+    "arrestingAgency": "LCSO",
+    "bondTotal": null,
+    "charges": [
+      {
+        "description": "ASSAULT 4TH DEGREE/DV",
+        "arrestDate": "2026-12-22T00:44:00",
+        "arrestingAgency": "LCSO",
+        "court": "LCD",
+        "billingAgency": "LC",
+        "bondType": "No Bail",
+        "bondAmount": null,
+        "warrantNumber": "6A0451531"
+      }
+    ],
+    "status": "in_custody",
+    "firstSeen": "2026-12-22T01:32:26",
+    "releasedAt": null,
+    "baseline": false
+  },
+  {
     "id": "303085-20261221220600",
     "inmateNumber": "303085",
     "name": "KILLIAN, RYAN M",

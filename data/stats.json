@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-22T01:17:23",
+  "generatedAt": "2026-12-22T01:32:26",
   "monitoringSince": "2026-10-10T15:40:09",
   "totals": {
-    "bookingsTracked": 794,
-    "bookingsObserved": 645,
+    "bookingsTracked": 795,
+    "bookingsObserved": 646,
     "releasesObserved": 653,
-    "inCustody": 141,
-    "uniquePeople": 713
+    "inCustody": 142,
+    "uniquePeople": 714
   },
   "bookingsByDay": [
     {
@@ -156,7 +156,7 @@
     },
     {
       "date": "2026-12-22",
-      "booked": 0,
+      "booked": 1,
       "released": 0
     }
   ],
@@ -198,7 +198,7 @@
     },
     {
       "name": "ASSAULT 4TH DEGREE/DV",
-      "count": 38,
+      "count": 39,
       "pct": 2.4
     },
     {
@@ -265,8 +265,8 @@
   "topAgencies": [
     {
       "name": "LCSO",
-      "count": 196,
-      "pct": 24.7,
+      "count": 197,
+      "pct": 24.8,
       "label": "Lewis County Sheriff's Office"
     },
     {
@@ -284,7 +284,7 @@
     {
       "name": "WASH",
       "count": 102,
-      "pct": 12.9,
+      "pct": 12.8,
       "label": "Washington State Patrol"
     },
     {
@@ -333,7 +333,7 @@
     },
     {
       "name": "LCD",
-      "count": 552,
+      "count": 553,
       "pct": 35.1,
       "label": "Lewis County District Court"
     },
@@ -472,7 +472,7 @@
     },
     {
       "name": "No Bail",
-      "count": 219,
+      "count": 220,
       "pct": 13.9
     },
     {
@@ -546,12 +546,12 @@
         "count": 25
       }
     ],
-    "currentMedianDaysHeld": 28,
+    "currentMedianDaysHeld": 27.8,
     "currentLongestDaysHeld": 835.4
   },
   "bond": {
     "withBond": 101,
-    "noBond": 40,
+    "noBond": 41,
     "medianBond": 45100,
     "maxBond": 3000000,
     "totalBond": 19538450
