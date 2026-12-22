@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-22T10:49:18",
+  "generatedAt": "2026-12-22T11:17:21",
   "monitoringSince": "2026-10-10T15:40:09",
   "totals": {
-    "bookingsTracked": 797,
-    "bookingsObserved": 648,
+    "bookingsTracked": 798,
+    "bookingsObserved": 649,
     "releasesObserved": 657,
-    "inCustody": 140,
-    "uniquePeople": 716
+    "inCustody": 141,
+    "uniquePeople": 717
   },
   "bookingsByDay": [
     {
@@ -156,7 +156,7 @@
     },
     {
       "date": "2026-12-22",
-      "booked": 3,
+      "booked": 4,
       "released": 4
     }
   ],
@@ -173,8 +173,8 @@
     },
     {
       "name": "OTHER AGENCY HOLD",
-      "count": 82,
-      "pct": 5.1
+      "count": 83,
+      "pct": 5.2
     },
     {
       "name": "POSS of Controlled Substance",
@@ -271,8 +271,8 @@
     },
     {
       "name": "JAIL",
-      "count": 180,
-      "pct": 22.6,
+      "count": 181,
+      "pct": 22.7,
       "label": "Lewis County Jail"
     },
     {
@@ -334,7 +334,7 @@
     {
       "name": "LCD",
       "count": 554,
-      "pct": 35.2,
+      "pct": 35.1,
       "label": "Lewis County District Court"
     },
     {
@@ -368,16 +368,16 @@
       "label": "Napavine Municipal Court"
     },
     {
+      "name": "OSC",
+      "count": 19,
+      "pct": 1.2,
+      "label": "OSC"
+    },
+    {
       "name": "ODC",
       "count": 19,
       "pct": 1.2,
       "label": "ODC"
-    },
-    {
-      "name": "OSC",
-      "count": 18,
-      "pct": 1.1,
-      "label": "OSC"
     },
     {
       "name": "OMC",
@@ -468,11 +468,11 @@
     {
       "name": "Serving Time",
       "count": 248,
-      "pct": 15.7
+      "pct": 15.6
     },
     {
       "name": "No Bail",
-      "count": 221,
+      "count": 222,
       "pct": 14
     },
     {
@@ -546,12 +546,12 @@
         "count": 25
       }
     ],
-    "currentMedianDaysHeld": 28.2,
+    "currentMedianDaysHeld": 28.1,
     "currentLongestDaysHeld": 835.8
   },
   "bond": {
     "withBond": 101,
-    "noBond": 39,
+    "noBond": 40,
     "medianBond": 45100,
     "maxBond": 3000000,
     "totalBond": 19535450
