@@ -474,12 +474,12 @@
         "warrantNumber": "26-1-00439-21"
       }
     ],
-    "status": "in_custody",
+    "status": "released",
     "firstSeen": "2026-12-18T23:17:24",
-    "releasedAt": null,
+    "releasedAt": "2026-12-21T17:30:00",
     "baseline": false,
-    "releasedTo": null,
-    "releaseSource": null
+    "releasedTo": "SELF",
+    "releaseSource": "official"
   },
   {
     "id": "424356-20261218151200",
