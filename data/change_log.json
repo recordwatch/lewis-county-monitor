@@ -57,7 +57,7 @@
     "name": "LUPO, RACHEL NICOLE",
     "bookedAt": "2026-12-22T00:44:00",
     "arrestingAgency": "LCSO",
-    "bondTotal": null,
+    "bondTotal": 5000,
     "charges": [
       {
         "description": "ASSAULT 4TH DEGREE/DV",
@@ -65,9 +65,19 @@
         "arrestingAgency": "LCSO",
         "court": "LCD",
         "billingAgency": "LC",
-        "bondType": "No Bail",
-        "bondAmount": null,
+        "bondType": "Cash or Bond",
+        "bondAmount": 2500,
         "warrantNumber": "6A0451531"
+      },
+      {
+        "description": "ASSAULT 4TH DEGREE",
+        "arrestDate": "2026-12-22T00:44:00",
+        "arrestingAgency": "LCSO",
+        "court": "LCD",
+        "billingAgency": "LC",
+        "bondType": "Cash or Bond",
+        "bondAmount": 2500,
+        "warrantNumber": "6A0100796"
       }
     ],
     "status": "in_custody",

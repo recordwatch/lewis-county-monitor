@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-22T15:32:23",
+  "generatedAt": "2026-12-22T15:38:28",
   "monitoringSince": "2026-10-10T15:40:09",
   "totals": {
     "bookingsTracked": 798,
@@ -237,17 +237,17 @@
       "pct": 1.2
     },
     {
+      "name": "ASSAULT 4TH DEGREE",
+      "count": 18,
+      "pct": 1.1
+    },
+    {
       "name": "DRUG COURT SANCTIONS",
       "count": 18,
       "pct": 1.1
     },
     {
       "name": "DWLS 2ND DEGREE",
-      "count": 17,
-      "pct": 1.1
-    },
-    {
-      "name": "ASSAULT 4TH DEGREE",
       "count": 17,
       "pct": 1.1
     },
@@ -333,7 +333,7 @@
     },
     {
       "name": "LCD",
-      "count": 554,
+      "count": 555,
       "pct": 35.1,
       "label": "Lewis County District Court"
     },
@@ -457,8 +457,8 @@
   "bondTypes": [
     {
       "name": "Cash or Bond",
-      "count": 454,
-      "pct": 28.6
+      "count": 456,
+      "pct": 28.7
     },
     {
       "name": "Included",
@@ -472,8 +472,8 @@
     },
     {
       "name": "No Bail",
-      "count": 219,
-      "pct": 13.8
+      "count": 218,
+      "pct": 13.7
     },
     {
       "name": "Released by Court",
@@ -550,11 +550,11 @@
     "currentLongestDaysHeld": 836
   },
   "bond": {
-    "withBond": 99,
-    "noBond": 35,
-    "medianBond": 50000,
+    "withBond": 100,
+    "noBond": 34,
+    "medianBond": 47550,
     "maxBond": 3000000,
-    "totalBond": 19531850
+    "totalBond": 19536850
   },
   "chargesPerBooking": 2
 }
