@@ -1,5 +1,29 @@
 [
   {
+    "id": "303085-20261221220600",
+    "inmateNumber": "303085",
+    "name": "KILLIAN, RYAN M",
+    "bookedAt": "2026-12-21T22:06:00",
+    "arrestingAgency": "CENT",
+    "bondTotal": null,
+    "charges": [
+      {
+        "description": "Malicious Prosecution",
+        "arrestDate": "2026-12-21T22:06:00",
+        "arrestingAgency": "CENT",
+        "court": "SUP",
+        "billingAgency": "LCSC",
+        "bondType": "No Bail",
+        "bondAmount": null,
+        "warrantNumber": "W"
+      }
+    ],
+    "status": "in_custody",
+    "firstSeen": "2026-12-21T23:17:20",
+    "releasedAt": null,
+    "baseline": false
+  },
+  {
     "id": "420766-20261221103500",
     "inmateNumber": "420766",
     "name": "LELEI, VILIAMU",
