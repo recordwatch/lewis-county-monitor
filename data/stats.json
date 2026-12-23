@@ -1,11 +1,11 @@
 {
-  "generatedAt": "2026-12-23T02:17:20",
+  "generatedAt": "2026-12-23T02:32:24",
   "monitoringSince": "2026-10-10T15:40:09",
   "totals": {
     "bookingsTracked": 800,
     "bookingsObserved": 651,
-    "releasesObserved": 668,
-    "inCustody": 132,
+    "releasesObserved": 669,
+    "inCustody": 131,
     "uniquePeople": 719
   },
   "bookingsByDay": [
@@ -157,7 +157,7 @@
     {
       "date": "2026-12-23",
       "booked": 0,
-      "released": 1
+      "released": 2
     }
   ],
   "topCharges": [
@@ -396,7 +396,7 @@
     {
       "name": "SELF",
       "count": 518,
-      "pct": 78.7
+      "pct": 78.6
     },
     {
       "name": "DOC",
@@ -425,8 +425,8 @@
     },
     {
       "name": "RELAY TO THURSTON",
-      "count": 4,
-      "pct": 0.6
+      "count": 5,
+      "pct": 0.8
     },
     {
       "name": "DOC RELOCATE",
@@ -517,13 +517,13 @@
     }
   ],
   "stay": {
-    "releasedCount": 668,
+    "releasedCount": 669,
     "medianDays": 2.6,
     "meanDays": 15.5,
     "buckets": [
       {
         "label": "< 1 day",
-        "count": 172
+        "count": 173
       },
       {
         "label": "1–3 days",
@@ -546,12 +546,12 @@
         "count": 25
       }
     ],
-    "currentMedianDaysHeld": 34.2,
+    "currentMedianDaysHeld": 34.7,
     "currentLongestDaysHeld": 836.4
   },
   "bond": {
     "withBond": 99,
-    "noBond": 33,
+    "noBond": 32,
     "medianBond": 50000,
     "maxBond": 3000000,
     "totalBond": 19546350
