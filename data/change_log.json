@@ -1914,12 +1914,12 @@
         "warrantNumber": "2610065221"
       }
     ],
-    "status": "in_custody",
+    "status": "released",
     "firstSeen": "2026-12-15T21:49:16",
-    "releasedAt": null,
+    "releasedAt": "2026-12-23T11:00:00",
     "baseline": false,
-    "releasedTo": null,
-    "releaseSource": null
+    "releasedTo": "RELAY CLACKAMAS",
+    "releaseSource": "official"
   },
   {
     "id": "227398-20261215115800",
@@ -5036,12 +5036,12 @@
         "warrantNumber": "2610036821"
       }
     ],
-    "status": "in_custody",
+    "status": "released",
     "firstSeen": "2026-12-03T16:17:15",
-    "releasedAt": null,
+    "releasedAt": "2026-12-23T09:00:00",
     "baseline": false,
-    "releasedTo": null,
-    "releaseSource": null
+    "releasedTo": "WCCW",
+    "releaseSource": "official"
   },
   {
     "id": "423974-20261203011000",
@@ -10042,12 +10042,12 @@
         "warrantNumber": "862074 111526"
       }
     ],
-    "status": "in_custody",
+    "status": "released",
     "firstSeen": "2026-11-15T23:17:16",
-    "releasedAt": null,
+    "releasedAt": "2026-12-23T09:00:00",
     "baseline": false,
-    "releasedTo": null,
-    "releaseSource": null
+    "releasedTo": "DOC",
+    "releaseSource": "official"
   },
   {
     "id": "335673-20261115162500",
