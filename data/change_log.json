@@ -13382,12 +13382,12 @@
         "warrantNumber": "25-1-00191-21"
       }
     ],
-    "status": "in_custody",
+    "status": "released",
     "firstSeen": "2026-11-03T21:17:24",
-    "releasedAt": null,
+    "releasedAt": "2026-12-23T08:00:00",
     "baseline": false,
-    "releasedTo": null,
-    "releaseSource": null
+    "releasedTo": "SELF",
+    "releaseSource": "official"
   },
   {
     "id": "223522-20261103021500",
