@@ -1585,8 +1585,8 @@
         "arrestingAgency": "CHEH",
         "court": "LCD",
         "billingAgency": "LC",
-        "bondType": "Cash or Bond",
-        "bondAmount": 10100,
+        "bondType": "No Bail",
+        "bondAmount": null,
         "warrantNumber": "26Y000384"
       }
     ],
@@ -3613,8 +3613,8 @@
         "arrestingAgency": "LCSO",
         "court": "LCD",
         "billingAgency": "LC",
-        "bondType": "Cash or Bond",
-        "bondAmount": 10100,
+        "bondType": "No Bail",
+        "bondAmount": null,
         "warrantNumber": "26Y000392"
       },
       {
