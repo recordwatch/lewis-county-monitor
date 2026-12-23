@@ -15,7 +15,7 @@
         "billingAgency": "LCSC",
         "bondType": "No Bail",
         "bondAmount": null,
-        "warrantNumber": "W"
+        "warrantNumber": "26-1-00663-21"
       }
     ],
     "status": "in_custody",
@@ -31,7 +31,7 @@
     "name": "PARENT, MARY ELIZABETH",
     "bookedAt": "2026-12-22T15:50:00",
     "arrestingAgency": "LCSO",
-    "bondTotal": 15500,
+    "bondTotal": 15000,
     "charges": [
       {
         "description": "DWLS 3RD DEGREE",
@@ -39,8 +39,8 @@
         "arrestingAgency": "LCSO",
         "court": "LCD",
         "billingAgency": "LC",
-        "bondType": "Cash or Bond",
-        "bondAmount": 500,
+        "bondType": "Released by Court",
+        "bondAmount": null,
         "warrantNumber": "6A0450396"
       },
       {
@@ -5962,12 +5962,12 @@
         "warrantNumber": "5A0800890"
       }
     ],
-    "status": "in_custody",
+    "status": "released",
     "firstSeen": "2026-11-30T22:49:17",
-    "releasedAt": null,
+    "releasedAt": "2026-12-23T15:00:00",
     "baseline": false,
-    "releasedTo": null,
-    "releaseSource": null
+    "releasedTo": "SELF",
+    "releaseSource": "official"
   },
   {
     "id": "3088-20261130125500",
@@ -22581,8 +22581,8 @@
         "arrestingAgency": "LCSO",
         "court": "LCD",
         "billingAgency": "LC",
-        "bondType": "Cash or Bond",
-        "bondAmount": 2500,
+        "bondType": "Released by Court",
+        "bondAmount": null,
         "warrantNumber": "25Y000060"
       },
       {
