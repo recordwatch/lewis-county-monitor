@@ -38,7 +38,7 @@
         "arrestDate": "2026-12-22T15:50:00",
         "arrestingAgency": "LCSO",
         "court": "LCD",
-        "billingAgency": null,
+        "billingAgency": "LC",
         "bondType": "Cash or Bond",
         "bondAmount": 500,
         "warrantNumber": "6A0450396"
