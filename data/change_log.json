@@ -1285,7 +1285,7 @@
         "arrestingAgency": "TOLE",
         "court": "WLM",
         "billingAgency": "WINL",
-        "bondType": "No Bail",
+        "bondType": "Serving Time",
         "bondAmount": null,
         "warrantNumber": "6A0259234"
       }
@@ -6156,12 +6156,12 @@
         "warrantNumber": "5Z1186351"
       }
     ],
-    "status": "in_custody",
+    "status": "released",
     "firstSeen": "2026-11-30T09:32:18",
-    "releasedAt": null,
+    "releasedAt": "2026-12-23T15:04:53",
     "baseline": false,
-    "releasedTo": null,
-    "releaseSource": null
+    "releasedTo": "SELF",
+    "releaseSource": "official"
   },
   {
     "id": "423893-20261129230300",
