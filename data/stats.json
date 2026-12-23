@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-23T00:49:17",
+  "generatedAt": "2026-12-23T01:17:23",
   "monitoringSince": "2026-10-10T15:40:09",
   "totals": {
-    "bookingsTracked": 799,
-    "bookingsObserved": 650,
+    "bookingsTracked": 800,
+    "bookingsObserved": 651,
     "releasesObserved": 667,
-    "inCustody": 132,
-    "uniquePeople": 718
+    "inCustody": 133,
+    "uniquePeople": 719
   },
   "bookingsByDay": [
     {
@@ -151,7 +151,7 @@
     },
     {
       "date": "2026-12-22",
-      "booked": 5,
+      "booked": 6,
       "released": 14
     },
     {
@@ -289,8 +289,8 @@
     },
     {
       "name": "CHEH",
-      "count": 89,
-      "pct": 11.2,
+      "count": 90,
+      "pct": 11.3,
       "label": "Chehalis Police"
     },
     {
@@ -327,8 +327,8 @@
   "courts": [
     {
       "name": "SUP",
-      "count": 573,
-      "pct": 36.2,
+      "count": 574,
+      "pct": 36.3,
       "label": "Lewis County Superior Court"
     },
     {
@@ -472,8 +472,8 @@
     },
     {
       "name": "No Bail",
-      "count": 218,
-      "pct": 13.7
+      "count": 219,
+      "pct": 13.8
     },
     {
       "name": "Released by Court",
@@ -546,12 +546,12 @@
         "count": 25
       }
     ],
-    "currentMedianDaysHeld": 34.1,
-    "currentLongestDaysHeld": 836.3
+    "currentMedianDaysHeld": 33.6,
+    "currentLongestDaysHeld": 836.4
   },
   "bond": {
     "withBond": 99,
-    "noBond": 33,
+    "noBond": 34,
     "medianBond": 50000,
     "maxBond": 3000000,
     "totalBond": 19546350

@@ -1,5 +1,29 @@
 [
   {
+    "id": "217240-20261222230100",
+    "inmateNumber": "217240",
+    "name": "DUNHAM, JASON RAY",
+    "bookedAt": "2026-12-22T23:01:00",
+    "arrestingAgency": "CHEH",
+    "bondTotal": null,
+    "charges": [
+      {
+        "description": "ORGANIZED RETAIL THEFT",
+        "arrestDate": "2026-12-22T23:01:00",
+        "arrestingAgency": "CHEH",
+        "court": "SUP",
+        "billingAgency": "LCSC",
+        "bondType": "No Bail",
+        "bondAmount": null,
+        "warrantNumber": "W"
+      }
+    ],
+    "status": "in_custody",
+    "firstSeen": "2026-12-23T01:17:23",
+    "releasedAt": null,
+    "baseline": false
+  },
+  {
     "id": "424426-20261222155000",
     "inmateNumber": "424426",
     "name": "PARENT, MARY ELIZABETH",
