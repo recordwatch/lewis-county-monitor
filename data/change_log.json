@@ -3577,8 +3577,8 @@
         "arrestingAgency": "JAIL",
         "court": "SUP",
         "billingAgency": "LCSC",
-        "bondType": "Cash or Bond",
-        "bondAmount": 15000,
+        "bondType": "Serving Time",
+        "bondAmount": null,
         "warrantNumber": "2610021921"
       },
       {
@@ -3587,8 +3587,8 @@
         "arrestingAgency": "JAIL",
         "court": "SUP",
         "billingAgency": "LCSC",
-        "bondType": "Cash or Bond",
-        "bondAmount": 50000,
+        "bondType": "Serving Time",
+        "bondAmount": null,
         "warrantNumber": "2610059021"
       }
     ],
