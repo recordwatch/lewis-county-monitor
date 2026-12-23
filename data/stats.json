@@ -1,11 +1,11 @@
 {
-  "generatedAt": "2026-12-23T08:17:24",
+  "generatedAt": "2026-12-23T08:32:22",
   "monitoringSince": "2026-10-10T15:40:09",
   "totals": {
     "bookingsTracked": 800,
     "bookingsObserved": 651,
-    "releasesObserved": 670,
-    "inCustody": 130,
+    "releasesObserved": 671,
+    "inCustody": 129,
     "uniquePeople": 719
   },
   "bookingsByDay": [
@@ -157,7 +157,7 @@
     {
       "date": "2026-12-23",
       "booked": 0,
-      "released": 3
+      "released": 4
     }
   ],
   "topCharges": [
@@ -396,12 +396,12 @@
     {
       "name": "SELF",
       "count": 519,
-      "pct": 78.6
+      "pct": 78.5
     },
     {
       "name": "DOC",
-      "count": 16,
-      "pct": 2.4
+      "count": 17,
+      "pct": 2.6
     },
     {
       "name": "WCC",
@@ -517,7 +517,7 @@
     }
   ],
   "stay": {
-    "releasedCount": 670,
+    "releasedCount": 671,
     "medianDays": 2.6,
     "meanDays": 15.5,
     "buckets": [
@@ -531,7 +531,7 @@
       },
       {
         "label": "3–7 days",
-        "count": 93
+        "count": 94
       },
       {
         "label": "1–4 weeks",
@@ -546,12 +546,12 @@
         "count": 25
       }
     ],
-    "currentMedianDaysHeld": 34.4,
+    "currentMedianDaysHeld": 34.9,
     "currentLongestDaysHeld": 836.7
   },
   "bond": {
     "withBond": 99,
-    "noBond": 31,
+    "noBond": 30,
     "medianBond": 50000,
     "maxBond": 3000000,
     "totalBond": 19546350
