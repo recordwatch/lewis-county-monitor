@@ -116,12 +116,12 @@
         "warrantNumber": "6A0100796"
       }
     ],
-    "status": "in_custody",
+    "status": "released",
     "firstSeen": "2026-12-22T01:32:26",
-    "releasedAt": null,
+    "releasedAt": "2026-12-22T21:30:16",
     "baseline": false,
-    "releasedTo": null,
-    "releaseSource": null
+    "releasedTo": "SELF FREEDOM BB",
+    "releaseSource": "official"
   },
   {
     "id": "319529-20261222000500",
@@ -360,12 +360,12 @@
         "warrantNumber": "6A0437306"
       }
     ],
-    "status": "in_custody",
+    "status": "released",
     "firstSeen": "2026-12-19T19:17:23",
-    "releasedAt": null,
+    "releasedAt": "2026-12-22T22:03:57",
     "baseline": false,
-    "releasedTo": null,
-    "releaseSource": null
+    "releasedTo": "MEDIX FOR ITA",
+    "releaseSource": "official"
   },
   {
     "id": "317768-20261219144300",
