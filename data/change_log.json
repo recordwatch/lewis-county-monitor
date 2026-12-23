@@ -634,12 +634,12 @@
         "warrantNumber": "4A0055396"
       }
     ],
-    "status": "in_custody",
+    "status": "released",
     "firstSeen": "2026-12-19T15:32:22",
-    "releasedAt": null,
+    "releasedAt": "2026-12-23T05:30:00",
     "baseline": false,
-    "releasedTo": null,
-    "releaseSource": null
+    "releasedTo": "SELF",
+    "releaseSource": "official"
   },
   {
     "id": "301546-20261218174400",
