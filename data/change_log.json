@@ -5,7 +5,7 @@
     "name": "PARENT, MARY ELIZABETH",
     "bookedAt": "2026-12-22T15:50:00",
     "arrestingAgency": "LCSO",
-    "bondTotal": null,
+    "bondTotal": 15500,
     "charges": [
       {
         "description": "DWLS 3RD DEGREE",
@@ -13,19 +13,19 @@
         "arrestingAgency": "LCSO",
         "court": "LCD",
         "billingAgency": null,
-        "bondType": null,
-        "bondAmount": null,
+        "bondType": "Cash or Bond",
+        "bondAmount": 500,
         "warrantNumber": "6A0450396"
       },
       {
         "description": "OTHER AGENCY HOLD",
         "arrestDate": "2026-12-22T15:50:00",
         "arrestingAgency": "LCSO",
-        "court": null,
-        "billingAgency": null,
-        "bondType": null,
-        "bondAmount": null,
-        "warrantNumber": null
+        "court": "ODC",
+        "billingAgency": "OTAG",
+        "bondType": "Cash or Bond",
+        "bondAmount": 15000,
+        "warrantNumber": "CC2024015"
       }
     ],
     "status": "in_custody",
