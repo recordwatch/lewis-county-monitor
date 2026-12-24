@@ -44,12 +44,12 @@
         "warrantNumber": "6A0436373"
       }
     ],
-    "status": "in_custody",
+    "status": "released",
     "firstSeen": "2026-12-24T02:17:23",
-    "releasedAt": null,
+    "releasedAt": "2026-12-24T12:45:00",
     "baseline": false,
-    "releasedTo": null,
-    "releaseSource": null
+    "releasedTo": "SELF",
+    "releaseSource": "official"
   },
   {
     "id": "340523-20261223202900",
@@ -57,7 +57,7 @@
     "name": "ARRINGTON, ELIZABETH ANN",
     "bookedAt": "2026-12-23T20:29:00",
     "arrestingAgency": "LCSO",
-    "bondTotal": 7500,
+    "bondTotal": 5000,
     "charges": [
       {
         "description": "POSS of Controlled Substance",
@@ -75,8 +75,8 @@
         "arrestingAgency": "LCSO",
         "court": "WLM",
         "billingAgency": "WINL",
-        "bondType": "Cash or Bond",
-        "bondAmount": 2500,
+        "bondType": "Released by Court",
+        "bondAmount": null,
         "warrantNumber": "6A0436358"
       }
     ],
