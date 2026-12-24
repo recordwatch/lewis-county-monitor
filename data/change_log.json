@@ -1,37 +1,63 @@
 [
   {
+    "id": "287544-20261223211900",
+    "inmateNumber": "287544",
+    "name": "WALSH, JONATHAN WAYNE",
+    "bookedAt": "2026-12-23T21:19:00",
+    "arrestingAgency": "WINL",
+    "bondTotal": 1000,
+    "charges": [
+      {
+        "description": "ASSAULT 4TH DV",
+        "arrestDate": "2026-12-23T21:19:00",
+        "arrestingAgency": "WINL",
+        "court": "WLM",
+        "billingAgency": "WINL",
+        "bondType": "Cash or Bond",
+        "bondAmount": 1000,
+        "warrantNumber": "6A0436373"
+      }
+    ],
+    "status": "in_custody",
+    "firstSeen": "2026-12-24T02:17:23",
+    "releasedAt": null,
+    "baseline": false
+  },
+  {
     "id": "340523-20261223202900",
     "inmateNumber": "340523",
     "name": "ARRINGTON, ELIZABETH ANN",
     "bookedAt": "2026-12-23T20:29:00",
     "arrestingAgency": "LCSO",
-    "bondTotal": null,
+    "bondTotal": 3500,
     "charges": [
       {
         "description": "POSS of Controlled Substance",
         "arrestDate": "2026-12-23T20:29:00",
         "arrestingAgency": "LCSO",
-        "court": null,
-        "billingAgency": null,
-        "bondType": null,
-        "bondAmount": null,
-        "warrantNumber": null
+        "court": "LCD",
+        "billingAgency": "LC",
+        "bondType": "Cash or Bond",
+        "bondAmount": 1000,
+        "warrantNumber": "6A0454108"
       },
       {
         "description": "THEFT 3RD DEG/FTA",
         "arrestDate": "2026-12-23T20:29:00",
         "arrestingAgency": "LCSO",
-        "court": null,
-        "billingAgency": null,
-        "bondType": null,
-        "bondAmount": null,
-        "warrantNumber": null
+        "court": "WLM",
+        "billingAgency": "WINL",
+        "bondType": "Cash or Bond",
+        "bondAmount": 2500,
+        "warrantNumber": "6A0436358"
       }
     ],
     "status": "in_custody",
     "firstSeen": "2026-12-24T01:49:17",
     "releasedAt": null,
-    "baseline": false
+    "baseline": false,
+    "releasedTo": null,
+    "releaseSource": null
   },
   {
     "id": "352107-20261223202800",
