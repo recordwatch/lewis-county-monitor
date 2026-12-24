@@ -488,12 +488,12 @@
         "warrantNumber": "26-1-00663-21"
       }
     ],
-    "status": "in_custody",
+    "status": "released",
     "firstSeen": "2026-12-23T01:17:23",
-    "releasedAt": null,
+    "releasedAt": "2026-12-24T15:14:49",
     "baseline": false,
-    "releasedTo": null,
-    "releaseSource": null
+    "releasedTo": "SELF",
+    "releaseSource": "official"
   },
   {
     "id": "424426-20261222155000",
@@ -25598,7 +25598,7 @@
         "court": "SUP",
         "billingAgency": "LCSC",
         "bondType": "Cash or Bond",
-        "bondAmount": 10000,
+        "bondAmount": null,
         "warrantNumber": "2610019421"
       },
       {
