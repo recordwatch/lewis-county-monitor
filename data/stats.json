@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-24T11:17:22",
+  "generatedAt": "2026-12-24T11:32:20",
   "monitoringSince": "2026-10-10T15:40:09",
   "totals": {
     "bookingsTracked": 810,
@@ -169,7 +169,7 @@
     {
       "name": "DWLS 3RD DEGREE",
       "count": 99,
-      "pct": 6.1
+      "pct": 6
     },
     {
       "name": "OTHER AGENCY HOLD",
@@ -189,7 +189,7 @@
     {
       "name": "Drive w/o req ignition intrlck",
       "count": 45,
-      "pct": 2.8
+      "pct": 2.7
     },
     {
       "name": "POSS of Controlled Substance-Gross Misdemeanor/FTA",
@@ -203,8 +203,8 @@
     },
     {
       "name": "THEFT 3RD DEG",
-      "count": 36,
-      "pct": 2.2
+      "count": 37,
+      "pct": 2.3
     },
     {
       "name": "Protection Order Violation",
@@ -219,7 +219,7 @@
     {
       "name": "RESISTING ARREST",
       "count": 27,
-      "pct": 1.7
+      "pct": 1.6
     },
     {
       "name": "OBSTRUCTING A LAW ENFORCE OFCR",
@@ -327,14 +327,14 @@
   "courts": [
     {
       "name": "SUP",
-      "count": 589,
-      "pct": 36.6,
+      "count": 593,
+      "pct": 36.8,
       "label": "Lewis County Superior Court"
     },
     {
       "name": "LCD",
       "count": 563,
-      "pct": 35,
+      "pct": 34.9,
       "label": "Lewis County District Court"
     },
     {
@@ -458,12 +458,12 @@
     {
       "name": "Cash or Bond",
       "count": 459,
-      "pct": 28.4
+      "pct": 28.3
     },
     {
       "name": "Included",
-      "count": 262,
-      "pct": 16.2
+      "count": 266,
+      "pct": 16.4
     },
     {
       "name": "Serving Time",
@@ -472,13 +472,13 @@
     },
     {
       "name": "No Bail",
-      "count": 226,
-      "pct": 14
+      "count": 224,
+      "pct": 13.8
     },
     {
       "name": "Released by Court",
-      "count": 186,
-      "pct": 11.5
+      "count": 188,
+      "pct": 11.6
     },
     {
       "name": "Appearance Bond",
@@ -546,7 +546,7 @@
         "count": 27
       }
     ],
-    "currentMedianDaysHeld": 28.9,
+    "currentMedianDaysHeld": 29,
     "currentLongestDaysHeld": 837.8
   },
   "bond": {

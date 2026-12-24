@@ -264,24 +264,54 @@
     "bondTotal": null,
     "charges": [
       {
-        "description": "VEHICLE PROWL 2CD",
+        "description": "MAL MISCH 2ND/>750",
         "arrestDate": "2026-12-23T11:35:00",
         "arrestingAgency": "LCSO",
-        "court": null,
-        "billingAgency": null,
-        "bondType": null,
+        "court": "SUP",
+        "billingAgency": "LCSC",
+        "bondType": "Included",
         "bondAmount": null,
-        "warrantNumber": null
+        "warrantNumber": "2610066921"
       },
       {
-        "description": "THEFT 2ND/FROM VEHICLE",
+        "description": "THEFT 3RD DEG",
+        "arrestDate": "2026-12-23T11:35:00",
+        "arrestingAgency": "LCSO",
+        "court": "SUP",
+        "billingAgency": "LCSC",
+        "bondType": "Included",
+        "bondAmount": null,
+        "warrantNumber": "2610066921"
+      },
+      {
+        "description": "Identity Theft 2nd",
+        "arrestDate": "2026-12-23T11:35:00",
+        "arrestingAgency": "LCSO",
+        "court": "SUP",
+        "billingAgency": "LCSC",
+        "bondType": "Included",
+        "bondAmount": null,
+        "warrantNumber": "2610066921"
+      },
+      {
+        "description": "VEHICLE PROWL 2CD",
         "arrestDate": "2026-12-23T11:35:00",
         "arrestingAgency": "LCSO",
         "court": "SUP",
         "billingAgency": "LCSC",
         "bondType": "No Bail",
         "bondAmount": null,
-        "warrantNumber": "W"
+        "warrantNumber": "2610066921"
+      },
+      {
+        "description": "THEFT 2ND DEG>250",
+        "arrestDate": "2026-12-23T11:35:00",
+        "arrestingAgency": "LCSO",
+        "court": "SUP",
+        "billingAgency": "LCSC",
+        "bondType": "Included",
+        "bondAmount": null,
+        "warrantNumber": "2610066921"
       },
       {
         "description": "UNLAW FACTORING CREDIT CARDS",
@@ -289,9 +319,9 @@
         "arrestingAgency": "LCSO",
         "court": "SUP",
         "billingAgency": "LCSC",
-        "bondType": "No Bail",
+        "bondType": "Released by Court",
         "bondAmount": null,
-        "warrantNumber": "W"
+        "warrantNumber": "NOT FILED"
       },
       {
         "description": "MAL MISCH 1ST/>1500",
@@ -299,9 +329,9 @@
         "arrestingAgency": "LCSO",
         "court": "SUP",
         "billingAgency": "LCSC",
-        "bondType": "No Bail",
+        "bondType": "Released by Court",
         "bondAmount": null,
-        "warrantNumber": "W"
+        "warrantNumber": "NOT FILED"
       },
       {
         "description": "POSS STL PROP 1/>1500",
