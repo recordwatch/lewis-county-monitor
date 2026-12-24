@@ -1,5 +1,29 @@
 [
   {
+    "id": "219005-20261224085000",
+    "inmateNumber": "219005",
+    "name": "MCDRUMMOND, WAYNE M",
+    "bookedAt": "2026-12-24T08:50:00",
+    "arrestingAgency": "JAIL",
+    "bondTotal": null,
+    "charges": [
+      {
+        "description": "ESC COMMUNITY CUSTODY/FTA",
+        "arrestDate": "2026-12-24T08:50:00",
+        "arrestingAgency": "JAIL",
+        "court": "SUP",
+        "billingAgency": "LCSC",
+        "bondType": "No Bail",
+        "bondAmount": null,
+        "warrantNumber": "2610039121"
+      }
+    ],
+    "status": "in_custody",
+    "firstSeen": "2026-12-24T10:17:33",
+    "releasedAt": null,
+    "baseline": false
+  },
+  {
     "id": "287544-20261223211900",
     "inmateNumber": "287544",
     "name": "WALSH, JONATHAN WAYNE",
