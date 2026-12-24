@@ -13,8 +13,8 @@
         "arrestingAgency": "WINL",
         "court": "WLM",
         "billingAgency": "WINL",
-        "bondType": "Cash or Bond",
-        "bondAmount": 1000,
+        "bondType": "No Bail",
+        "bondAmount": null,
         "warrantNumber": "6A0436373"
       }
     ],
