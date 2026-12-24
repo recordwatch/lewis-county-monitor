@@ -484,7 +484,7 @@
         "court": "SUP",
         "billingAgency": "LCSC",
         "bondType": "Cash or Bond",
-        "bondAmount": 5000,
+        "bondAmount": null,
         "warrantNumber": "26-1-00663-21"
       }
     ],
