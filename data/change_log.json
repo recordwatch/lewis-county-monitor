@@ -5,43 +5,45 @@
     "name": "PHELAN, JOSEPH RYAN",
     "bookedAt": "2026-12-23T20:28:00",
     "arrestingAgency": "LCSO",
-    "bondTotal": null,
+    "bondTotal": 4600,
     "charges": [
       {
         "description": "OBSTRUCTING A LAW ENFORCE OFCR",
         "arrestDate": "2026-12-23T20:28:00",
         "arrestingAgency": "LCSO",
-        "court": null,
-        "billingAgency": null,
-        "bondType": null,
-        "bondAmount": null,
-        "warrantNumber": null
+        "court": "LCD",
+        "billingAgency": "LC",
+        "bondType": "Cash or Bond",
+        "bondAmount": 1000,
+        "warrantNumber": "6A0446232"
       },
       {
         "description": "MAKE FALSE STATEMENT",
         "arrestDate": "2026-12-23T20:28:00",
         "arrestingAgency": "LCSO",
-        "court": null,
-        "billingAgency": null,
-        "bondType": null,
-        "bondAmount": null,
-        "warrantNumber": null
+        "court": "LCD",
+        "billingAgency": "LC",
+        "bondType": "Cash or Bond",
+        "bondAmount": 1000,
+        "warrantNumber": "6A0446232"
       },
       {
         "description": "NVOL - Without ID/fta",
         "arrestDate": "2026-12-23T20:28:00",
         "arrestingAgency": "LCSO",
-        "court": null,
-        "billingAgency": null,
-        "bondType": null,
-        "bondAmount": null,
-        "warrantNumber": null
+        "court": "LCD",
+        "billingAgency": "LC",
+        "bondType": "Cash or Bond",
+        "bondAmount": 2600,
+        "warrantNumber": "6A0420581"
       }
     ],
     "status": "in_custody",
     "firstSeen": "2026-12-23T23:49:21",
     "releasedAt": null,
-    "baseline": false
+    "baseline": false,
+    "releasedTo": null,
+    "releaseSource": null
   },
   {
     "id": "64267-20261223200500",
@@ -65,7 +67,9 @@
     "status": "in_custody",
     "firstSeen": "2026-12-23T23:49:21",
     "releasedAt": null,
-    "baseline": false
+    "baseline": false,
+    "releasedTo": null,
+    "releaseSource": null
   },
   {
     "id": "199551-20261223115000",
@@ -156,30 +160,30 @@
         "arrestDate": "2026-12-23T11:35:00",
         "arrestingAgency": "LCSO",
         "court": "SUP",
-        "billingAgency": null,
-        "bondType": null,
+        "billingAgency": "LCSC",
+        "bondType": "No Bail",
         "bondAmount": null,
         "warrantNumber": "W"
       },
       {
-        "description": "UNLAW FACTORING CREDIT CARDS/FTA",
+        "description": "UNLAW FACTORING CREDIT CARDS",
         "arrestDate": "2026-12-23T11:35:00",
         "arrestingAgency": "LCSO",
-        "court": null,
-        "billingAgency": null,
-        "bondType": null,
+        "court": "SUP",
+        "billingAgency": "LCSC",
+        "bondType": "No Bail",
         "bondAmount": null,
-        "warrantNumber": null
+        "warrantNumber": "W"
       },
       {
         "description": "MAL MISCH 1ST/>1500",
         "arrestDate": "2026-12-23T11:35:00",
         "arrestingAgency": "LCSO",
-        "court": null,
-        "billingAgency": null,
-        "bondType": null,
+        "court": "SUP",
+        "billingAgency": "LCSC",
+        "bondType": "No Bail",
         "bondAmount": null,
-        "warrantNumber": null
+        "warrantNumber": "W"
       },
       {
         "description": "POSS STL PROP 1/>1500",
@@ -195,7 +199,9 @@
     "status": "in_custody",
     "firstSeen": "2026-12-23T23:49:21",
     "releasedAt": null,
-    "baseline": false
+    "baseline": false,
+    "releasedTo": null,
+    "releaseSource": null
   },
   {
     "id": "418628-20261223103000",

@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-23T23:49:21",
+  "generatedAt": "2026-12-24T00:17:38",
   "monitoringSince": "2026-10-10T15:40:09",
   "totals": {
     "bookingsTracked": 807,
@@ -9,11 +9,6 @@
     "uniquePeople": 723
   },
   "bookingsByDay": [
-    {
-      "date": "2026-11-24",
-      "booked": 8,
-      "released": 9
-    },
     {
       "date": "2026-11-25",
       "booked": 8,
@@ -158,6 +153,11 @@
       "date": "2026-12-23",
       "booked": 7,
       "released": 15
+    },
+    {
+      "date": "2026-12-24",
+      "booked": 0,
+      "released": 2
     }
   ],
   "topCharges": [
@@ -327,14 +327,14 @@
   "courts": [
     {
       "name": "SUP",
-      "count": 582,
+      "count": 584,
       "pct": 36.5,
       "label": "Lewis County Superior Court"
     },
     {
       "name": "LCD",
-      "count": 559,
-      "pct": 35,
+      "count": 562,
+      "pct": 35.1,
       "label": "Lewis County District Court"
     },
     {
@@ -457,13 +457,13 @@
   "bondTypes": [
     {
       "name": "Cash or Bond",
-      "count": 456,
+      "count": 459,
       "pct": 28.5
     },
     {
       "name": "Included",
       "count": 256,
-      "pct": 16
+      "pct": 15.9
     },
     {
       "name": "Serving Time",
@@ -472,8 +472,8 @@
     },
     {
       "name": "No Bail",
-      "count": 224,
-      "pct": 14
+      "count": 227,
+      "pct": 14.1
     },
     {
       "name": "Released by Court",
@@ -550,11 +550,11 @@
     "currentLongestDaysHeld": 837.3
   },
   "bond": {
-    "withBond": 92,
-    "noBond": 31,
-    "medianBond": 47550,
+    "withBond": 93,
+    "noBond": 30,
+    "medianBond": 45100,
     "maxBond": 3000000,
-    "totalBond": 18355650
+    "totalBond": 18360250
   },
   "chargesPerBooking": 2
 }
