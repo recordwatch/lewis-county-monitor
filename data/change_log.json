@@ -1,5 +1,49 @@
 [
   {
+    "id": "124429-20261223081000",
+    "inmateNumber": "124429",
+    "name": "VERNON, NICHOLAS MATTHEW",
+    "bookedAt": "2026-12-23T08:10:00",
+    "arrestingAgency": "LCSO",
+    "bondTotal": 1500,
+    "charges": [
+      {
+        "description": "DWLS 3RD DEGREE",
+        "arrestDate": "2026-12-23T08:10:00",
+        "arrestingAgency": "LCSO",
+        "court": "LCD",
+        "billingAgency": "LC",
+        "bondType": "Cash or Bond",
+        "bondAmount": 500,
+        "warrantNumber": "6A0021099"
+      },
+      {
+        "description": "Drive w/o req ignition intrlck",
+        "arrestDate": "2026-12-23T08:10:00",
+        "arrestingAgency": "LCSO",
+        "court": "LCD",
+        "billingAgency": "LC",
+        "bondType": "Cash or Bond",
+        "bondAmount": 1000,
+        "warrantNumber": "6A0021099"
+      },
+      {
+        "description": "POSS of Controlled Substance",
+        "arrestDate": "2026-12-23T08:10:00",
+        "arrestingAgency": "LCSO",
+        "court": null,
+        "billingAgency": null,
+        "bondType": null,
+        "bondAmount": null,
+        "warrantNumber": null
+      }
+    ],
+    "status": "in_custody",
+    "firstSeen": "2026-12-23T20:17:22",
+    "releasedAt": null,
+    "baseline": false
+  },
+  {
     "id": "217240-20261222230100",
     "inmateNumber": "217240",
     "name": "DUNHAM, JASON RAY",
@@ -27844,12 +27888,12 @@
         "warrantNumber": "2410083921"
       }
     ],
-    "status": "in_custody",
+    "status": "released",
     "firstSeen": "2026-10-10T15:40:09",
-    "releasedAt": null,
+    "releasedAt": "2026-12-23T20:30:00",
     "baseline": true,
-    "releasedTo": null,
-    "releaseSource": null
+    "releasedTo": "SELF",
+    "releaseSource": "official"
   },
   {
     "id": "416992-20260311032700",
