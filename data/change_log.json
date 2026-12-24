@@ -165,7 +165,7 @@
     "name": "PHILLIPS, RANDY JOE",
     "bookedAt": "2026-12-23T11:50:00",
     "arrestingAgency": "LCSO",
-    "bondTotal": null,
+    "bondTotal": 5000,
     "charges": [
       {
         "description": "MAL MISCH 2ND/>750",
@@ -213,8 +213,8 @@
         "arrestingAgency": "LCSO",
         "court": "SUP",
         "billingAgency": "LCSC",
-        "bondType": "No Bail",
-        "bondAmount": null,
+        "bondType": "Cash or Bond",
+        "bondAmount": 5000,
         "warrantNumber": "2610066821"
       },
       {
@@ -261,7 +261,7 @@
     "name": "PORTER, TRIUMPH WILLIAM",
     "bookedAt": "2026-12-23T11:35:00",
     "arrestingAgency": "LCSO",
-    "bondTotal": null,
+    "bondTotal": 5000,
     "charges": [
       {
         "description": "MAL MISCH 2ND/>750",
@@ -299,8 +299,8 @@
         "arrestingAgency": "LCSO",
         "court": "SUP",
         "billingAgency": "LCSC",
-        "bondType": "No Bail",
-        "bondAmount": null,
+        "bondType": "Cash or Bond",
+        "bondAmount": 5000,
         "warrantNumber": "2610066921"
       },
       {
