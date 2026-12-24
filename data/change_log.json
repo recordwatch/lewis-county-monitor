@@ -57,7 +57,7 @@
     "name": "ARRINGTON, ELIZABETH ANN",
     "bookedAt": "2026-12-23T20:29:00",
     "arrestingAgency": "LCSO",
-    "bondTotal": 3500,
+    "bondTotal": 7500,
     "charges": [
       {
         "description": "POSS of Controlled Substance",
@@ -66,7 +66,7 @@
         "court": "LCD",
         "billingAgency": "LC",
         "bondType": "Cash or Bond",
-        "bondAmount": 1000,
+        "bondAmount": 5000,
         "warrantNumber": "6A0454108"
       },
       {
@@ -93,7 +93,7 @@
     "name": "PHELAN, JOSEPH RYAN",
     "bookedAt": "2026-12-23T20:28:00",
     "arrestingAgency": "LCSO",
-    "bondTotal": 4600,
+    "bondTotal": 10000,
     "charges": [
       {
         "description": "OBSTRUCTING A LAW ENFORCE OFCR",
@@ -102,7 +102,7 @@
         "court": "LCD",
         "billingAgency": "LC",
         "bondType": "Cash or Bond",
-        "bondAmount": 1000,
+        "bondAmount": 5000,
         "warrantNumber": "6A0446232"
       },
       {
@@ -111,8 +111,8 @@
         "arrestingAgency": "LCSO",
         "court": "LCD",
         "billingAgency": "LC",
-        "bondType": "Cash or Bond",
-        "bondAmount": 1000,
+        "bondType": "Included",
+        "bondAmount": null,
         "warrantNumber": "6A0446232"
       },
       {
@@ -122,7 +122,7 @@
         "court": "LCD",
         "billingAgency": "LC",
         "bondType": "Cash or Bond",
-        "bondAmount": 2600,
+        "bondAmount": 5000,
         "warrantNumber": "6A0420581"
       }
     ],

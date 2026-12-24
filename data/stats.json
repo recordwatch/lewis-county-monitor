@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-24T10:49:27",
+  "generatedAt": "2026-12-24T11:03:20",
   "monitoringSince": "2026-10-10T15:40:09",
   "totals": {
     "bookingsTracked": 810,
@@ -457,12 +457,12 @@
   "bondTypes": [
     {
       "name": "Cash or Bond",
-      "count": 461,
-      "pct": 28.6
+      "count": 460,
+      "pct": 28.5
     },
     {
       "name": "Included",
-      "count": 256,
+      "count": 257,
       "pct": 15.9
     },
     {
@@ -554,7 +554,7 @@
     "noBond": 31,
     "medianBond": 35000,
     "maxBond": 3000000,
-    "totalBond": 18364750
+    "totalBond": 18374150
   },
   "chargesPerBooking": 2
 }
