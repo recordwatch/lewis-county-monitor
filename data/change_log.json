@@ -21,45 +21,71 @@
         "description": "THEFT 2ND/FROM VEHICLE",
         "arrestDate": "2026-12-23T11:50:00",
         "arrestingAgency": "LCSO",
-        "court": null,
-        "billingAgency": null,
-        "bondType": null,
+        "court": "SUP",
+        "billingAgency": "LCSC",
+        "bondType": "No Bail",
         "bondAmount": null,
-        "warrantNumber": null
+        "warrantNumber": "W"
       },
       {
         "description": "UNLAW FACTORING CREDIT CARDS/FTA",
         "arrestDate": "2026-12-23T11:50:00",
         "arrestingAgency": "LCSO",
-        "court": null,
-        "billingAgency": null,
-        "bondType": null,
+        "court": "SUP",
+        "billingAgency": "LCSC",
+        "bondType": "No Bail",
         "bondAmount": null,
-        "warrantNumber": null
+        "warrantNumber": "W"
       },
       {
         "description": "MAL MISCH 1ST/>1500",
         "arrestDate": "2026-12-23T11:50:00",
         "arrestingAgency": "LCSO",
-        "court": null,
-        "billingAgency": null,
-        "bondType": null,
+        "court": "SUP",
+        "billingAgency": "LCSC",
+        "bondType": "No Bail",
         "bondAmount": null,
-        "warrantNumber": null
+        "warrantNumber": "W"
       },
       {
         "description": "POSS STL PROP 1/>1500",
         "arrestDate": "2026-12-23T11:50:00",
         "arrestingAgency": "LCSO",
-        "court": null,
+        "court": "SUP",
         "billingAgency": null,
-        "bondType": null,
+        "bondType": "No Bail",
         "bondAmount": null,
-        "warrantNumber": null
+        "warrantNumber": "W"
       }
     ],
     "status": "in_custody",
     "firstSeen": "2026-12-23T22:17:23",
+    "releasedAt": null,
+    "baseline": false,
+    "releasedTo": null,
+    "releaseSource": null
+  },
+  {
+    "id": "418628-20261223103000",
+    "inmateNumber": "418628",
+    "name": "LUTU, ALROME TOGAMAU",
+    "bookedAt": "2026-12-23T10:30:00",
+    "arrestingAgency": "JAIL",
+    "bondTotal": null,
+    "charges": [
+      {
+        "description": "Organized Retail Thft 2nd/FTA",
+        "arrestDate": "2026-12-23T10:30:00",
+        "arrestingAgency": "JAIL",
+        "court": "SUP",
+        "billingAgency": "LCSC",
+        "bondType": "No Bail",
+        "bondAmount": null,
+        "warrantNumber": "2610035521"
+      }
+    ],
+    "status": "in_custody",
+    "firstSeen": "2026-12-23T22:32:25",
     "releasedAt": null,
     "baseline": false
   },

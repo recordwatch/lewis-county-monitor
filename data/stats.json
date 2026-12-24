@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-23T22:17:23",
+  "generatedAt": "2026-12-23T22:32:25",
   "monitoringSince": "2026-10-10T15:40:09",
   "totals": {
-    "bookingsTracked": 803,
-    "bookingsObserved": 654,
+    "bookingsTracked": 804,
+    "bookingsObserved": 655,
     "releasesObserved": 681,
-    "inCustody": 122,
-    "uniquePeople": 722
+    "inCustody": 123,
+    "uniquePeople": 723
   },
   "bookingsByDay": [
     {
@@ -156,7 +156,7 @@
     },
     {
       "date": "2026-12-23",
-      "booked": 3,
+      "booked": 4,
       "released": 14
     }
   ],
@@ -249,7 +249,7 @@
     {
       "name": "DWLS 2ND DEGREE",
       "count": 17,
-      "pct": 1.1
+      "pct": 1
     },
     {
       "name": "CRIM TRESPASS 2ND/FTA",
@@ -271,14 +271,14 @@
     },
     {
       "name": "JAIL",
-      "count": 182,
-      "pct": 22.7,
+      "count": 183,
+      "pct": 22.8,
       "label": "Lewis County Jail"
     },
     {
       "name": "CENT",
       "count": 173,
-      "pct": 21.6,
+      "pct": 21.5,
       "label": "Centralia Police"
     },
     {
@@ -327,14 +327,14 @@
   "courts": [
     {
       "name": "SUP",
-      "count": 576,
-      "pct": 36.3,
+      "count": 581,
+      "pct": 36.5,
       "label": "Lewis County Superior Court"
     },
     {
       "name": "LCD",
       "count": 558,
-      "pct": 35.1,
+      "pct": 35,
       "label": "Lewis County District Court"
     },
     {
@@ -458,7 +458,7 @@
     {
       "name": "Cash or Bond",
       "count": 456,
-      "pct": 28.6
+      "pct": 28.5
     },
     {
       "name": "Included",
@@ -472,18 +472,18 @@
     },
     {
       "name": "No Bail",
-      "count": 219,
-      "pct": 13.7
+      "count": 224,
+      "pct": 14
     },
     {
       "name": "Released by Court",
       "count": 183,
-      "pct": 11.5
+      "pct": 11.4
     },
     {
       "name": "Appearance Bond",
       "count": 60,
-      "pct": 3.8
+      "pct": 3.7
     },
     {
       "name": "Transferred to Prison",
@@ -493,7 +493,7 @@
     {
       "name": "Dismissed",
       "count": 44,
-      "pct": 2.8
+      "pct": 2.7
     },
     {
       "name": "Amended",
@@ -546,12 +546,12 @@
         "count": 26
       }
     ],
-    "currentMedianDaysHeld": 35,
-    "currentLongestDaysHeld": 837.2
+    "currentMedianDaysHeld": 34.5,
+    "currentLongestDaysHeld": 837.3
   },
   "bond": {
     "withBond": 95,
-    "noBond": 27,
+    "noBond": 28,
     "medianBond": 45100,
     "maxBond": 3000000,
     "totalBond": 18866150
