@@ -41,7 +41,9 @@
     "status": "in_custody",
     "firstSeen": "2026-12-23T20:17:22",
     "releasedAt": null,
-    "baseline": false
+    "baseline": false,
+    "releasedTo": null,
+    "releaseSource": null
   },
   {
     "id": "217240-20261222230100",
@@ -5214,12 +5216,12 @@
         "warrantNumber": "T01010391"
       }
     ],
-    "status": "in_custody",
+    "status": "released",
     "firstSeen": "2026-12-03T02:17:17",
-    "releasedAt": null,
+    "releasedAt": "2026-12-23T20:30:00",
     "baseline": false,
-    "releasedTo": null,
-    "releaseSource": null
+    "releasedTo": "SELF",
+    "releaseSource": "official"
   },
   {
     "id": "62198-20261202175600",
@@ -17650,12 +17652,12 @@
         "warrantNumber": "2610058621"
       }
     ],
-    "status": "in_custody",
+    "status": "released",
     "firstSeen": "2026-10-22T11:32:15",
-    "releasedAt": null,
+    "releasedAt": "2026-12-23T20:30:00",
     "baseline": false,
-    "releasedTo": null,
-    "releaseSource": null
+    "releasedTo": "SELF",
+    "releaseSource": "official"
   },
   {
     "id": "412109-20261022020000",
