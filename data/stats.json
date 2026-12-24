@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-23T15:49:21",
+  "generatedAt": "2026-12-23T16:17:22",
   "monitoringSince": "2026-10-10T15:40:09",
   "totals": {
     "bookingsTracked": 800,
@@ -457,8 +457,8 @@
   "bondTypes": [
     {
       "name": "Cash or Bond",
-      "count": 453,
-      "pct": 28.5
+      "count": 452,
+      "pct": 28.4
     },
     {
       "name": "Included",
@@ -477,8 +477,8 @@
     },
     {
       "name": "Released by Court",
-      "count": 182,
-      "pct": 11.4
+      "count": 183,
+      "pct": 11.5
     },
     {
       "name": "Appearance Bond",
@@ -546,7 +546,7 @@
         "count": 25
       }
     ],
-    "currentMedianDaysHeld": 35.9,
+    "currentMedianDaysHeld": 36,
     "currentLongestDaysHeld": 837
   },
   "bond": {
@@ -554,7 +554,7 @@
     "noBond": 28,
     "medianBond": 47550,
     "maxBond": 3000000,
-    "totalBond": 19357650
+    "totalBond": 19356650
   },
   "chargesPerBooking": 2
 }

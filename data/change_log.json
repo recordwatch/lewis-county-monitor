@@ -2091,7 +2091,7 @@
     "name": "STARKEY, STACIE SIMONE",
     "bookedAt": "2026-12-14T16:09:00",
     "arrestingAgency": "CHEH",
-    "bondTotal": 26000,
+    "bondTotal": 25000,
     "charges": [
       {
         "description": "OTHER AGENCY HOLD",
@@ -2109,8 +2109,8 @@
         "arrestingAgency": "CHEH",
         "court": "CSM",
         "billingAgency": "CHEH",
-        "bondType": "Cash or Bond",
-        "bondAmount": 1000,
+        "bondType": "Released by Court",
+        "bondAmount": null,
         "warrantNumber": "6A0428361"
       }
     ],
@@ -5192,7 +5192,7 @@
         "court": "CSM",
         "billingAgency": "CHEH",
         "bondType": "Cash or Bond",
-        "bondAmount": 2500,
+        "bondAmount": null,
         "warrantNumber": "6A0404976"
       }
     ],
