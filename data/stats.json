@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-23T21:32:21",
+  "generatedAt": "2026-12-23T21:49:22",
   "monitoringSince": "2026-10-10T15:40:09",
   "totals": {
-    "bookingsTracked": 801,
-    "bookingsObserved": 652,
+    "bookingsTracked": 802,
+    "bookingsObserved": 653,
     "releasesObserved": 681,
-    "inCustody": 120,
-    "uniquePeople": 720
+    "inCustody": 121,
+    "uniquePeople": 721
   },
   "bookingsByDay": [
     {
@@ -156,7 +156,7 @@
     },
     {
       "date": "2026-12-23",
-      "booked": 1,
+      "booked": 2,
       "released": 14
     }
   ],
@@ -164,7 +164,7 @@
     {
       "name": "DUI",
       "count": 133,
-      "pct": 8.3
+      "pct": 8.2
     },
     {
       "name": "DWLS 3RD DEGREE",
@@ -202,12 +202,12 @@
       "pct": 2.4
     },
     {
-      "name": "Protection Order Violation",
-      "count": 34,
-      "pct": 2.1
+      "name": "THEFT 3RD DEG",
+      "count": 35,
+      "pct": 2.2
     },
     {
-      "name": "THEFT 3RD DEG",
+      "name": "Protection Order Violation",
       "count": 34,
       "pct": 2.1
     },
@@ -266,13 +266,13 @@
     {
       "name": "LCSO",
       "count": 199,
-      "pct": 24.9,
+      "pct": 24.8,
       "label": "Lewis County Sheriff's Office"
     },
     {
       "name": "JAIL",
-      "count": 181,
-      "pct": 22.6,
+      "count": 182,
+      "pct": 22.7,
       "label": "Lewis County Jail"
     },
     {
@@ -290,7 +290,7 @@
     {
       "name": "CHEH",
       "count": 90,
-      "pct": 11.3,
+      "pct": 11.2,
       "label": "Chehalis Police"
     },
     {
@@ -302,7 +302,7 @@
     {
       "name": "DOC",
       "count": 10,
-      "pct": 1.3,
+      "pct": 1.2,
       "label": "Dept. of Corrections"
     },
     {
@@ -327,8 +327,8 @@
   "courts": [
     {
       "name": "SUP",
-      "count": 574,
-      "pct": 36.2,
+      "count": 576,
+      "pct": 36.3,
       "label": "Lewis County Superior Court"
     },
     {
@@ -457,18 +457,18 @@
   "bondTypes": [
     {
       "name": "Cash or Bond",
-      "count": 454,
+      "count": 455,
       "pct": 28.5
     },
     {
       "name": "Included",
-      "count": 255,
-      "pct": 16
+      "count": 256,
+      "pct": 16.1
     },
     {
       "name": "Serving Time",
       "count": 251,
-      "pct": 15.8
+      "pct": 15.7
     },
     {
       "name": "No Bail",
@@ -546,15 +546,15 @@
         "count": 26
       }
     ],
-    "currentMedianDaysHeld": 35.7,
+    "currentMedianDaysHeld": 35.5,
     "currentLongestDaysHeld": 837.2
   },
   "bond": {
-    "withBond": 94,
+    "withBond": 95,
     "noBond": 26,
-    "medianBond": 47550,
+    "medianBond": 45100,
     "maxBond": 3000000,
-    "totalBond": 18853650
+    "totalBond": 18863650
   },
   "chargesPerBooking": 2
 }

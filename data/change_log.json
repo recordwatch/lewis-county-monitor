@@ -1,5 +1,39 @@
 [
   {
+    "id": "412477-20261223090000",
+    "inmateNumber": "412477",
+    "name": "BUSIER HOVER, DEVIN TIMOTHY",
+    "bookedAt": "2026-12-23T09:00:00",
+    "arrestingAgency": "JAIL",
+    "bondTotal": 10000,
+    "charges": [
+      {
+        "description": "THEFT 2ND DEG>250",
+        "arrestDate": "2026-12-23T09:00:00",
+        "arrestingAgency": "JAIL",
+        "court": "SUP",
+        "billingAgency": "LCSC",
+        "bondType": "Cash or Bond",
+        "bondAmount": 10000,
+        "warrantNumber": "2510082121"
+      },
+      {
+        "description": "THEFT 3RD DEG",
+        "arrestDate": "2026-12-23T09:00:00",
+        "arrestingAgency": "JAIL",
+        "court": "SUP",
+        "billingAgency": "LCSC",
+        "bondType": "Included",
+        "bondAmount": null,
+        "warrantNumber": "2510082121"
+      }
+    ],
+    "status": "in_custody",
+    "firstSeen": "2026-12-23T21:49:22",
+    "releasedAt": null,
+    "baseline": false
+  },
+  {
     "id": "124429-20261223081000",
     "inmateNumber": "124429",
     "name": "VERNON, NICHOLAS MATTHEW",
