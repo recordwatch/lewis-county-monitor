@@ -1,5 +1,73 @@
 [
   {
+    "id": "352107-20261223202800",
+    "inmateNumber": "352107",
+    "name": "PHELAN, JOSEPH RYAN",
+    "bookedAt": "2026-12-23T20:28:00",
+    "arrestingAgency": "LCSO",
+    "bondTotal": null,
+    "charges": [
+      {
+        "description": "OBSTRUCTING A LAW ENFORCE OFCR",
+        "arrestDate": "2026-12-23T20:28:00",
+        "arrestingAgency": "LCSO",
+        "court": null,
+        "billingAgency": null,
+        "bondType": null,
+        "bondAmount": null,
+        "warrantNumber": null
+      },
+      {
+        "description": "MAKE FALSE STATEMENT",
+        "arrestDate": "2026-12-23T20:28:00",
+        "arrestingAgency": "LCSO",
+        "court": null,
+        "billingAgency": null,
+        "bondType": null,
+        "bondAmount": null,
+        "warrantNumber": null
+      },
+      {
+        "description": "NVOL - Without ID/fta",
+        "arrestDate": "2026-12-23T20:28:00",
+        "arrestingAgency": "LCSO",
+        "court": null,
+        "billingAgency": null,
+        "bondType": null,
+        "bondAmount": null,
+        "warrantNumber": null
+      }
+    ],
+    "status": "in_custody",
+    "firstSeen": "2026-12-23T23:49:21",
+    "releasedAt": null,
+    "baseline": false
+  },
+  {
+    "id": "64267-20261223200500",
+    "inmateNumber": "64267",
+    "name": "KING, RANDALL CHARLES",
+    "bookedAt": "2026-12-23T20:05:00",
+    "arrestingAgency": "JAIL",
+    "bondTotal": null,
+    "charges": [
+      {
+        "description": "DWLS 1ST DEGREE",
+        "arrestDate": "2026-12-23T20:05:00",
+        "arrestingAgency": "JAIL",
+        "court": "LCD",
+        "billingAgency": "LC",
+        "bondType": "Serving Time",
+        "bondAmount": null,
+        "warrantNumber": "T00438108"
+      }
+    ],
+    "status": "in_custody",
+    "firstSeen": "2026-12-23T23:49:21",
+    "releasedAt": null,
+    "baseline": false
+  },
+  {
     "id": "199551-20261223115000",
     "inmateNumber": "199551",
     "name": "PHILLIPS, RANDY JOE",
@@ -64,6 +132,70 @@
     "baseline": false,
     "releasedTo": null,
     "releaseSource": null
+  },
+  {
+    "id": "420831-20261223113500",
+    "inmateNumber": "420831",
+    "name": "PORTER, TRIUMPH WILLIAM",
+    "bookedAt": "2026-12-23T11:35:00",
+    "arrestingAgency": "LCSO",
+    "bondTotal": null,
+    "charges": [
+      {
+        "description": "VEHICLE PROWL 2CD",
+        "arrestDate": "2026-12-23T11:35:00",
+        "arrestingAgency": "LCSO",
+        "court": null,
+        "billingAgency": null,
+        "bondType": null,
+        "bondAmount": null,
+        "warrantNumber": null
+      },
+      {
+        "description": "THEFT 2ND/FROM VEHICLE",
+        "arrestDate": "2026-12-23T11:35:00",
+        "arrestingAgency": "LCSO",
+        "court": "SUP",
+        "billingAgency": null,
+        "bondType": null,
+        "bondAmount": null,
+        "warrantNumber": "W"
+      },
+      {
+        "description": "UNLAW FACTORING CREDIT CARDS/FTA",
+        "arrestDate": "2026-12-23T11:35:00",
+        "arrestingAgency": "LCSO",
+        "court": null,
+        "billingAgency": null,
+        "bondType": null,
+        "bondAmount": null,
+        "warrantNumber": null
+      },
+      {
+        "description": "MAL MISCH 1ST/>1500",
+        "arrestDate": "2026-12-23T11:35:00",
+        "arrestingAgency": "LCSO",
+        "court": null,
+        "billingAgency": null,
+        "bondType": null,
+        "bondAmount": null,
+        "warrantNumber": null
+      },
+      {
+        "description": "POSS STL PROP 1/>1500",
+        "arrestDate": "2026-12-23T11:35:00",
+        "arrestingAgency": "LCSO",
+        "court": null,
+        "billingAgency": null,
+        "bondType": null,
+        "bondAmount": null,
+        "warrantNumber": null
+      }
+    ],
+    "status": "in_custody",
+    "firstSeen": "2026-12-23T23:49:21",
+    "releasedAt": null,
+    "baseline": false
   },
   {
     "id": "418628-20261223103000",
@@ -8044,12 +8176,12 @@
         "warrantNumber": "6A0032863"
       }
     ],
-    "status": "in_custody",
+    "status": "released",
     "firstSeen": "2026-11-23T20:17:19",
-    "releasedAt": null,
+    "releasedAt": "2026-12-23T23:21:40",
     "baseline": false,
-    "releasedTo": null,
-    "releaseSource": null
+    "releasedTo": "SELF",
+    "releaseSource": "official"
   },
   {
     "id": "363109-20261123103000",
