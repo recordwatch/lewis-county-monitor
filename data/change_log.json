@@ -22800,12 +22800,12 @@
         "warrantNumber": "2610054021"
       }
     ],
-    "status": "in_custody",
+    "status": "released",
     "firstSeen": "2026-10-10T15:40:09",
-    "releasedAt": null,
+    "releasedAt": "2026-12-24T08:30:00",
     "baseline": true,
-    "releasedTo": null,
-    "releaseSource": null
+    "releasedTo": "CHAIN TO PRISON",
+    "releaseSource": "official"
   },
   {
     "id": "252060-20261008110000",
