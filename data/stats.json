@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-24T18:17:31",
+  "generatedAt": "2026-12-24T18:32:23",
   "monitoringSince": "2026-10-10T15:40:09",
   "totals": {
-    "bookingsTracked": 810,
-    "bookingsObserved": 661,
+    "bookingsTracked": 811,
+    "bookingsObserved": 662,
     "releasesObserved": 688,
-    "inCustody": 122,
-    "uniquePeople": 726
+    "inCustody": 123,
+    "uniquePeople": 727
   },
   "bookingsByDay": [
     {
@@ -156,7 +156,7 @@
     },
     {
       "date": "2026-12-24",
-      "booked": 1,
+      "booked": 2,
       "released": 6
     }
   ],
@@ -168,8 +168,8 @@
     },
     {
       "name": "DWLS 3RD DEGREE",
-      "count": 99,
-      "pct": 6
+      "count": 100,
+      "pct": 6.1
     },
     {
       "name": "OTHER AGENCY HOLD",
@@ -179,11 +179,11 @@
     {
       "name": "POSS of Controlled Substance",
       "count": 73,
-      "pct": 4.5
+      "pct": 4.4
     },
     {
       "name": "DWLS 3RD DEGREE/FTA",
-      "count": 67,
+      "count": 68,
       "pct": 4.1
     },
     {
@@ -265,14 +265,14 @@
   "topAgencies": [
     {
       "name": "LCSO",
-      "count": 203,
-      "pct": 25.1,
+      "count": 204,
+      "pct": 25.2,
       "label": "Lewis County Sheriff's Office"
     },
     {
       "name": "JAIL",
       "count": 185,
-      "pct": 22.9,
+      "pct": 22.8,
       "label": "Lewis County Jail"
     },
     {
@@ -328,12 +328,12 @@
     {
       "name": "SUP",
       "count": 593,
-      "pct": 36.8,
+      "pct": 36.7,
       "label": "Lewis County Superior Court"
     },
     {
       "name": "LCD",
-      "count": 563,
+      "count": 564,
       "pct": 34.9,
       "label": "Lewis County District Court"
     },
@@ -346,7 +346,7 @@
     {
       "name": "CSM",
       "count": 96,
-      "pct": 6,
+      "pct": 5.9,
       "label": "Chehalis Municipal Court"
     },
     {
@@ -457,7 +457,7 @@
   "bondTypes": [
     {
       "name": "Cash or Bond",
-      "count": 458,
+      "count": 459,
       "pct": 28.3
     },
     {
@@ -546,15 +546,15 @@
         "count": 28
       }
     ],
-    "currentMedianDaysHeld": 30.5,
+    "currentMedianDaysHeld": 30.4,
     "currentLongestDaysHeld": 838.1
   },
   "bond": {
-    "withBond": 93,
+    "withBond": 94,
     "noBond": 29,
-    "medianBond": 35000,
+    "medianBond": 32500,
     "maxBond": 3000000,
-    "totalBond": 18316650
+    "totalBond": 18317150
   },
   "chargesPerBooking": 2
 }

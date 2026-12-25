@@ -1,5 +1,39 @@
 [
   {
+    "id": "325660-20261224134800",
+    "inmateNumber": "325660",
+    "name": "LOVELL, ANDREW DALE",
+    "bookedAt": "2026-12-24T13:48:00",
+    "arrestingAgency": "LCSO",
+    "bondTotal": 500,
+    "charges": [
+      {
+        "description": "DWLS 3RD DEGREE",
+        "arrestDate": "2026-12-24T13:48:00",
+        "arrestingAgency": "LCSO",
+        "court": "LCD",
+        "billingAgency": "LC",
+        "bondType": "Cash or Bond",
+        "bondAmount": 500,
+        "warrantNumber": "6A0452697"
+      },
+      {
+        "description": "DWLS 3RD DEGREE/FTA",
+        "arrestDate": "2026-12-24T13:48:00",
+        "arrestingAgency": "LCSO",
+        "court": null,
+        "billingAgency": null,
+        "bondType": null,
+        "bondAmount": null,
+        "warrantNumber": null
+      }
+    ],
+    "status": "in_custody",
+    "firstSeen": "2026-12-24T18:32:23",
+    "releasedAt": null,
+    "baseline": false
+  },
+  {
     "id": "219005-20261224085000",
     "inmateNumber": "219005",
     "name": "MCDRUMMOND, WAYNE M",
