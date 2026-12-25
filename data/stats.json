@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-25T02:32:35",
+  "generatedAt": "2026-12-25T02:49:21",
   "monitoringSince": "2026-10-10T15:40:09",
   "totals": {
-    "bookingsTracked": 815,
-    "bookingsObserved": 666,
+    "bookingsTracked": 816,
+    "bookingsObserved": 667,
     "releasesObserved": 691,
-    "inCustody": 124,
-    "uniquePeople": 729
+    "inCustody": 125,
+    "uniquePeople": 730
   },
   "bookingsByDay": [
     {
@@ -151,7 +151,7 @@
     },
     {
       "date": "2026-12-24",
-      "booked": 6,
+      "booked": 7,
       "released": 9
     },
     {
@@ -265,14 +265,14 @@
   "topAgencies": [
     {
       "name": "LCSO",
-      "count": 204,
-      "pct": 25.1,
+      "count": 205,
+      "pct": 25.2,
       "label": "Lewis County Sheriff's Office"
     },
     {
       "name": "JAIL",
       "count": 186,
-      "pct": 22.9,
+      "pct": 22.8,
       "label": "Lewis County Jail"
     },
     {
@@ -284,7 +284,7 @@
     {
       "name": "WASH",
       "count": 103,
-      "pct": 12.7,
+      "pct": 12.6,
       "label": "Washington State Patrol"
     },
     {
@@ -546,12 +546,12 @@
         "count": 28
       }
     ],
-    "currentMedianDaysHeld": 29.6,
+    "currentMedianDaysHeld": 28.4,
     "currentLongestDaysHeld": 838.4
   },
   "bond": {
     "withBond": 95,
-    "noBond": 29,
+    "noBond": 30,
     "medianBond": 35000,
     "maxBond": 3000000,
     "totalBond": 18392650

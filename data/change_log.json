@@ -1,5 +1,29 @@
 [
   {
+    "id": "423929-20261224224500",
+    "inmateNumber": "423929",
+    "name": "MONK, JAMES LELAND",
+    "bookedAt": "2026-12-24T22:45:00",
+    "arrestingAgency": "LCSO",
+    "bondTotal": null,
+    "charges": [
+      {
+        "description": "RESIDENTIAL BURGLARY",
+        "arrestDate": "2026-12-24T22:45:00",
+        "arrestingAgency": "LCSO",
+        "court": null,
+        "billingAgency": null,
+        "bondType": null,
+        "bondAmount": null,
+        "warrantNumber": null
+      }
+    ],
+    "status": "in_custody",
+    "firstSeen": "2026-12-25T02:49:21",
+    "releasedAt": null,
+    "baseline": false
+  },
+  {
     "id": "387061-20261224221000",
     "inmateNumber": "387061",
     "name": "BRENNING, JOSEPH WARREN",
