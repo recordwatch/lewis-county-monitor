@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-25T04:17:22",
+  "generatedAt": "2026-12-25T04:32:18",
   "monitoringSince": "2026-10-10T15:40:09",
   "totals": {
-    "bookingsTracked": 817,
-    "bookingsObserved": 668,
+    "bookingsTracked": 818,
+    "bookingsObserved": 669,
     "releasesObserved": 691,
-    "inCustody": 126,
-    "uniquePeople": 731
+    "inCustody": 127,
+    "uniquePeople": 732
   },
   "bookingsByDay": [
     {
@@ -156,14 +156,14 @@
     },
     {
       "date": "2026-12-25",
-      "booked": 0,
+      "booked": 1,
       "released": 0
     }
   ],
   "topCharges": [
     {
       "name": "DUI",
-      "count": 133,
+      "count": 134,
       "pct": 8.1
     },
     {
@@ -188,8 +188,8 @@
     },
     {
       "name": "Drive w/o req ignition intrlck",
-      "count": 45,
-      "pct": 2.7
+      "count": 46,
+      "pct": 2.8
     },
     {
       "name": "ASSAULT 4TH DEGREE/DV",
@@ -283,20 +283,20 @@
     },
     {
       "name": "WASH",
-      "count": 103,
-      "pct": 12.6,
+      "count": 104,
+      "pct": 12.7,
       "label": "Washington State Patrol"
     },
     {
       "name": "CHEH",
       "count": 91,
-      "pct": 11.2,
+      "pct": 11.1,
       "label": "Chehalis Police"
     },
     {
       "name": "WINL",
       "count": 20,
-      "pct": 2.5,
+      "pct": 2.4,
       "label": "Winlock Police"
     },
     {
@@ -333,7 +333,7 @@
     },
     {
       "name": "LCD",
-      "count": 567,
+      "count": 568,
       "pct": 35,
       "label": "Lewis County District Court"
     },
@@ -457,7 +457,7 @@
   "bondTypes": [
     {
       "name": "Cash or Bond",
-      "count": 466,
+      "count": 467,
       "pct": 28.6
     },
     {
@@ -472,7 +472,7 @@
     },
     {
       "name": "No Bail",
-      "count": 223,
+      "count": 224,
       "pct": 13.7
     },
     {
@@ -546,15 +546,15 @@
         "count": 28
       }
     ],
-    "currentMedianDaysHeld": 28,
+    "currentMedianDaysHeld": 27.6,
     "currentLongestDaysHeld": 838.5
   },
   "bond": {
-    "withBond": 96,
+    "withBond": 97,
     "noBond": 30,
-    "medianBond": 32500,
+    "medianBond": 30000,
     "maxBond": 3000000,
-    "totalBond": 18394150
+    "totalBond": 18395150
   },
   "chargesPerBooking": 2
 }

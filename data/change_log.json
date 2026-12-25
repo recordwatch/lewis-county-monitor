@@ -1,5 +1,39 @@
 [
   {
+    "id": "424468-20261225015500",
+    "inmateNumber": "424468",
+    "name": "MORENO MAGANA, SILVERIO",
+    "bookedAt": "2026-12-25T01:55:00",
+    "arrestingAgency": "WASH",
+    "bondTotal": 1000,
+    "charges": [
+      {
+        "description": "DUI",
+        "arrestDate": "2026-12-25T01:55:00",
+        "arrestingAgency": "WASH",
+        "court": "LCD",
+        "billingAgency": "WSP",
+        "bondType": "No Bail",
+        "bondAmount": null,
+        "warrantNumber": "T01053589"
+      },
+      {
+        "description": "Drive w/o req ignition intrlck",
+        "arrestDate": "2026-12-25T01:55:00",
+        "arrestingAgency": "WASH",
+        "court": null,
+        "billingAgency": null,
+        "bondType": "Cash or Bond",
+        "bondAmount": 1000,
+        "warrantNumber": null
+      }
+    ],
+    "status": "in_custody",
+    "firstSeen": "2026-12-25T04:32:18",
+    "releasedAt": null,
+    "baseline": false
+  },
+  {
     "id": "134743-20261224230300",
     "inmateNumber": "134743",
     "name": "CHENEY, CHARLES GENE",
