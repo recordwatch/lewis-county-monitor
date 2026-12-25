@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-25T12:49:20",
+  "generatedAt": "2026-12-25T13:17:22",
   "monitoringSince": "2026-10-10T15:40:09",
   "totals": {
-    "bookingsTracked": 818,
-    "bookingsObserved": 669,
+    "bookingsTracked": 819,
+    "bookingsObserved": 670,
     "releasesObserved": 691,
-    "inCustody": 127,
-    "uniquePeople": 732
+    "inCustody": 128,
+    "uniquePeople": 733
   },
   "bookingsByDay": [
     {
@@ -156,7 +156,7 @@
     },
     {
       "date": "2026-12-25",
-      "booked": 1,
+      "booked": 2,
       "released": 0
     }
   ],
@@ -193,8 +193,8 @@
     },
     {
       "name": "ASSAULT 4TH DEGREE/DV",
-      "count": 40,
-      "pct": 2.4
+      "count": 41,
+      "pct": 2.5
     },
     {
       "name": "POSS of Controlled Substance-Gross Misdemeanor/FTA",
@@ -272,13 +272,13 @@
     {
       "name": "JAIL",
       "count": 186,
-      "pct": 22.8,
+      "pct": 22.7,
       "label": "Lewis County Jail"
     },
     {
       "name": "CENT",
-      "count": 175,
-      "pct": 21.4,
+      "count": 176,
+      "pct": 21.5,
       "label": "Centralia Police"
     },
     {
@@ -339,8 +339,8 @@
     },
     {
       "name": "CNM",
-      "count": 210,
-      "pct": 12.9,
+      "count": 211,
+      "pct": 13,
       "label": "Centralia Municipal Court"
     },
     {
@@ -472,8 +472,8 @@
     },
     {
       "name": "No Bail",
-      "count": 224,
-      "pct": 13.7
+      "count": 225,
+      "pct": 13.8
     },
     {
       "name": "Released by Court",
@@ -546,12 +546,12 @@
         "count": 28
       }
     ],
-    "currentMedianDaysHeld": 27.9,
-    "currentLongestDaysHeld": 838.8
+    "currentMedianDaysHeld": 26.8,
+    "currentLongestDaysHeld": 838.9
   },
   "bond": {
     "withBond": 97,
-    "noBond": 30,
+    "noBond": 31,
     "medianBond": 30000,
     "maxBond": 3000000,
     "totalBond": 18395150
