@@ -1,5 +1,29 @@
 [
   {
+    "id": "424465-20261224201000",
+    "inmateNumber": "424465",
+    "name": "AZIZI, PAYKAN",
+    "bookedAt": "2026-12-24T20:10:00",
+    "arrestingAgency": "CHEH",
+    "bondTotal": null,
+    "charges": [
+      {
+        "description": "OTHER AGENCY HOLD",
+        "arrestDate": "2026-12-24T20:10:00",
+        "arrestingAgency": "CHEH",
+        "court": null,
+        "billingAgency": null,
+        "bondType": null,
+        "bondAmount": null,
+        "warrantNumber": null
+      }
+    ],
+    "status": "in_custody",
+    "firstSeen": "2026-12-24T21:32:23",
+    "releasedAt": null,
+    "baseline": false
+  },
+  {
     "id": "325660-20261224134800",
     "inmateNumber": "325660",
     "name": "LOVELL, ANDREW DALE",
