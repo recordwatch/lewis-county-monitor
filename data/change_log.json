@@ -26,6 +26,30 @@
     "releaseSource": null
   },
   {
+    "id": "169744-20261225072300",
+    "inmateNumber": "169744",
+    "name": "LUNA ARROYO, JESUS",
+    "bookedAt": "2026-12-25T07:23:00",
+    "arrestingAgency": "WASH",
+    "bondTotal": null,
+    "charges": [
+      {
+        "description": "DUI",
+        "arrestDate": "2026-12-25T07:23:00",
+        "arrestingAgency": "WASH",
+        "court": "LCD",
+        "billingAgency": "WSP",
+        "bondType": "No Bail",
+        "bondAmount": null,
+        "warrantNumber": "T00899647"
+      }
+    ],
+    "status": "in_custody",
+    "firstSeen": "2026-12-25T13:49:21",
+    "releasedAt": null,
+    "baseline": false
+  },
+  {
     "id": "424468-20261225015500",
     "inmateNumber": "424468",
     "name": "MORENO MAGANA, SILVERIO",
