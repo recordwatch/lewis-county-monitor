@@ -5,7 +5,7 @@
     "name": "LOVELL, ANDREW DALE",
     "bookedAt": "2026-12-24T13:48:00",
     "arrestingAgency": "LCSO",
-    "bondTotal": 500,
+    "bondTotal": 5600,
     "charges": [
       {
         "description": "DWLS 3RD DEGREE",
@@ -21,17 +21,19 @@
         "description": "DWLS 3RD DEGREE/FTA",
         "arrestDate": "2026-12-24T13:48:00",
         "arrestingAgency": "LCSO",
-        "court": null,
-        "billingAgency": null,
-        "bondType": null,
-        "bondAmount": null,
-        "warrantNumber": null
+        "court": "LCD",
+        "billingAgency": "WSP",
+        "bondType": "Cash or Bond",
+        "bondAmount": 5100,
+        "warrantNumber": "5A0888381"
       }
     ],
     "status": "in_custody",
     "firstSeen": "2026-12-24T18:32:23",
     "releasedAt": null,
-    "baseline": false
+    "baseline": false,
+    "releasedTo": null,
+    "releaseSource": null
   },
   {
     "id": "219005-20261224085000",
@@ -672,12 +674,12 @@
         "warrantNumber": "7Z0635271"
       }
     ],
-    "status": "in_custody",
+    "status": "released",
     "firstSeen": "2026-12-22T02:17:20",
-    "releasedAt": null,
+    "releasedAt": "2026-12-24T19:00:00",
     "baseline": false,
-    "releasedTo": null,
-    "releaseSource": null
+    "releasedTo": "SELF",
+    "releaseSource": "official"
   },
   {
     "id": "303085-20261221220600",
