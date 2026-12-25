@@ -62,6 +62,30 @@
     "releaseSource": null
   },
   {
+    "id": "143503-20261224085000",
+    "inmateNumber": "143503",
+    "name": "HYLTON, GARRETT ALLEN",
+    "bookedAt": "2026-12-24T08:50:00",
+    "arrestingAgency": "JAIL",
+    "bondTotal": 50000,
+    "charges": [
+      {
+        "description": "ESC COMMUNITY CUSTODY",
+        "arrestDate": "2026-12-24T08:50:00",
+        "arrestingAgency": "JAIL",
+        "court": "SUP",
+        "billingAgency": "LCSC",
+        "bondType": "Cash or Bond",
+        "bondAmount": 50000,
+        "warrantNumber": "26-1-00622-21"
+      }
+    ],
+    "status": "in_custody",
+    "firstSeen": "2026-12-24T19:32:19",
+    "releasedAt": null,
+    "baseline": false
+  },
+  {
     "id": "287544-20261223211900",
     "inmateNumber": "287544",
     "name": "WALSH, JONATHAN WAYNE",
