@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-25T01:32:22",
+  "generatedAt": "2026-12-25T01:49:20",
   "monitoringSince": "2026-10-10T15:40:09",
   "totals": {
-    "bookingsTracked": 814,
-    "bookingsObserved": 665,
+    "bookingsTracked": 815,
+    "bookingsObserved": 666,
     "releasesObserved": 691,
-    "inCustody": 123,
-    "uniquePeople": 728
+    "inCustody": 124,
+    "uniquePeople": 729
   },
   "bookingsByDay": [
     {
@@ -151,7 +151,7 @@
     },
     {
       "date": "2026-12-24",
-      "booked": 5,
+      "booked": 6,
       "released": 9
     },
     {
@@ -192,13 +192,13 @@
       "pct": 2.7
     },
     {
-      "name": "POSS of Controlled Substance-Gross Misdemeanor/FTA",
+      "name": "ASSAULT 4TH DEGREE/DV",
       "count": 40,
       "pct": 2.4
     },
     {
-      "name": "ASSAULT 4TH DEGREE/DV",
-      "count": 39,
+      "name": "POSS of Controlled Substance-Gross Misdemeanor/FTA",
+      "count": 40,
       "pct": 2.4
     },
     {
@@ -277,8 +277,8 @@
     },
     {
       "name": "CENT",
-      "count": 174,
-      "pct": 21.4,
+      "count": 175,
+      "pct": 21.5,
       "label": "Centralia Police"
     },
     {
@@ -339,8 +339,8 @@
     },
     {
       "name": "CNM",
-      "count": 208,
-      "pct": 12.9,
+      "count": 210,
+      "pct": 13,
       "label": "Centralia Municipal Court"
     },
     {
@@ -457,13 +457,13 @@
   "bondTypes": [
     {
       "name": "Cash or Bond",
-      "count": 463,
+      "count": 464,
       "pct": 28.5
     },
     {
       "name": "Included",
       "count": 266,
-      "pct": 16.4
+      "pct": 16.3
     },
     {
       "name": "Serving Time",
@@ -472,13 +472,13 @@
     },
     {
       "name": "No Bail",
-      "count": 221,
+      "count": 222,
       "pct": 13.6
     },
     {
       "name": "Released by Court",
       "count": 191,
-      "pct": 11.8
+      "pct": 11.7
     },
     {
       "name": "Appearance Bond",
@@ -546,15 +546,15 @@
         "count": 28
       }
     ],
-    "currentMedianDaysHeld": 30.7,
+    "currentMedianDaysHeld": 29.6,
     "currentLongestDaysHeld": 838.4
   },
   "bond": {
-    "withBond": 94,
+    "withBond": 95,
     "noBond": 29,
-    "medianBond": 40050,
+    "medianBond": 35000,
     "maxBond": 3000000,
-    "totalBond": 18391650
+    "totalBond": 18392650
   },
   "chargesPerBooking": 2
 }

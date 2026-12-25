@@ -1,5 +1,29 @@
 [
   {
+    "id": "387061-20261224221000",
+    "inmateNumber": "387061",
+    "name": "BRENNING, JOSEPH WARREN",
+    "bookedAt": "2026-12-24T22:10:00",
+    "arrestingAgency": "CENT",
+    "bondTotal": null,
+    "charges": [
+      {
+        "description": "ASSAULT 4TH DEGREE/DV",
+        "arrestDate": "2026-12-24T22:10:00",
+        "arrestingAgency": "CENT",
+        "court": "CNM",
+        "billingAgency": "CENT",
+        "bondType": "No Bail",
+        "bondAmount": null,
+        "warrantNumber": "6A0453142"
+      }
+    ],
+    "status": "in_custody",
+    "firstSeen": "2026-12-25T01:49:20",
+    "releasedAt": null,
+    "baseline": false
+  },
+  {
     "id": "424465-20261224201000",
     "inmateNumber": "424465",
     "name": "AZIZI, PAYKAN",
@@ -31,23 +55,25 @@
     "name": "BERG, JOSEPH PAUL",
     "bookedAt": "2026-12-24T18:28:00",
     "arrestingAgency": "CENT",
-    "bondTotal": null,
+    "bondTotal": 1000,
     "charges": [
       {
         "description": "CRIM TRESPASS 1ST",
         "arrestDate": "2026-12-24T18:28:00",
         "arrestingAgency": "CENT",
-        "court": null,
-        "billingAgency": null,
-        "bondType": null,
-        "bondAmount": null,
-        "warrantNumber": null
+        "court": "CNM",
+        "billingAgency": "CENT",
+        "bondType": "Cash or Bond",
+        "bondAmount": 1000,
+        "warrantNumber": "6A0448624"
       }
     ],
     "status": "in_custody",
     "firstSeen": "2026-12-25T01:32:22",
     "releasedAt": null,
-    "baseline": false
+    "baseline": false,
+    "releasedTo": null,
+    "releaseSource": null
   },
   {
     "id": "325660-20261224134800",
