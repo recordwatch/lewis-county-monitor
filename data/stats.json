@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-25T04:32:18",
+  "generatedAt": "2026-12-25T04:49:35",
   "monitoringSince": "2026-10-10T15:40:09",
   "totals": {
     "bookingsTracked": 818,
@@ -328,12 +328,12 @@
     {
       "name": "SUP",
       "count": 595,
-      "pct": 36.7,
+      "pct": 36.6,
       "label": "Lewis County Superior Court"
     },
     {
       "name": "LCD",
-      "count": 568,
+      "count": 569,
       "pct": 35,
       "label": "Lewis County District Court"
     },

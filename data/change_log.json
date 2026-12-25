@@ -21,17 +21,19 @@
         "description": "Drive w/o req ignition intrlck",
         "arrestDate": "2026-12-25T01:55:00",
         "arrestingAgency": "WASH",
-        "court": null,
-        "billingAgency": null,
+        "court": "LCD",
+        "billingAgency": "WSP",
         "bondType": "Cash or Bond",
         "bondAmount": 1000,
-        "warrantNumber": null
+        "warrantNumber": "T01053589"
       }
     ],
     "status": "in_custody",
     "firstSeen": "2026-12-25T04:32:18",
     "releasedAt": null,
-    "baseline": false
+    "baseline": false,
+    "releasedTo": null,
+    "releaseSource": null
   },
   {
     "id": "134743-20261224230300",
