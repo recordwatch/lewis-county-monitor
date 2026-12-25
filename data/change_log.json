@@ -550,12 +550,12 @@
         "warrantNumber": null
       }
     ],
-    "status": "in_custody",
+    "status": "released",
     "firstSeen": "2026-12-23T20:17:22",
-    "releasedAt": null,
+    "releasedAt": "2026-12-24T23:45:49",
     "baseline": false,
-    "releasedTo": null,
-    "releaseSource": null
+    "releasedTo": "SELF",
+    "releaseSource": "official"
   },
   {
     "id": "217240-20261222230100",
