@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-25T02:49:21",
+  "generatedAt": "2026-12-25T03:17:22",
   "monitoringSince": "2026-10-10T15:40:09",
   "totals": {
-    "bookingsTracked": 816,
-    "bookingsObserved": 667,
+    "bookingsTracked": 817,
+    "bookingsObserved": 668,
     "releasesObserved": 691,
-    "inCustody": 125,
-    "uniquePeople": 730
+    "inCustody": 126,
+    "uniquePeople": 731
   },
   "bookingsByDay": [
     {
@@ -151,7 +151,7 @@
     },
     {
       "date": "2026-12-24",
-      "booked": 7,
+      "booked": 8,
       "released": 9
     },
     {
@@ -168,7 +168,7 @@
     },
     {
       "name": "DWLS 3RD DEGREE",
-      "count": 100,
+      "count": 101,
       "pct": 6.1
     },
     {
@@ -178,8 +178,8 @@
     },
     {
       "name": "POSS of Controlled Substance",
-      "count": 73,
-      "pct": 4.4
+      "count": 74,
+      "pct": 4.5
     },
     {
       "name": "DWLS 3RD DEGREE/FTA",
@@ -265,7 +265,7 @@
   "topAgencies": [
     {
       "name": "LCSO",
-      "count": 205,
+      "count": 206,
       "pct": 25.2,
       "label": "Lewis County Sheriff's Office"
     },
@@ -278,7 +278,7 @@
     {
       "name": "CENT",
       "count": 175,
-      "pct": 21.5,
+      "pct": 21.4,
       "label": "Centralia Police"
     },
     {
@@ -327,7 +327,7 @@
   "courts": [
     {
       "name": "SUP",
-      "count": 594,
+      "count": 595,
       "pct": 36.7,
       "label": "Lewis County Superior Court"
     },
@@ -468,12 +468,12 @@
     {
       "name": "Serving Time",
       "count": 253,
-      "pct": 15.6
+      "pct": 15.5
     },
     {
       "name": "No Bail",
-      "count": 222,
-      "pct": 13.6
+      "count": 223,
+      "pct": 13.7
     },
     {
       "name": "Released by Court",
@@ -488,7 +488,7 @@
     {
       "name": "Transferred to Prison",
       "count": 48,
-      "pct": 3
+      "pct": 2.9
     },
     {
       "name": "Dismissed",
@@ -546,12 +546,12 @@
         "count": 28
       }
     ],
-    "currentMedianDaysHeld": 28.4,
+    "currentMedianDaysHeld": 28,
     "currentLongestDaysHeld": 838.4
   },
   "bond": {
     "withBond": 95,
-    "noBond": 30,
+    "noBond": 31,
     "medianBond": 35000,
     "maxBond": 3000000,
     "totalBond": 18392650

@@ -1,5 +1,39 @@
 [
   {
+    "id": "134743-20261224230300",
+    "inmateNumber": "134743",
+    "name": "CHENEY, CHARLES GENE",
+    "bookedAt": "2026-12-24T23:03:00",
+    "arrestingAgency": "LCSO",
+    "bondTotal": null,
+    "charges": [
+      {
+        "description": "DWLS 3RD DEGREE",
+        "arrestDate": "2026-12-24T23:03:00",
+        "arrestingAgency": "LCSO",
+        "court": null,
+        "billingAgency": null,
+        "bondType": null,
+        "bondAmount": null,
+        "warrantNumber": null
+      },
+      {
+        "description": "POSS of Controlled Substance",
+        "arrestDate": "2026-12-24T23:03:00",
+        "arrestingAgency": "LCSO",
+        "court": null,
+        "billingAgency": null,
+        "bondType": null,
+        "bondAmount": null,
+        "warrantNumber": null
+      }
+    ],
+    "status": "in_custody",
+    "firstSeen": "2026-12-25T03:17:22",
+    "releasedAt": null,
+    "baseline": false
+  },
+  {
     "id": "423929-20261224224500",
     "inmateNumber": "423929",
     "name": "MONK, JAMES LELAND",
@@ -11,17 +45,19 @@
         "description": "RESIDENTIAL BURGLARY",
         "arrestDate": "2026-12-24T22:45:00",
         "arrestingAgency": "LCSO",
-        "court": null,
-        "billingAgency": null,
-        "bondType": null,
+        "court": "SUP",
+        "billingAgency": "LC",
+        "bondType": "No Bail",
         "bondAmount": null,
-        "warrantNumber": null
+        "warrantNumber": "W"
       }
     ],
     "status": "in_custody",
     "firstSeen": "2026-12-25T02:49:21",
     "releasedAt": null,
-    "baseline": false
+    "baseline": false,
+    "releasedTo": null,
+    "releaseSource": null
   },
   {
     "id": "387061-20261224221000",
