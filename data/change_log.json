@@ -26,6 +26,30 @@
     "releaseSource": null
   },
   {
+    "id": "24624-20261224182800",
+    "inmateNumber": "24624",
+    "name": "BERG, JOSEPH PAUL",
+    "bookedAt": "2026-12-24T18:28:00",
+    "arrestingAgency": "CENT",
+    "bondTotal": null,
+    "charges": [
+      {
+        "description": "CRIM TRESPASS 1ST",
+        "arrestDate": "2026-12-24T18:28:00",
+        "arrestingAgency": "CENT",
+        "court": null,
+        "billingAgency": null,
+        "bondType": null,
+        "bondAmount": null,
+        "warrantNumber": null
+      }
+    ],
+    "status": "in_custody",
+    "firstSeen": "2026-12-25T01:32:22",
+    "releasedAt": null,
+    "baseline": false
+  },
+  {
     "id": "325660-20261224134800",
     "inmateNumber": "325660",
     "name": "LOVELL, ANDREW DALE",

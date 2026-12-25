@@ -1,11 +1,11 @@
 {
-  "generatedAt": "2026-12-25T01:17:21",
+  "generatedAt": "2026-12-25T01:32:22",
   "monitoringSince": "2026-10-10T15:40:09",
   "totals": {
-    "bookingsTracked": 813,
-    "bookingsObserved": 664,
+    "bookingsTracked": 814,
+    "bookingsObserved": 665,
     "releasesObserved": 691,
-    "inCustody": 122,
+    "inCustody": 123,
     "uniquePeople": 728
   },
   "bookingsByDay": [
@@ -151,7 +151,7 @@
     },
     {
       "date": "2026-12-24",
-      "booked": 4,
+      "booked": 5,
       "released": 9
     },
     {
@@ -204,7 +204,7 @@
     {
       "name": "THEFT 3RD DEG",
       "count": 37,
-      "pct": 2.3
+      "pct": 2.2
     },
     {
       "name": "Protection Order Violation",
@@ -247,17 +247,17 @@
       "pct": 1.1
     },
     {
+      "name": "CRIM TRESPASS 1ST",
+      "count": 17,
+      "pct": 1
+    },
+    {
       "name": "DWLS 2ND DEGREE",
       "count": 17,
       "pct": 1
     },
     {
       "name": "CRIM TRESPASS 2ND/FTA",
-      "count": 16,
-      "pct": 1
-    },
-    {
-      "name": "CRIM TRESPASS 1ST",
       "count": 16,
       "pct": 1
     }
@@ -277,8 +277,8 @@
     },
     {
       "name": "CENT",
-      "count": 173,
-      "pct": 21.3,
+      "count": 174,
+      "pct": 21.4,
       "label": "Centralia Police"
     },
     {
@@ -546,12 +546,12 @@
         "count": 28
       }
     ],
-    "currentMedianDaysHeld": 30.8,
+    "currentMedianDaysHeld": 30.7,
     "currentLongestDaysHeld": 838.4
   },
   "bond": {
     "withBond": 94,
-    "noBond": 28,
+    "noBond": 29,
     "medianBond": 40050,
     "maxBond": 3000000,
     "totalBond": 18391650
