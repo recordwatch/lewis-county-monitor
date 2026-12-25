@@ -5,17 +5,17 @@
     "name": "AZIZI, PAYKAN",
     "bookedAt": "2026-12-24T20:10:00",
     "arrestingAgency": "CHEH",
-    "bondTotal": null,
+    "bondTotal": 15000,
     "charges": [
       {
         "description": "OTHER AGENCY HOLD",
         "arrestDate": "2026-12-24T20:10:00",
         "arrestingAgency": "CHEH",
-        "court": null,
-        "billingAgency": null,
-        "bondType": null,
-        "bondAmount": null,
-        "warrantNumber": null
+        "court": "ODC",
+        "billingAgency": "OTAG",
+        "bondType": "Cash or Bond",
+        "bondAmount": 15000,
+        "warrantNumber": "T00329744"
       }
     ],
     "status": "in_custody",
@@ -54,12 +54,12 @@
         "warrantNumber": "5A0888381"
       }
     ],
-    "status": "in_custody",
+    "status": "released",
     "firstSeen": "2026-12-24T18:32:23",
-    "releasedAt": null,
+    "releasedAt": "2026-12-24T21:56:52",
     "baseline": false,
-    "releasedTo": null,
-    "releaseSource": null
+    "releasedTo": "SELF",
+    "releaseSource": "official"
   },
   {
     "id": "219005-20261224085000",
