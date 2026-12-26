@@ -217,7 +217,7 @@
     "name": "CHENEY, CHARLES GENE",
     "bookedAt": "2026-12-24T23:03:00",
     "arrestingAgency": "LCSO",
-    "bondTotal": 1500,
+    "bondTotal": 2500,
     "charges": [
       {
         "description": "DWLS 3RD DEGREE",
@@ -226,7 +226,7 @@
         "court": "LCD",
         "billingAgency": "LC",
         "bondType": "Cash or Bond",
-        "bondAmount": 500,
+        "bondAmount": 1250,
         "warrantNumber": "6A0446234"
       },
       {
@@ -236,7 +236,7 @@
         "court": "LCD",
         "billingAgency": "LC",
         "bondType": "Cash or Bond",
-        "bondAmount": 1000,
+        "bondAmount": 1250,
         "warrantNumber": "6A0446233"
       }
     ],
@@ -253,7 +253,7 @@
     "name": "MONK, JAMES LELAND",
     "bookedAt": "2026-12-24T22:45:00",
     "arrestingAgency": "LCSO",
-    "bondTotal": null,
+    "bondTotal": 25000,
     "charges": [
       {
         "description": "RESIDENTIAL BURGLARY",
@@ -261,8 +261,8 @@
         "arrestingAgency": "LCSO",
         "court": "SUP",
         "billingAgency": "LC",
-        "bondType": "No Bail",
-        "bondAmount": null,
+        "bondType": "Cash or Bond",
+        "bondAmount": 25000,
         "warrantNumber": "W"
       }
     ],
@@ -331,7 +331,7 @@
     "name": "BERG, JOSEPH PAUL",
     "bookedAt": "2026-12-24T18:28:00",
     "arrestingAgency": "CENT",
-    "bondTotal": 1000,
+    "bondTotal": 500,
     "charges": [
       {
         "description": "CRIM TRESPASS 1ST",
@@ -340,7 +340,7 @@
         "court": "CNM",
         "billingAgency": "CENT",
         "bondType": "Cash or Bond",
-        "bondAmount": 1000,
+        "bondAmount": 500,
         "warrantNumber": "6A0448624"
       }
     ],
