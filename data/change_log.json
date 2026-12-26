@@ -15,7 +15,7 @@
         "billingAgency": "CHEH",
         "bondType": "Cash or Bond",
         "bondAmount": 2500,
-        "warrantNumber": "26cr142133"
+        "warrantNumber": "6A0307348"
       }
     ],
     "status": "in_custody",
@@ -24,6 +24,30 @@
     "baseline": false,
     "releasedTo": null,
     "releaseSource": null
+  },
+  {
+    "id": "49789-20261225191200",
+    "inmateNumber": "49789",
+    "name": "HANSON, AARON PATRICK",
+    "bookedAt": "2026-12-25T19:12:00",
+    "arrestingAgency": "LCSO",
+    "bondTotal": null,
+    "charges": [
+      {
+        "description": "DUI",
+        "arrestDate": "2026-12-25T19:12:00",
+        "arrestingAgency": "LCSO",
+        "court": "LCD",
+        "billingAgency": null,
+        "bondType": null,
+        "bondAmount": null,
+        "warrantNumber": "6A0446235"
+      }
+    ],
+    "status": "in_custody",
+    "firstSeen": "2026-12-26T02:17:23",
+    "releasedAt": null,
+    "baseline": false
   },
   {
     "id": "193977-20261225104100",
@@ -29081,7 +29105,7 @@
     "name": "TEAL, TONY LEE",
     "bookedAt": "2025-12-25T23:45:00",
     "arrestingAgency": "CENT",
-    "bondTotal": null,
+    "bondTotal": 2000,
     "charges": [
       {
         "description": "POSS of Controlled Substance",
@@ -29089,35 +29113,37 @@
         "arrestingAgency": "CENT",
         "court": "CNM",
         "billingAgency": "CENT",
-        "bondType": null,
-        "bondAmount": null,
+        "bondType": "Cash or Bond",
+        "bondAmount": 1000,
         "warrantNumber": "6A0454616"
       },
       {
         "description": "POSS DRUG PARAPHERNALIA USED",
         "arrestDate": "2025-12-25T23:45:00",
         "arrestingAgency": "CENT",
-        "court": null,
-        "billingAgency": null,
-        "bondType": null,
-        "bondAmount": null,
-        "warrantNumber": null
+        "court": "CNM",
+        "billingAgency": "CENT",
+        "bondType": "Cash or Bond",
+        "bondAmount": 500,
+        "warrantNumber": "6A054616"
       },
       {
         "description": "DWLS 3RD DEGREE",
         "arrestDate": "2025-12-25T23:45:00",
         "arrestingAgency": "CENT",
-        "court": null,
-        "billingAgency": null,
-        "bondType": null,
-        "bondAmount": null,
-        "warrantNumber": null
+        "court": "CNM",
+        "billingAgency": "CENT",
+        "bondType": "Cash or Bond",
+        "bondAmount": 500,
+        "warrantNumber": "6A0456415"
       }
     ],
     "status": "in_custody",
     "firstSeen": "2026-12-26T01:49:20",
     "releasedAt": null,
-    "baseline": false
+    "baseline": false,
+    "releasedTo": null,
+    "releaseSource": null
   },
   {
     "id": "55307-20251215151600",
