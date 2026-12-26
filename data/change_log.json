@@ -1,5 +1,29 @@
 [
   {
+    "id": "62703-20261226141600",
+    "inmateNumber": "62703",
+    "name": "HOUSE, DONALD CRAIG",
+    "bookedAt": "2026-12-26T14:16:00",
+    "arrestingAgency": "LCSO",
+    "bondTotal": null,
+    "charges": [
+      {
+        "description": "DWLS 3RD DEGREE",
+        "arrestDate": "2026-12-26T14:16:00",
+        "arrestingAgency": "LCSO",
+        "court": "LCD",
+        "billingAgency": null,
+        "bondType": null,
+        "bondAmount": null,
+        "warrantNumber": "26C15962"
+      }
+    ],
+    "status": "in_custody",
+    "firstSeen": "2026-12-26T15:32:23",
+    "releasedAt": null,
+    "baseline": false
+  },
+  {
     "id": "418869-20251225234500",
     "inmateNumber": "418869",
     "name": "TEAL, TONY LEE",
@@ -110,7 +134,7 @@
         "arrestDate": "2026-12-25T10:41:00",
         "arrestingAgency": "CENT",
         "court": "CNM",
-        "billingAgency": "WSP",
+        "billingAgency": "CENT",
         "bondType": "No Bail",
         "bondAmount": null,
         "warrantNumber": "6A0454586"

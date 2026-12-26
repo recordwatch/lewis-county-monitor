@@ -1,11 +1,11 @@
 {
-  "generatedAt": "2026-12-26T15:17:16",
+  "generatedAt": "2026-12-26T15:32:23",
   "monitoringSince": "2026-10-10T15:40:09",
   "totals": {
-    "bookingsTracked": 824,
-    "bookingsObserved": 675,
+    "bookingsTracked": 825,
+    "bookingsObserved": 676,
     "releasesObserved": 693,
-    "inCustody": 131,
+    "inCustody": 132,
     "uniquePeople": 738
   },
   "bookingsByDay": [
@@ -156,7 +156,7 @@
     },
     {
       "date": "2026-12-26",
-      "booked": 0,
+      "booked": 1,
       "released": 2
     }
   ],
@@ -168,8 +168,8 @@
     },
     {
       "name": "DWLS 3RD DEGREE",
-      "count": 102,
-      "pct": 6.1
+      "count": 103,
+      "pct": 6.2
     },
     {
       "name": "OTHER AGENCY HOLD",
@@ -265,7 +265,7 @@
   "topAgencies": [
     {
       "name": "LCSO",
-      "count": 207,
+      "count": 208,
       "pct": 25.2,
       "label": "Lewis County Sheriff's Office"
     },
@@ -328,13 +328,13 @@
     {
       "name": "SUP",
       "count": 595,
-      "pct": 36.5,
+      "pct": 36.4,
       "label": "Lewis County Superior Court"
     },
     {
       "name": "LCD",
-      "count": 572,
-      "pct": 35,
+      "count": 573,
+      "pct": 35.1,
       "label": "Lewis County District Court"
     },
     {
@@ -546,12 +546,12 @@
         "count": 28
       }
     ],
-    "currentMedianDaysHeld": 25.1,
-    "currentLongestDaysHeld": 839.9
+    "currentMedianDaysHeld": 24.6,
+    "currentLongestDaysHeld": 840
   },
   "bond": {
     "withBond": 98,
-    "noBond": 33,
+    "noBond": 34,
     "medianBond": 27500,
     "maxBond": 3000000,
     "totalBond": 18403150
