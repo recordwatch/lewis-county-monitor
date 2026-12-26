@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-26T15:32:23",
+  "generatedAt": "2026-12-26T15:49:21",
   "monitoringSince": "2026-10-10T15:40:09",
   "totals": {
     "bookingsTracked": 825,
@@ -462,7 +462,7 @@
     },
     {
       "name": "Included",
-      "count": 267,
+      "count": 268,
       "pct": 16.3
     },
     {
@@ -550,11 +550,11 @@
     "currentLongestDaysHeld": 840
   },
   "bond": {
-    "withBond": 98,
-    "noBond": 34,
-    "medianBond": 27500,
+    "withBond": 99,
+    "noBond": 33,
+    "medianBond": 25000,
     "maxBond": 3000000,
-    "totalBond": 18403150
+    "totalBond": 18403650
   },
   "chargesPerBooking": 2
 }
