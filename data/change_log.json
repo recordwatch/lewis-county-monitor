@@ -784,12 +784,12 @@
         "warrantNumber": "2610035521"
       }
     ],
-    "status": "in_custody",
+    "status": "released",
     "firstSeen": "2026-12-23T22:32:25",
-    "releasedAt": null,
+    "releasedAt": "2026-12-26T14:36:06",
     "baseline": false,
-    "releasedTo": null,
-    "releaseSource": null
+    "releasedTo": "SELF",
+    "releaseSource": "official"
   },
   {
     "id": "412477-20261223090000",
