@@ -12,7 +12,7 @@
         "arrestDate": "2026-12-25T10:41:00",
         "arrestingAgency": "CENT",
         "court": "CNM",
-        "billingAgency": null,
+        "billingAgency": "WSP",
         "bondType": "No Bail",
         "bondAmount": null,
         "warrantNumber": "6A0454586"
@@ -24,6 +24,30 @@
     "baseline": false,
     "releasedTo": null,
     "releaseSource": null
+  },
+  {
+    "id": "424470-20261225082000",
+    "inmateNumber": "424470",
+    "name": "MEEHAN, PATRICK",
+    "bookedAt": "2026-12-25T08:20:00",
+    "arrestingAgency": "WASH",
+    "bondTotal": null,
+    "charges": [
+      {
+        "description": "DUI",
+        "arrestDate": "2026-12-25T08:20:00",
+        "arrestingAgency": "WASH",
+        "court": "LCD",
+        "billingAgency": "WSP",
+        "bondType": "No Bail",
+        "bondAmount": null,
+        "warrantNumber": "T00988254"
+      }
+    ],
+    "status": "in_custody",
+    "firstSeen": "2026-12-25T16:17:23",
+    "releasedAt": null,
+    "baseline": false
   },
   {
     "id": "169744-20261225072300",
