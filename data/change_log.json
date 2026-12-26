@@ -29076,6 +29076,50 @@
     "releaseSource": "official"
   },
   {
+    "id": "418869-20251225234500",
+    "inmateNumber": "418869",
+    "name": "TEAL, TONY LEE",
+    "bookedAt": "2025-12-25T23:45:00",
+    "arrestingAgency": "CENT",
+    "bondTotal": null,
+    "charges": [
+      {
+        "description": "POSS of Controlled Substance",
+        "arrestDate": "2025-12-25T23:45:00",
+        "arrestingAgency": "CENT",
+        "court": "CNM",
+        "billingAgency": "CENT",
+        "bondType": null,
+        "bondAmount": null,
+        "warrantNumber": "6A0454616"
+      },
+      {
+        "description": "POSS DRUG PARAPHERNALIA USED",
+        "arrestDate": "2025-12-25T23:45:00",
+        "arrestingAgency": "CENT",
+        "court": null,
+        "billingAgency": null,
+        "bondType": null,
+        "bondAmount": null,
+        "warrantNumber": null
+      },
+      {
+        "description": "DWLS 3RD DEGREE",
+        "arrestDate": "2025-12-25T23:45:00",
+        "arrestingAgency": "CENT",
+        "court": null,
+        "billingAgency": null,
+        "bondType": null,
+        "bondAmount": null,
+        "warrantNumber": null
+      }
+    ],
+    "status": "in_custody",
+    "firstSeen": "2026-12-26T01:49:20",
+    "releasedAt": null,
+    "baseline": false
+  },
+  {
     "id": "55307-20251215151600",
     "inmateNumber": "55307",
     "name": "RAYMOND, DOUGLAS WAYNE",

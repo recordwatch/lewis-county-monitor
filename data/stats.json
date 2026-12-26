@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-26T01:32:33",
+  "generatedAt": "2026-12-26T01:49:20",
   "monitoringSince": "2026-10-10T15:40:09",
   "totals": {
-    "bookingsTracked": 822,
-    "bookingsObserved": 673,
+    "bookingsTracked": 823,
+    "bookingsObserved": 674,
     "releasesObserved": 691,
-    "inCustody": 131,
-    "uniquePeople": 736
+    "inCustody": 132,
+    "uniquePeople": 737
   },
   "bookingsByDay": [
     {
@@ -168,8 +168,8 @@
     },
     {
       "name": "DWLS 3RD DEGREE",
-      "count": 101,
-      "pct": 6.1
+      "count": 102,
+      "pct": 6.2
     },
     {
       "name": "OTHER AGENCY HOLD",
@@ -178,7 +178,7 @@
     },
     {
       "name": "POSS of Controlled Substance",
-      "count": 74,
+      "count": 75,
       "pct": 4.5
     },
     {
@@ -272,13 +272,13 @@
     {
       "name": "JAIL",
       "count": 186,
-      "pct": 22.7,
+      "pct": 22.6,
       "label": "Lewis County Jail"
     },
     {
       "name": "CENT",
-      "count": 176,
-      "pct": 21.4,
+      "count": 177,
+      "pct": 21.5,
       "label": "Centralia Police"
     },
     {
@@ -339,7 +339,7 @@
     },
     {
       "name": "CNM",
-      "count": 211,
+      "count": 212,
       "pct": 13,
       "label": "Centralia Municipal Court"
     },
@@ -546,12 +546,12 @@
         "count": 28
       }
     ],
-    "currentMedianDaysHeld": 24.5,
+    "currentMedianDaysHeld": 25.4,
     "currentLongestDaysHeld": 839.4
   },
   "bond": {
     "withBond": 98,
-    "noBond": 33,
+    "noBond": 34,
     "medianBond": 27500,
     "maxBond": 3000000,
     "totalBond": 18397650
