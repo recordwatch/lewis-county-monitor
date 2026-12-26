@@ -1,5 +1,51 @@
 [
   {
+    "id": "418869-20251225234500",
+    "inmateNumber": "418869",
+    "name": "TEAL, TONY LEE",
+    "bookedAt": "2026-12-25T23:45:00",
+    "arrestingAgency": "CENT",
+    "bondTotal": 2000,
+    "charges": [
+      {
+        "description": "POSS of Controlled Substance",
+        "arrestDate": "2026-12-25T23:45:00",
+        "arrestingAgency": "CENT",
+        "court": "CNM",
+        "billingAgency": "CENT",
+        "bondType": "Cash or Bond",
+        "bondAmount": 1000,
+        "warrantNumber": "6A0454616"
+      },
+      {
+        "description": "POSS DRUG PARAPHERNALIA USED",
+        "arrestDate": "2026-12-25T23:45:00",
+        "arrestingAgency": "CENT",
+        "court": "CNM",
+        "billingAgency": "CENT",
+        "bondType": "Cash or Bond",
+        "bondAmount": 500,
+        "warrantNumber": "6A054616"
+      },
+      {
+        "description": "DWLS 3RD DEGREE",
+        "arrestDate": "2026-12-25T23:45:00",
+        "arrestingAgency": "CENT",
+        "court": "CNM",
+        "billingAgency": "CENT",
+        "bondType": "Cash or Bond",
+        "bondAmount": 500,
+        "warrantNumber": "6A0456415"
+      }
+    ],
+    "status": "in_custody",
+    "firstSeen": "2026-12-26T01:49:20",
+    "releasedAt": null,
+    "baseline": false,
+    "releasedTo": null,
+    "releaseSource": null
+  },
+  {
     "id": "421900-20261225221500",
     "inmateNumber": "421900",
     "name": "AVALOS, RUBEN ESTEVAN",
@@ -38,8 +84,8 @@
         "arrestDate": "2026-12-25T19:12:00",
         "arrestingAgency": "LCSO",
         "court": "LCD",
-        "billingAgency": null,
-        "bondType": null,
+        "billingAgency": "LC",
+        "bondType": "No Bail",
         "bondAmount": null,
         "warrantNumber": "6A0446235"
       }
@@ -47,7 +93,9 @@
     "status": "in_custody",
     "firstSeen": "2026-12-26T02:17:23",
     "releasedAt": null,
-    "baseline": false
+    "baseline": false,
+    "releasedTo": null,
+    "releaseSource": null
   },
   {
     "id": "193977-20261225104100",
@@ -29098,52 +29146,6 @@
     "baseline": true,
     "releasedTo": "SELF",
     "releaseSource": "official"
-  },
-  {
-    "id": "418869-20251225234500",
-    "inmateNumber": "418869",
-    "name": "TEAL, TONY LEE",
-    "bookedAt": "2025-12-25T23:45:00",
-    "arrestingAgency": "CENT",
-    "bondTotal": 2000,
-    "charges": [
-      {
-        "description": "POSS of Controlled Substance",
-        "arrestDate": "2025-12-25T23:45:00",
-        "arrestingAgency": "CENT",
-        "court": "CNM",
-        "billingAgency": "CENT",
-        "bondType": "Cash or Bond",
-        "bondAmount": 1000,
-        "warrantNumber": "6A0454616"
-      },
-      {
-        "description": "POSS DRUG PARAPHERNALIA USED",
-        "arrestDate": "2025-12-25T23:45:00",
-        "arrestingAgency": "CENT",
-        "court": "CNM",
-        "billingAgency": "CENT",
-        "bondType": "Cash or Bond",
-        "bondAmount": 500,
-        "warrantNumber": "6A054616"
-      },
-      {
-        "description": "DWLS 3RD DEGREE",
-        "arrestDate": "2025-12-25T23:45:00",
-        "arrestingAgency": "CENT",
-        "court": "CNM",
-        "billingAgency": "CENT",
-        "bondType": "Cash or Bond",
-        "bondAmount": 500,
-        "warrantNumber": "6A0456415"
-      }
-    ],
-    "status": "in_custody",
-    "firstSeen": "2026-12-26T01:49:20",
-    "releasedAt": null,
-    "baseline": false,
-    "releasedTo": null,
-    "releaseSource": null
   },
   {
     "id": "55307-20251215151600",
