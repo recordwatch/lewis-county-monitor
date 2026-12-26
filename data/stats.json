@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-26T11:32:22",
+  "generatedAt": "2026-12-26T11:49:28",
   "monitoringSince": "2026-10-10T15:40:09",
   "totals": {
     "bookingsTracked": 824,
@@ -457,13 +457,13 @@
   "bondTypes": [
     {
       "name": "Cash or Bond",
-      "count": 471,
+      "count": 470,
       "pct": 28.7
     },
     {
       "name": "Included",
-      "count": 266,
-      "pct": 16.2
+      "count": 267,
+      "pct": 16.3
     },
     {
       "name": "Serving Time",
