@@ -59,6 +59,19 @@ function toLocalIso(text) {
   return `${yyyy}-${mo}-${dd}T${hh}:${mi}:${ss}`;
 }
 
+// True only for a real local time, YYYY-MM-DDTHH:MM:SS with every part in
+// range. The time parser returns the county's raw text when it can't parse
+// it, and a shape-only check also let impossible values through ("25:99:00"
+// became "T25:99:00"), so callers use this instead (added 2026-12-27).
+export function isLocalIso(text) {
+  const m = /^(\d{4})-(\d{2})-(\d{2})T(\d{2}):(\d{2}):(\d{2})$/.exec(text || '');
+  if (!m) return false;
+  const [y, mo, d, h, mi, s] = m.slice(1).map(Number);
+  const day = new Date(Date.UTC(y, mo - 1, d));
+  return day.getUTCFullYear() === y && day.getUTCMonth() === mo - 1 && day.getUTCDate() === d &&
+    h <= 23 && mi <= 59 && s <= 59;
+}
+
 // Columns are read by position, so check each table's header row first: if
 // the county reorders, renames, adds or drops a column, stop instead of
 // storing names, times and charges in the wrong fields. Only the table's own

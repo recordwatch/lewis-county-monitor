@@ -65,9 +65,13 @@ releases, and serves a static site.
   and no later than that person's next booking (same inmate number), since a
   release after that belongs to the next booking. Found →
   `releaseSource: 'official'` with `releasedTo`. Only a release time that
-  parses (`YYYY-MM-DDTHH:MM:SS`) counts as a match, since `toLocalIso()`
-  returns the raw text when it doesn't (fixed 2026-12-09; 0 bad values in
-  the data then). Not found, unparseable or ambiguous →
+  parses counts as a match, since `toLocalIso()` returns the raw text when
+  it doesn't (fixed 2026-12-09; 0 bad values in the data then). "Parses"
+  means `isLocalIso()` in `scrapers/lewis.js`: the right shape and every part
+  in range. Until 2026-12-27 only the shape was checked, so an impossible
+  time like "25:99:00" passed, both here and for booking times (where it
+  would have been read as a rebooking, releasing the real booking); 0 bad
+  values in the data then. Not found, unparseable or ambiguous →
   `releaseSource: 'observed'` (scrape time, ~20 min accuracy), and later runs
   retry the match for two days. The next-booking bound was added 2026-12-09:
   without it the retry stamped a person's one real release onto a false

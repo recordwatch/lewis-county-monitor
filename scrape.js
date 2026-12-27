@@ -1,7 +1,7 @@
 import fs from 'fs';
 import path from 'path';
 import { fileURLToPath } from 'url';
-import { fetchRoster, fetchRecentReleases } from './scrapers/lewis.js';
+import { fetchRoster, fetchRecentReleases, isLocalIso } from './scrapers/lewis.js';
 import { nowLocalIso } from './utils.js';
 import { buildStats } from './stats.js';
 
@@ -43,7 +43,6 @@ function writeJSON(file, data) {
 }
 
 // Booking times are stored as "YYYY-MM-DDTHH:MM:SS" (Pacific local).
-const VALID_TIME = /^\d{4}-\d{2}-\d{2}T\d{2}:\d{2}:\d{2}$/;
 
 // One-time repair of bookings split in two before the inmate-number match
 // existed: the county corrected the booking time, so the old record was
@@ -187,7 +186,7 @@ async function run() {
     let existing = byId.get(inmate.id);
     if (!existing) {
       const open = inCustodyByNumber.get(inmate.inmateNumber);
-      if (open && !VALID_TIME.test(inmate.bookedAt || '')) {
+      if (open && !isLocalIso(inmate.bookedAt)) {
         // A blank or unparseable time is not evidence of a new booking: keep
         // the booking we have and its last good time.
         console.log(`  BOOKING TIME UNREADABLE: ${inmate.inmateNumber} shows ${JSON.stringify(inmate.bookedAt)}; keeping ${open.bookedAt}`);
@@ -278,8 +277,9 @@ async function run() {
     const until = nextBookingAt(entry);
     // Only a release time that parsed counts: toLocalIso() returns the raw
     // text when it doesn't match, and that must never be labeled official.
+    // isLocalIso() also rejects the right shape with impossible parts.
     const matches = recentReleases.filter(r =>
-      r.name === entry.name && VALID_TIME.test(r.releasedAt || '') && r.releasedAt >= (entry.bookedAt || '') &&
+      r.name === entry.name && isLocalIso(r.releasedAt) && r.releasedAt >= (entry.bookedAt || '') &&
       (!until || r.releasedAt <= until)
     );
     return matches.length === 1 ? matches[0] : null; // ambiguous = don't guess
