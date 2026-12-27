@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-26T22:49:18",
+  "generatedAt": "2026-12-26T23:17:21",
   "monitoringSince": "2026-10-10T15:40:09",
   "totals": {
-    "bookingsTracked": 829,
-    "bookingsObserved": 680,
+    "bookingsTracked": 831,
+    "bookingsObserved": 682,
     "releasesObserved": 695,
-    "inCustody": 134,
-    "uniquePeople": 742
+    "inCustody": 136,
+    "uniquePeople": 744
   },
   "bookingsByDay": [
     {
@@ -156,7 +156,7 @@
     },
     {
       "date": "2026-12-26",
-      "booked": 5,
+      "booked": 7,
       "released": 4
     }
   ],
@@ -213,7 +213,7 @@
     },
     {
       "name": "ASSAULT 4TH DV",
-      "count": 28,
+      "count": 29,
       "pct": 1.7
     },
     {
@@ -272,13 +272,13 @@
     {
       "name": "JAIL",
       "count": 186,
-      "pct": 22.5,
+      "pct": 22.4,
       "label": "Lewis County Jail"
     },
     {
       "name": "CENT",
-      "count": 179,
-      "pct": 21.6,
+      "count": 181,
+      "pct": 21.8,
       "label": "Centralia Police"
     },
     {
@@ -327,8 +327,8 @@
   "courts": [
     {
       "name": "SUP",
-      "count": 597,
-      "pct": 36.4,
+      "count": 598,
+      "pct": 36.5,
       "label": "Lewis County Superior Court"
     },
     {
@@ -340,7 +340,7 @@
     {
       "name": "CNM",
       "count": 214,
-      "pct": 13.1,
+      "pct": 13,
       "label": "Centralia Municipal Court"
     },
     {
@@ -458,7 +458,7 @@
     {
       "name": "Cash or Bond",
       "count": 472,
-      "pct": 28.7
+      "pct": 28.6
     },
     {
       "name": "Included",
@@ -472,7 +472,7 @@
     },
     {
       "name": "No Bail",
-      "count": 232,
+      "count": 233,
       "pct": 14.1
     },
     {
@@ -546,12 +546,12 @@
         "count": 28
       }
     ],
-    "currentMedianDaysHeld": 24,
+    "currentMedianDaysHeld": 23.4,
     "currentLongestDaysHeld": 840.3
   },
   "bond": {
     "withBond": 98,
-    "noBond": 36,
+    "noBond": 38,
     "medianBond": 27550,
     "maxBond": 3000000,
     "totalBond": 18416150

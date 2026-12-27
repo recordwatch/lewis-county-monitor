@@ -1,5 +1,63 @@
 [
   {
+    "id": "424494-20261226220500",
+    "inmateNumber": "424494",
+    "name": "DIXON, TREVOR ANDREW",
+    "bookedAt": "2026-12-26T22:05:00",
+    "arrestingAgency": "CENT",
+    "bondTotal": null,
+    "charges": [
+      {
+        "description": "ASSAULT 4TH DV",
+        "arrestDate": "2026-12-26T22:05:00",
+        "arrestingAgency": "CENT",
+        "court": null,
+        "billingAgency": null,
+        "bondType": null,
+        "bondAmount": null,
+        "warrantNumber": null
+      },
+      {
+        "description": "MAL MISCH 3RD DV",
+        "arrestDate": "2026-12-26T22:05:00",
+        "arrestingAgency": "CENT",
+        "court": null,
+        "billingAgency": null,
+        "bondType": null,
+        "bondAmount": null,
+        "warrantNumber": null
+      }
+    ],
+    "status": "in_custody",
+    "firstSeen": "2026-12-26T23:17:21",
+    "releasedAt": null,
+    "baseline": false
+  },
+  {
+    "id": "239893-20261226213100",
+    "inmateNumber": "239893",
+    "name": "PARFITT, THOMAS",
+    "bookedAt": "2026-12-26T21:31:00",
+    "arrestingAgency": "CENT",
+    "bondTotal": null,
+    "charges": [
+      {
+        "description": "DRUGS - Delivery of a Controlled substan",
+        "arrestDate": "2026-12-26T21:31:00",
+        "arrestingAgency": "CENT",
+        "court": "SUP",
+        "billingAgency": null,
+        "bondType": "No Bail",
+        "bondAmount": null,
+        "warrantNumber": "W"
+      }
+    ],
+    "status": "in_custody",
+    "firstSeen": "2026-12-26T23:17:21",
+    "releasedAt": null,
+    "baseline": false
+  },
+  {
     "id": "422148-20261226201100",
     "inmateNumber": "422148",
     "name": "CAPO, CANAAN WILLIAM",
@@ -21,7 +79,9 @@
     "status": "in_custody",
     "firstSeen": "2026-12-26T22:49:18",
     "releasedAt": null,
-    "baseline": false
+    "baseline": false,
+    "releasedTo": null,
+    "releaseSource": null
   },
   {
     "id": "424490-20261226190000",
