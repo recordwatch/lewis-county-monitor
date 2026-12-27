@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-26T18:49:21",
+  "generatedAt": "2026-12-26T19:17:28",
   "monitoringSince": "2026-10-10T15:40:09",
   "totals": {
-    "bookingsTracked": 825,
-    "bookingsObserved": 676,
+    "bookingsTracked": 827,
+    "bookingsObserved": 678,
     "releasesObserved": 694,
-    "inCustody": 131,
-    "uniquePeople": 738
+    "inCustody": 133,
+    "uniquePeople": 740
   },
   "bookingsByDay": [
     {
@@ -156,7 +156,7 @@
     },
     {
       "date": "2026-12-26",
-      "booked": 1,
+      "booked": 3,
       "released": 3
     }
   ],
@@ -164,7 +164,7 @@
     {
       "name": "DUI",
       "count": 137,
-      "pct": 8.3
+      "pct": 8.2
     },
     {
       "name": "DWLS 3RD DEGREE",
@@ -184,7 +184,7 @@
     {
       "name": "DWLS 3RD DEGREE/FTA",
       "count": 69,
-      "pct": 4.2
+      "pct": 4.1
     },
     {
       "name": "Drive w/o req ignition intrlck",
@@ -272,25 +272,25 @@
     {
       "name": "JAIL",
       "count": 186,
-      "pct": 22.6,
+      "pct": 22.5,
       "label": "Lewis County Jail"
     },
     {
       "name": "CENT",
-      "count": 177,
-      "pct": 21.5,
+      "count": 179,
+      "pct": 21.7,
       "label": "Centralia Police"
     },
     {
       "name": "WASH",
       "count": 106,
-      "pct": 12.9,
+      "pct": 12.8,
       "label": "Washington State Patrol"
     },
     {
       "name": "CHEH",
       "count": 92,
-      "pct": 11.2,
+      "pct": 11.1,
       "label": "Chehalis Police"
     },
     {
@@ -546,12 +546,12 @@
         "count": 28
       }
     ],
-    "currentMedianDaysHeld": 25.3,
+    "currentMedianDaysHeld": 24.2,
     "currentLongestDaysHeld": 840.1
   },
   "bond": {
     "withBond": 98,
-    "noBond": 33,
+    "noBond": 35,
     "medianBond": 27500,
     "maxBond": 3000000,
     "totalBond": 18391550

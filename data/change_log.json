@@ -1,5 +1,63 @@
 [
   {
+    "id": "107718-20261226184745",
+    "inmateNumber": "107718",
+    "name": "HEMENWAY, ERIC EUGENE",
+    "bookedAt": "2026-12-26T18:47:45",
+    "arrestingAgency": "CENT",
+    "bondTotal": null,
+    "charges": [
+      {
+        "description": "CRIMINAL IMPERSONATE 1",
+        "arrestDate": "2026-12-26T18:47:45",
+        "arrestingAgency": "CENT",
+        "court": null,
+        "billingAgency": null,
+        "bondType": null,
+        "bondAmount": null,
+        "warrantNumber": null
+      },
+      {
+        "description": "POSESSION DRUGS/PRIS",
+        "arrestDate": "2026-12-26T18:47:45",
+        "arrestingAgency": "CENT",
+        "court": null,
+        "billingAgency": null,
+        "bondType": null,
+        "bondAmount": null,
+        "warrantNumber": null
+      }
+    ],
+    "status": "in_custody",
+    "firstSeen": "2026-12-26T19:17:28",
+    "releasedAt": null,
+    "baseline": false
+  },
+  {
+    "id": "290393-20261226170900",
+    "inmateNumber": "290393",
+    "name": "THOMPSON, LEVI K",
+    "bookedAt": "2026-12-26T17:09:00",
+    "arrestingAgency": "CENT",
+    "bondTotal": null,
+    "charges": [
+      {
+        "description": "CARY/EXH/DRA DANG WE",
+        "arrestDate": "2026-12-26T17:09:00",
+        "arrestingAgency": "CENT",
+        "court": null,
+        "billingAgency": null,
+        "bondType": null,
+        "bondAmount": null,
+        "warrantNumber": null
+      }
+    ],
+    "status": "in_custody",
+    "firstSeen": "2026-12-26T19:17:28",
+    "releasedAt": null,
+    "baseline": false
+  },
+  {
     "id": "62703-20261226141600",
     "inmateNumber": "62703",
     "name": "HOUSE, DONALD CRAIG",
