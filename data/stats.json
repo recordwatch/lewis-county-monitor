@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-26T19:32:20",
+  "generatedAt": "2026-12-26T19:49:16",
   "monitoringSince": "2026-10-10T15:40:09",
   "totals": {
-    "bookingsTracked": 827,
-    "bookingsObserved": 678,
+    "bookingsTracked": 828,
+    "bookingsObserved": 679,
     "releasesObserved": 694,
-    "inCustody": 133,
-    "uniquePeople": 740
+    "inCustody": 134,
+    "uniquePeople": 741
   },
   "bookingsByDay": [
     {
@@ -156,15 +156,15 @@
     },
     {
       "date": "2026-12-26",
-      "booked": 3,
+      "booked": 4,
       "released": 3
     }
   ],
   "topCharges": [
     {
       "name": "DUI",
-      "count": 137,
-      "pct": 8.2
+      "count": 138,
+      "pct": 8.3
     },
     {
       "name": "DWLS 3RD DEGREE",
@@ -183,8 +183,8 @@
     },
     {
       "name": "DWLS 3RD DEGREE/FTA",
-      "count": 69,
-      "pct": 4.1
+      "count": 70,
+      "pct": 4.2
     },
     {
       "name": "Drive w/o req ignition intrlck",
@@ -278,13 +278,13 @@
     {
       "name": "CENT",
       "count": 179,
-      "pct": 21.7,
+      "pct": 21.6,
       "label": "Centralia Police"
     },
     {
       "name": "WASH",
-      "count": 106,
-      "pct": 12.8,
+      "count": 107,
+      "pct": 12.9,
       "label": "Washington State Patrol"
     },
     {
@@ -333,8 +333,8 @@
     },
     {
       "name": "LCD",
-      "count": 573,
-      "pct": 35,
+      "count": 575,
+      "pct": 35.1,
       "label": "Lewis County District Court"
     },
     {
@@ -352,7 +352,7 @@
     {
       "name": "WLM",
       "count": 45,
-      "pct": 2.8,
+      "pct": 2.7,
       "label": "Winlock Municipal Court"
     },
     {
@@ -457,7 +457,7 @@
   "bondTypes": [
     {
       "name": "Cash or Bond",
-      "count": 471,
+      "count": 472,
       "pct": 28.7
     },
     {
@@ -472,8 +472,8 @@
     },
     {
       "name": "No Bail",
-      "count": 228,
-      "pct": 13.9
+      "count": 230,
+      "pct": 14
     },
     {
       "name": "Released by Court",
@@ -483,7 +483,7 @@
     {
       "name": "Appearance Bond",
       "count": 60,
-      "pct": 3.7
+      "pct": 3.6
     },
     {
       "name": "Transferred to Prison",
@@ -546,15 +546,15 @@
         "count": 28
       }
     ],
-    "currentMedianDaysHeld": 24.2,
+    "currentMedianDaysHeld": 23.8,
     "currentLongestDaysHeld": 840.1
   },
   "bond": {
-    "withBond": 98,
+    "withBond": 99,
     "noBond": 35,
-    "medianBond": 27500,
+    "medianBond": 25100,
     "maxBond": 3000000,
-    "totalBond": 18391550
+    "totalBond": 18416650
   },
   "chargesPerBooking": 2
 }
