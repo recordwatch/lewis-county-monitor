@@ -209,3 +209,37 @@ test('someone still in custody: no REAPPEARED line, no releaseReversals added', 
   assert.doesNotMatch(r.out, /REAPPEARED/);
   assert.ok(r.after.every(e => e.releaseReversals === undefined));
 });
+
+// ── Out-of-range times: right shape, not a real time ─────────────────────────
+
+test('release time with the right shape but out of range: observed, not official', () => {
+  // toLocalIso() turns each of these into YYYY-MM-DDTHH:MM:SS, so a
+  // shape-only check would accept them.
+  for (const bad of ['25:99:00 12/09/2026', '24:00:00 12/09/2026', '09:30:00 02/30/2026', '09:30:00 13/09/2026']) {
+    const r = scrapeWith(3, rosterPage(people(1, 2)), {}, { releases: [{ name: 'LAST3, FIRST', releasedAt: bad }] });
+    assert.equal(r.code, 0, r.out);
+    const x = r.after.find(y => y.inmateNumber === '1003');
+    assert.equal(x.releaseSource, 'observed', `${bad}: labeled ${x.releaseSource} with releasedAt ${x.releasedAt}`);
+    assert.equal(x.releasedTo, null, bad);
+  }
+});
+
+test('booking time with the right shape but out of range: booking kept, not a rebooking', () => {
+  // Person 1 is listed with an impossible time. That is no evidence of a
+  // new booking, so the booking we have and its last good time are kept.
+  const roster = rosterPage([{ ...person(1), bookedAt: '25:99:00 12/09/2026' }, ...people(2, 3)]);
+  const r = scrapeWith(3, roster);
+  assert.equal(r.code, 0, r.out);
+  assert.equal(r.rows, 3, 'no second booking added');
+  const x = r.after.find(y => y.inmateNumber === '1001');
+  assert.equal(x.status, 'in_custody', 'not released');
+  assert.equal(x.bookedAt, '2026-12-03T20:15:00');
+  assert.match(r.out, /BOOKING TIME UNREADABLE/);
+});
+
+test('isLocalIso: only a real time in range passes', async () => {
+  const { isLocalIso } = await import('../scrapers/lewis.js');
+  for (const ok of ['2026-12-09T09:30:00', '2026-12-31T23:59:59', '2028-02-29T00:00:00']) assert.equal(isLocalIso(ok), true, ok);
+  for (const bad of [null, undefined, '', 'Pending', '2026-12-09', '2026-12-09T13:75:00', '2026-12-09T24:00:00',
+    '2026-02-30T09:00:00', '2026-13-01T09:00:00', ' 2026-12-09T09:30:00']) assert.equal(isLocalIso(bad), false, String(bad));
+});
