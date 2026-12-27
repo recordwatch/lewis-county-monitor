@@ -5,17 +5,17 @@
     "name": "OLVERA CHAVEZ, JORGE LUIS",
     "bookedAt": "2026-12-27T06:23:00",
     "arrestingAgency": "WASH",
-    "bondTotal": null,
+    "bondTotal": 500,
     "charges": [
       {
         "description": "DWLS 3RD DEGREE",
         "arrestDate": "2026-12-27T06:23:00",
         "arrestingAgency": "WASH",
-        "court": null,
-        "billingAgency": null,
-        "bondType": null,
-        "bondAmount": null,
-        "warrantNumber": null
+        "court": "LCD",
+        "billingAgency": "LC",
+        "bondType": "Cash or Bond",
+        "bondAmount": 500,
+        "warrantNumber": "T01045631"
       }
     ],
     "status": "in_custody",
