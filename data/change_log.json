@@ -11,27 +11,29 @@
         "description": "CRIMINAL IMPERSONATE 1",
         "arrestDate": "2026-12-26T18:47:45",
         "arrestingAgency": "CENT",
-        "court": null,
-        "billingAgency": null,
+        "court": "SUP",
+        "billingAgency": "LCSC",
         "bondType": null,
         "bondAmount": null,
-        "warrantNumber": null
+        "warrantNumber": "W"
       },
       {
         "description": "POSESSION DRUGS/PRIS",
         "arrestDate": "2026-12-26T18:47:45",
         "arrestingAgency": "CENT",
-        "court": null,
-        "billingAgency": null,
-        "bondType": null,
+        "court": "SUP",
+        "billingAgency": "LCSC",
+        "bondType": "No Bail",
         "bondAmount": null,
-        "warrantNumber": null
+        "warrantNumber": "26A15218"
       }
     ],
     "status": "in_custody",
     "firstSeen": "2026-12-26T19:17:28",
     "releasedAt": null,
-    "baseline": false
+    "baseline": false,
+    "releasedTo": null,
+    "releaseSource": null
   },
   {
     "id": "290393-20261226170900",
@@ -55,7 +57,9 @@
     "status": "in_custody",
     "firstSeen": "2026-12-26T19:17:28",
     "releasedAt": null,
-    "baseline": false
+    "baseline": false,
+    "releasedTo": null,
+    "releaseSource": null
   },
   {
     "id": "62703-20261226141600",
