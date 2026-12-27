@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-27T01:32:17",
+  "generatedAt": "2026-12-27T01:49:20",
   "monitoringSince": "2026-10-10T15:40:09",
   "totals": {
-    "bookingsTracked": 831,
-    "bookingsObserved": 682,
+    "bookingsTracked": 832,
+    "bookingsObserved": 683,
     "releasesObserved": 695,
-    "inCustody": 136,
-    "uniquePeople": 744
+    "inCustody": 137,
+    "uniquePeople": 745
   },
   "bookingsByDay": [
     {
@@ -156,15 +156,15 @@
     },
     {
       "date": "2026-12-27",
-      "booked": 0,
+      "booked": 1,
       "released": 0
     }
   ],
   "topCharges": [
     {
       "name": "DUI",
-      "count": 139,
-      "pct": 8.3
+      "count": 140,
+      "pct": 8.4
     },
     {
       "name": "DWLS 3RD DEGREE",
@@ -174,7 +174,7 @@
     {
       "name": "OTHER AGENCY HOLD",
       "count": 86,
-      "pct": 5.2
+      "pct": 5.1
     },
     {
       "name": "POSS of Controlled Substance",
@@ -283,8 +283,8 @@
     },
     {
       "name": "WASH",
-      "count": 107,
-      "pct": 12.9,
+      "count": 108,
+      "pct": 13,
       "label": "Washington State Patrol"
     },
     {
@@ -333,14 +333,14 @@
     },
     {
       "name": "LCD",
-      "count": 576,
+      "count": 577,
       "pct": 35.1,
       "label": "Lewis County District Court"
     },
     {
       "name": "CNM",
       "count": 216,
-      "pct": 13.2,
+      "pct": 13.1,
       "label": "Centralia Municipal Court"
     },
     {
@@ -472,8 +472,8 @@
     },
     {
       "name": "No Bail",
-      "count": 235,
-      "pct": 14.2
+      "count": 236,
+      "pct": 14.3
     },
     {
       "name": "Released by Court",
@@ -546,12 +546,12 @@
         "count": 28
       }
     ],
-    "currentMedianDaysHeld": 23.4,
+    "currentMedianDaysHeld": 23.2,
     "currentLongestDaysHeld": 840.4
   },
   "bond": {
     "withBond": 98,
-    "noBond": 38,
+    "noBond": 39,
     "medianBond": 27550,
     "maxBond": 3000000,
     "totalBond": 18416150

@@ -1,5 +1,29 @@
 [
   {
+    "id": "140647-20261227010000",
+    "inmateNumber": "140647",
+    "name": "GRUBBS, JOEL ANDREW",
+    "bookedAt": "2026-12-27T01:00:00",
+    "arrestingAgency": "WASH",
+    "bondTotal": null,
+    "charges": [
+      {
+        "description": "DUI",
+        "arrestDate": "2026-12-27T01:00:00",
+        "arrestingAgency": "WASH",
+        "court": "LCD",
+        "billingAgency": "WSP",
+        "bondType": "No Bail",
+        "bondAmount": null,
+        "warrantNumber": "T01046600"
+      }
+    ],
+    "status": "in_custody",
+    "firstSeen": "2026-12-27T01:49:20",
+    "releasedAt": null,
+    "baseline": false
+  },
+  {
     "id": "424494-20261226220500",
     "inmateNumber": "424494",
     "name": "DIXON, TREVOR ANDREW",
