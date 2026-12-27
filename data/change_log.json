@@ -1,5 +1,29 @@
 [
   {
+    "id": "424500-20261227062300",
+    "inmateNumber": "424500",
+    "name": "OLVERA CHAVEZ, JORGE LUIS",
+    "bookedAt": "2026-12-27T06:23:00",
+    "arrestingAgency": "WASH",
+    "bondTotal": null,
+    "charges": [
+      {
+        "description": "DWLS 3RD DEGREE",
+        "arrestDate": "2026-12-27T06:23:00",
+        "arrestingAgency": "WASH",
+        "court": null,
+        "billingAgency": null,
+        "bondType": null,
+        "bondAmount": null,
+        "warrantNumber": null
+      }
+    ],
+    "status": "in_custody",
+    "firstSeen": "2026-12-27T10:40:41",
+    "releasedAt": null,
+    "baseline": false
+  },
+  {
     "id": "140647-20261227010000",
     "inmateNumber": "140647",
     "name": "GRUBBS, JOEL ANDREW",
