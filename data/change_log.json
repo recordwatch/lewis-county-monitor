@@ -171,7 +171,7 @@
     "name": "THOMPSON, LEVI K",
     "bookedAt": "2026-12-26T17:09:00",
     "arrestingAgency": "CENT",
-    "bondTotal": null,
+    "bondTotal": 1000,
     "charges": [
       {
         "description": "CARY/EXH/DRA DANG WE",
@@ -179,8 +179,8 @@
         "arrestingAgency": "CENT",
         "court": "CSM",
         "billingAgency": "CENT",
-        "bondType": "No Bail",
-        "bondAmount": null,
+        "bondType": "Cash or Bond",
+        "bondAmount": 1000,
         "warrantNumber": "6A0454588"
       }
     ],
