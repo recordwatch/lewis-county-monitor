@@ -26,52 +26,6 @@
     "releaseSource": null
   },
   {
-    "id": "107718-20261226184745",
-    "inmateNumber": "107718",
-    "name": "HEMENWAY, ERIC EUGENE",
-    "bookedAt": "2026-12-26T18:47:45",
-    "arrestingAgency": "CENT",
-    "bondTotal": 25100,
-    "charges": [
-      {
-        "description": "DWLS 3RD DEGREE/FTA",
-        "arrestDate": "2026-12-26T18:47:45",
-        "arrestingAgency": "CENT",
-        "court": "LCD",
-        "billingAgency": "LC",
-        "bondType": "Cash or Bond",
-        "bondAmount": 25100,
-        "warrantNumber": "6A0413594"
-      },
-      {
-        "description": "CRIMINAL IMPERSONATE 1",
-        "arrestDate": "2026-12-26T18:47:45",
-        "arrestingAgency": "CENT",
-        "court": "SUP",
-        "billingAgency": "LCSC",
-        "bondType": "No Bail",
-        "bondAmount": null,
-        "warrantNumber": "W"
-      },
-      {
-        "description": "POSESSION DRUGS/PRIS",
-        "arrestDate": "2026-12-26T18:47:45",
-        "arrestingAgency": "CENT",
-        "court": "SUP",
-        "billingAgency": "LCSC",
-        "bondType": "No Bail",
-        "bondAmount": null,
-        "warrantNumber": "26A15218"
-      }
-    ],
-    "status": "in_custody",
-    "firstSeen": "2026-12-26T19:17:28",
-    "releasedAt": null,
-    "baseline": false,
-    "releasedTo": null,
-    "releaseSource": null
-  },
-  {
     "id": "290393-20261226170900",
     "inmateNumber": "290393",
     "name": "THOMPSON, LEVI K",
@@ -122,6 +76,52 @@
     "baseline": false,
     "releasedTo": "SELF",
     "releaseSource": "official"
+  },
+  {
+    "id": "107718-20261226184745",
+    "inmateNumber": "107718",
+    "name": "HEMENWAY, ERIC EUGENE",
+    "bookedAt": "2026-12-26T13:08:00",
+    "arrestingAgency": "CENT",
+    "bondTotal": 25100,
+    "charges": [
+      {
+        "description": "DWLS 3RD DEGREE/FTA",
+        "arrestDate": "2026-12-26T13:08:00",
+        "arrestingAgency": "CENT",
+        "court": "LCD",
+        "billingAgency": "LC",
+        "bondType": "Cash or Bond",
+        "bondAmount": 25100,
+        "warrantNumber": "6A0413594"
+      },
+      {
+        "description": "CRIMINAL IMPERSONATE 1",
+        "arrestDate": "2026-12-26T13:08:00",
+        "arrestingAgency": "CENT",
+        "court": "SUP",
+        "billingAgency": "LCSC",
+        "bondType": "No Bail",
+        "bondAmount": null,
+        "warrantNumber": "W"
+      },
+      {
+        "description": "POSESSION DRUGS/PRIS",
+        "arrestDate": "2026-12-26T13:08:00",
+        "arrestingAgency": "CENT",
+        "court": "SUP",
+        "billingAgency": "LCSC",
+        "bondType": "No Bail",
+        "bondAmount": null,
+        "warrantNumber": "W"
+      }
+    ],
+    "status": "in_custody",
+    "firstSeen": "2026-12-26T19:17:28",
+    "releasedAt": null,
+    "baseline": false,
+    "releasedTo": null,
+    "releaseSource": null
   },
   {
     "id": "418869-20251225234500",
