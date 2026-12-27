@@ -93,7 +93,7 @@
     "name": "PARFITT, THOMAS",
     "bookedAt": "2026-12-26T21:31:00",
     "arrestingAgency": "CENT",
-    "bondTotal": null,
+    "bondTotal": 25000,
     "charges": [
       {
         "description": "DRUGS - Delivery of a Controlled substan",
@@ -101,8 +101,8 @@
         "arrestingAgency": "CENT",
         "court": "SUP",
         "billingAgency": "LCSC",
-        "bondType": "No Bail",
-        "bondAmount": null,
+        "bondType": "Cash or Bond",
+        "bondAmount": 25000,
         "warrantNumber": "W"
       }
     ],
@@ -223,7 +223,7 @@
     "name": "HEMENWAY, ERIC EUGENE",
     "bookedAt": "2026-12-26T13:08:00",
     "arrestingAgency": "CENT",
-    "bondTotal": 25100,
+    "bondTotal": 50100,
     "charges": [
       {
         "description": "DWLS 3RD DEGREE/FTA",
@@ -241,8 +241,8 @@
         "arrestingAgency": "CENT",
         "court": "SUP",
         "billingAgency": "LCSC",
-        "bondType": "No Bail",
-        "bondAmount": null,
+        "bondType": "Cash or Bond",
+        "bondAmount": 25000,
         "warrantNumber": "W"
       },
       {
@@ -251,7 +251,7 @@
         "arrestingAgency": "CENT",
         "court": "SUP",
         "billingAgency": "LCSC",
-        "bondType": "No Bail",
+        "bondType": "Included",
         "bondAmount": null,
         "warrantNumber": "W"
       }
