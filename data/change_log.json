@@ -21,7 +21,9 @@
     "status": "in_custody",
     "firstSeen": "2026-12-26T19:49:16",
     "releasedAt": null,
-    "baseline": false
+    "baseline": false,
+    "releasedTo": null,
+    "releaseSource": null
   },
   {
     "id": "107718-20261226184745",
@@ -81,11 +83,11 @@
         "description": "CARY/EXH/DRA DANG WE",
         "arrestDate": "2026-12-26T17:09:00",
         "arrestingAgency": "CENT",
-        "court": null,
-        "billingAgency": null,
-        "bondType": null,
+        "court": "CSM",
+        "billingAgency": "CENT",
+        "bondType": "No Bail",
         "bondAmount": null,
-        "warrantNumber": null
+        "warrantNumber": "6A0454588"
       }
     ],
     "status": "in_custody",

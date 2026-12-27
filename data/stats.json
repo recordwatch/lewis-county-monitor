@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-26T19:49:16",
+  "generatedAt": "2026-12-26T20:17:21",
   "monitoringSince": "2026-10-10T15:40:09",
   "totals": {
     "bookingsTracked": 828,
@@ -328,7 +328,7 @@
     {
       "name": "SUP",
       "count": 597,
-      "pct": 36.5,
+      "pct": 36.4,
       "label": "Lewis County Superior Court"
     },
     {
@@ -345,8 +345,8 @@
     },
     {
       "name": "CSM",
-      "count": 97,
-      "pct": 5.9,
+      "count": 98,
+      "pct": 6,
       "label": "Chehalis Municipal Court"
     },
     {
@@ -472,7 +472,7 @@
     },
     {
       "name": "No Bail",
-      "count": 230,
+      "count": 231,
       "pct": 14
     },
     {
@@ -546,8 +546,8 @@
         "count": 28
       }
     ],
-    "currentMedianDaysHeld": 23.8,
-    "currentLongestDaysHeld": 840.1
+    "currentMedianDaysHeld": 23.9,
+    "currentLongestDaysHeld": 840.2
   },
   "bond": {
     "withBond": 99,
