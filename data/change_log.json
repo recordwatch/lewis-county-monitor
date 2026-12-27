@@ -11,27 +11,29 @@
         "description": "ASSAULT 4TH DV",
         "arrestDate": "2026-12-26T22:05:00",
         "arrestingAgency": "CENT",
-        "court": null,
-        "billingAgency": null,
-        "bondType": null,
+        "court": "CNM",
+        "billingAgency": "CENT",
+        "bondType": "No Bail",
         "bondAmount": null,
-        "warrantNumber": null
+        "warrantNumber": "6A0448625"
       },
       {
         "description": "MAL MISCH 3RD DV",
         "arrestDate": "2026-12-26T22:05:00",
         "arrestingAgency": "CENT",
-        "court": null,
-        "billingAgency": null,
-        "bondType": null,
+        "court": "CNM",
+        "billingAgency": "CENT",
+        "bondType": "No Bail",
         "bondAmount": null,
-        "warrantNumber": null
+        "warrantNumber": "6A0448625"
       }
     ],
     "status": "in_custody",
     "firstSeen": "2026-12-26T23:17:21",
     "releasedAt": null,
-    "baseline": false
+    "baseline": false,
+    "releasedTo": null,
+    "releaseSource": null
   },
   {
     "id": "239893-20261226213100",
@@ -46,7 +48,7 @@
         "arrestDate": "2026-12-26T21:31:00",
         "arrestingAgency": "CENT",
         "court": "SUP",
-        "billingAgency": null,
+        "billingAgency": "LCSC",
         "bondType": "No Bail",
         "bondAmount": null,
         "warrantNumber": "W"
@@ -55,7 +57,9 @@
     "status": "in_custody",
     "firstSeen": "2026-12-26T23:17:21",
     "releasedAt": null,
-    "baseline": false
+    "baseline": false,
+    "releasedTo": null,
+    "releaseSource": null
   },
   {
     "id": "422148-20261226201100",
