@@ -517,7 +517,7 @@
     "name": "HANSON, AARON PATRICK",
     "bookedAt": "2026-12-25T19:12:00",
     "arrestingAgency": "LCSO",
-    "bondTotal": null,
+    "bondTotal": 5000,
     "charges": [
       {
         "description": "DUI",
@@ -525,8 +525,8 @@
         "arrestingAgency": "LCSO",
         "court": "LCD",
         "billingAgency": "LC",
-        "bondType": "No Bail",
-        "bondAmount": null,
+        "bondType": "Cash or Bond",
+        "bondAmount": 5000,
         "warrantNumber": "6A0446235"
       }
     ],
@@ -657,7 +657,7 @@
     "name": "CHENEY, CHARLES GENE",
     "bookedAt": "2026-12-24T23:03:00",
     "arrestingAgency": "LCSO",
-    "bondTotal": 2500,
+    "bondTotal": 2750,
     "charges": [
       {
         "description": "DWLS 3RD DEGREE",
@@ -666,7 +666,7 @@
         "court": "LCD",
         "billingAgency": "LC",
         "bondType": "Cash or Bond",
-        "bondAmount": 1250,
+        "bondAmount": 1500,
         "warrantNumber": "6A0446234"
       },
       {
