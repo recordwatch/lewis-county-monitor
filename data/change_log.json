@@ -1,5 +1,29 @@
 [
   {
+    "id": "379683-20261227202800",
+    "inmateNumber": "379683",
+    "name": "CAVE, MARCELLUS WEBER",
+    "bookedAt": "2026-12-27T20:28:00",
+    "arrestingAgency": "MORT",
+    "bondTotal": null,
+    "charges": [
+      {
+        "description": "ASSAULT 4TH DEGREE/DV",
+        "arrestDate": "2026-12-27T20:28:00",
+        "arrestingAgency": "MORT",
+        "court": "NMC",
+        "billingAgency": "NAPA",
+        "bondType": "No Bail",
+        "bondAmount": null,
+        "warrantNumber": "6A0454929"
+      }
+    ],
+    "status": "in_custody",
+    "firstSeen": "2026-12-27T21:17:37",
+    "releasedAt": null,
+    "baseline": false
+  },
+  {
     "id": "349923-20261227190000",
     "inmateNumber": "349923",
     "name": "KING, JUSTIN BYRON",

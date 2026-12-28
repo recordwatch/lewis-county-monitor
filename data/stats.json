@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-27T20:49:17",
+  "generatedAt": "2026-12-27T21:17:37",
   "monitoringSince": "2026-10-10T15:40:09",
   "totals": {
-    "bookingsTracked": 837,
-    "bookingsObserved": 688,
+    "bookingsTracked": 838,
+    "bookingsObserved": 689,
     "releasesObserved": 697,
-    "inCustody": 140,
-    "uniquePeople": 750
+    "inCustody": 141,
+    "uniquePeople": 751
   },
   "bookingsByDay": [
     {
@@ -156,7 +156,7 @@
     },
     {
       "date": "2026-12-27",
-      "booked": 6,
+      "booked": 7,
       "released": 2
     }
   ],
@@ -192,12 +192,12 @@
       "pct": 2.7
     },
     {
-      "name": "POSS of Controlled Substance-Gross Misdemeanor/FTA",
-      "count": 41,
-      "pct": 2.4
+      "name": "ASSAULT 4TH DEGREE/DV",
+      "count": 42,
+      "pct": 2.5
     },
     {
-      "name": "ASSAULT 4TH DEGREE/DV",
+      "name": "POSS of Controlled Substance-Gross Misdemeanor/FTA",
       "count": 41,
       "pct": 2.4
     },
@@ -278,7 +278,7 @@
     {
       "name": "CENT",
       "count": 181,
-      "pct": 21.7,
+      "pct": 21.6,
       "label": "Centralia Police"
     },
     {
@@ -306,16 +306,16 @@
       "label": "Dept. of Corrections"
     },
     {
+      "name": "MORT",
+      "count": 9,
+      "pct": 1.1,
+      "label": "Morton Police"
+    },
+    {
       "name": "NAPA",
       "count": 9,
       "pct": 1.1,
       "label": "Napavine Police"
-    },
-    {
-      "name": "MORT",
-      "count": 8,
-      "pct": 1,
-      "label": "Morton Police"
     },
     {
       "name": "TOLE",
@@ -363,8 +363,8 @@
     },
     {
       "name": "NMC",
-      "count": 22,
-      "pct": 1.3,
+      "count": 23,
+      "pct": 1.4,
       "label": "Napavine Municipal Court"
     },
     {
@@ -472,7 +472,7 @@
     },
     {
       "name": "No Bail",
-      "count": 233,
+      "count": 234,
       "pct": 14.1
     },
     {
@@ -546,12 +546,12 @@
         "count": 28
       }
     ],
-    "currentMedianDaysHeld": 23.1,
+    "currentMedianDaysHeld": 22.4,
     "currentLongestDaysHeld": 841.2
   },
   "bond": {
     "withBond": 102,
-    "noBond": 38,
+    "noBond": 39,
     "medianBond": 25000,
     "maxBond": 3000000,
     "totalBond": 18492550
