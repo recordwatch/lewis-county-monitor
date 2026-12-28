@@ -12,7 +12,7 @@
         "arrestDate": "2026-12-27T20:28:00",
         "arrestingAgency": "MORT",
         "court": "NMC",
-        "billingAgency": "NAPA",
+        "billingAgency": "MORT",
         "bondType": "No Bail",
         "bondAmount": null,
         "warrantNumber": "6A0454929"
@@ -50,6 +50,30 @@
     "baseline": false,
     "releasedTo": null,
     "releaseSource": null
+  },
+  {
+    "id": "374344-20261227182800",
+    "inmateNumber": "374344",
+    "name": "ECKHARDT, GARRICK A",
+    "bookedAt": "2026-12-27T18:28:00",
+    "arrestingAgency": "LCSO",
+    "bondTotal": 2600,
+    "charges": [
+      {
+        "description": "DWLS 3RD DEGREE/FTA",
+        "arrestDate": "2026-12-27T18:28:00",
+        "arrestingAgency": "LCSO",
+        "court": "LCD",
+        "billingAgency": "LC",
+        "bondType": "Cash or Bond",
+        "bondAmount": 2600,
+        "warrantNumber": "2A0114691"
+      }
+    ],
+    "status": "in_custody",
+    "firstSeen": "2026-12-27T21:49:20",
+    "releasedAt": null,
+    "baseline": false
   },
   {
     "id": "4796-20261227180532",
