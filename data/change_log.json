@@ -758,12 +758,12 @@
         "warrantNumber": "T00329744"
       }
     ],
-    "status": "in_custody",
+    "status": "released",
     "firstSeen": "2026-12-24T21:32:23",
-    "releasedAt": null,
+    "releasedAt": "2026-12-28T08:30:00",
     "baseline": false,
-    "releasedTo": null,
-    "releaseSource": null
+    "releasedTo": "RELAY TO KITTITAS",
+    "releaseSource": "official"
   },
   {
     "id": "24624-20261224182800",
@@ -3438,12 +3438,12 @@
         "warrantNumber": "6A0428361"
       }
     ],
-    "status": "in_custody",
+    "status": "released",
     "firstSeen": "2026-12-14T21:32:16",
-    "releasedAt": null,
+    "releasedAt": "2026-12-28T08:30:00",
     "baseline": false,
-    "releasedTo": null,
-    "releaseSource": null
+    "releasedTo": "RELAY TO GRAYS",
+    "releaseSource": "official"
   },
   {
     "id": "423751-20261214142500",
