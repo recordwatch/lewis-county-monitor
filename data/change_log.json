@@ -233,7 +233,7 @@
     "name": "DIXON, TREVOR ANDREW",
     "bookedAt": "2026-12-26T22:05:00",
     "arrestingAgency": "CENT",
-    "bondTotal": null,
+    "bondTotal": 5000,
     "charges": [
       {
         "description": "ASSAULT 4TH DV",
@@ -241,8 +241,8 @@
         "arrestingAgency": "CENT",
         "court": "CNM",
         "billingAgency": "CENT",
-        "bondType": "No Bail",
-        "bondAmount": null,
+        "bondType": "Appearance Bond",
+        "bondAmount": 5000,
         "warrantNumber": "6A0448625"
       },
       {
@@ -251,7 +251,7 @@
         "arrestingAgency": "CENT",
         "court": "CNM",
         "billingAgency": "CENT",
-        "bondType": "No Bail",
+        "bondType": "Included",
         "bondAmount": null,
         "warrantNumber": "6A0448625"
       }
