@@ -65,8 +65,8 @@
         "arrestingAgency": "LCSO",
         "court": "LCD",
         "billingAgency": "LC",
-        "bondType": "Cash or Bond",
-        "bondAmount": 2600,
+        "bondType": "Serving Time",
+        "bondAmount": null,
         "warrantNumber": "2A0114691"
       }
     ],
@@ -91,8 +91,8 @@
         "arrestingAgency": "JAIL",
         "court": "LCD",
         "billingAgency": "LC",
-        "bondType": "Cash or Bond",
-        "bondAmount": 2600,
+        "bondType": "No Bail",
+        "bondAmount": null,
         "warrantNumber": "6A0194790"
       },
       {
@@ -101,8 +101,8 @@
         "arrestingAgency": "JAIL",
         "court": "LCD",
         "billingAgency": "LC",
-        "bondType": "Cash or Bond",
-        "bondAmount": 2600,
+        "bondType": "No Bail",
+        "bondAmount": null,
         "warrantNumber": "6A0194791"
       }
     ],
@@ -168,12 +168,12 @@
         "warrantNumber": "8Z0022411"
       }
     ],
-    "status": "in_custody",
+    "status": "released",
     "firstSeen": "2026-12-27T16:17:21",
-    "releasedAt": null,
+    "releasedAt": "2026-12-28T15:00:00",
     "baseline": false,
-    "releasedTo": null,
-    "releaseSource": null
+    "releasedTo": "SELF",
+    "releaseSource": "official"
   },
   {
     "id": "424500-20261227062300",
@@ -308,12 +308,12 @@
         "warrantNumber": "6A0452702"
       }
     ],
-    "status": "in_custody",
+    "status": "released",
     "firstSeen": "2026-12-26T22:49:18",
-    "releasedAt": null,
+    "releasedAt": "2026-12-28T15:00:00",
     "baseline": false,
-    "releasedTo": null,
-    "releaseSource": null
+    "releasedTo": "SELF",
+    "releaseSource": "official"
   },
   {
     "id": "424490-20261226190000",
@@ -644,12 +644,12 @@
         "warrantNumber": "T01053589"
       }
     ],
-    "status": "in_custody",
+    "status": "released",
     "firstSeen": "2026-12-25T04:32:18",
-    "releasedAt": null,
+    "releasedAt": "2026-12-28T14:14:24",
     "baseline": false,
-    "releasedTo": null,
-    "releaseSource": null
+    "releasedTo": "SELF",
+    "releaseSource": "official"
   },
   {
     "id": "134743-20261224230300",
