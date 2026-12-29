@@ -2640,12 +2640,12 @@
         "warrantNumber": "6A0426027"
       }
     ],
-    "status": "in_custody",
+    "status": "released",
     "firstSeen": "2026-12-17T20:32:32",
-    "releasedAt": null,
+    "releasedAt": "2026-12-29T15:00:00",
     "baseline": false,
-    "releasedTo": null,
-    "releaseSource": null
+    "releasedTo": "SELF",
+    "releaseSource": "official"
   },
   {
     "id": "351327-20261217120800",
@@ -3080,12 +3080,12 @@
         "warrantNumber": "6A0446220"
       }
     ],
-    "status": "in_custody",
+    "status": "released",
     "firstSeen": "2026-12-16T00:17:16",
-    "releasedAt": null,
+    "releasedAt": "2026-12-29T15:00:00",
     "baseline": false,
-    "releasedTo": null,
-    "releaseSource": null
+    "releasedTo": "SELF",
+    "releaseSource": "official"
   },
   {
     "id": "419170-20261215203700",

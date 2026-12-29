@@ -1,11 +1,11 @@
 {
-  "generatedAt": "2026-12-29T14:32:23",
+  "generatedAt": "2026-12-29T14:49:21",
   "monitoringSince": "2026-10-10T15:40:09",
   "totals": {
     "bookingsTracked": 841,
     "bookingsObserved": 692,
-    "releasesObserved": 715,
-    "inCustody": 126,
+    "releasesObserved": 717,
+    "inCustody": 124,
     "uniquePeople": 753
   },
   "bookingsByDay": [
@@ -157,7 +157,7 @@
     {
       "date": "2026-12-29",
       "booked": 0,
-      "released": 5
+      "released": 7
     }
   ],
   "topCharges": [
@@ -395,13 +395,13 @@
   "releasedTo": [
     {
       "name": "SELF",
-      "count": 552,
-      "pct": 78.3
+      "count": 554,
+      "pct": 78.4
     },
     {
       "name": "DOC",
       "count": 18,
-      "pct": 2.6
+      "pct": 2.5
     },
     {
       "name": "CHAIN TO PRISON",
@@ -517,7 +517,7 @@
     }
   ],
   "stay": {
-    "releasedCount": 715,
+    "releasedCount": 717,
     "medianDays": 2.8,
     "meanDays": 16.3,
     "buckets": [
@@ -535,7 +535,7 @@
       },
       {
         "label": "1–4 weeks",
-        "count": 136
+        "count": 138
       },
       {
         "label": "1–3 months",
@@ -546,15 +546,15 @@
         "count": 28
       }
     ],
-    "currentMedianDaysHeld": 28.9,
+    "currentMedianDaysHeld": 30.9,
     "currentLongestDaysHeld": 842.9
   },
   "bond": {
-    "withBond": 96,
+    "withBond": 94,
     "noBond": 30,
-    "medianBond": 47550,
+    "medianBond": 50000,
     "maxBond": 3000000,
-    "totalBond": 18458550
+    "totalBond": 18448550
   },
   "chargesPerBooking": 2
 }
