@@ -11044,12 +11044,12 @@
         "warrantNumber": "T00347258"
       }
     ],
-    "status": "in_custody",
+    "status": "released",
     "firstSeen": "2026-11-17T13:17:14",
-    "releasedAt": null,
+    "releasedAt": "2026-12-29T05:30:00",
     "baseline": false,
-    "releasedTo": null,
-    "releaseSource": null
+    "releasedTo": "SELF",
+    "releaseSource": "official"
   },
   {
     "id": "167229-20261117080600",
