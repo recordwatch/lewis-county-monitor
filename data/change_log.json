@@ -269,7 +269,7 @@
     "name": "PARFITT, THOMAS",
     "bookedAt": "2026-12-26T21:31:00",
     "arrestingAgency": "CENT",
-    "bondTotal": 25000,
+    "bondTotal": 50000,
     "charges": [
       {
         "description": "DRUGS - Delivery of a Controlled substan",
@@ -278,7 +278,7 @@
         "court": "SUP",
         "billingAgency": "LCSC",
         "bondType": "Cash or Bond",
-        "bondAmount": 25000,
+        "bondAmount": 50000,
         "warrantNumber": "2610067321"
       }
     ],
@@ -693,7 +693,7 @@
     "name": "MONK, JAMES LELAND",
     "bookedAt": "2026-12-24T22:45:00",
     "arrestingAgency": "LCSO",
-    "bondTotal": 25000,
+    "bondTotal": 75000,
     "charges": [
       {
         "description": "RESIDENTIAL BURGLARY",
@@ -702,7 +702,7 @@
         "court": "SUP",
         "billingAgency": "LC",
         "bondType": "Cash or Bond",
-        "bondAmount": 25000,
+        "bondAmount": 75000,
         "warrantNumber": "W"
       }
     ],
