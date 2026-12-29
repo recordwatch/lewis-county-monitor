@@ -1,10 +1,10 @@
 {
-  "generatedAt": "2026-12-28T20:49:20",
+  "generatedAt": "2026-12-28T21:17:21",
   "monitoringSince": "2026-10-10T15:40:09",
   "totals": {
-    "bookingsTracked": 839,
-    "bookingsObserved": 690,
-    "releasesObserved": 708,
+    "bookingsTracked": 840,
+    "bookingsObserved": 691,
+    "releasesObserved": 709,
     "inCustody": 131,
     "uniquePeople": 752
   },
@@ -156,8 +156,8 @@
     },
     {
       "date": "2026-12-28",
-      "booked": 0,
-      "released": 11
+      "booked": 1,
+      "released": 12
     }
   ],
   "topCharges": [
@@ -232,6 +232,11 @@
       "pct": 1.2
     },
     {
+      "name": "DRUG COURT SANCTIONS",
+      "count": 19,
+      "pct": 1.1
+    },
+    {
       "name": "USE PARAPHERNALIA/FTA",
       "count": 19,
       "pct": 1.1
@@ -243,11 +248,6 @@
     },
     {
       "name": "ASSAULT 4TH DEGREE",
-      "count": 18,
-      "pct": 1.1
-    },
-    {
-      "name": "DRUG COURT SANCTIONS",
       "count": 18,
       "pct": 1.1
     },
@@ -266,12 +266,12 @@
     {
       "name": "LCSO",
       "count": 211,
-      "pct": 25.2,
+      "pct": 25.1,
       "label": "Lewis County Sheriff's Office"
     },
     {
       "name": "JAIL",
-      "count": 189,
+      "count": 190,
       "pct": 22.6,
       "label": "Lewis County Jail"
     },
@@ -327,7 +327,7 @@
   "courts": [
     {
       "name": "SUP",
-      "count": 598,
+      "count": 599,
       "pct": 36.2,
       "label": "Lewis County Superior Court"
     },
@@ -376,7 +376,7 @@
     {
       "name": "OSC",
       "count": 19,
-      "pct": 1.2,
+      "pct": 1.1,
       "label": "OSC"
     },
     {
@@ -396,7 +396,7 @@
     {
       "name": "SELF",
       "count": 549,
-      "pct": 78.7
+      "pct": 78.5
     },
     {
       "name": "DOC",
@@ -467,8 +467,8 @@
     },
     {
       "name": "Serving Time",
-      "count": 254,
-      "pct": 15.3
+      "count": 255,
+      "pct": 15.4
     },
     {
       "name": "No Bail",
@@ -493,7 +493,7 @@
     {
       "name": "Dismissed",
       "count": 44,
-      "pct": 2.7
+      "pct": 2.6
     },
     {
       "name": "Amended",
@@ -517,7 +517,7 @@
     }
   ],
   "stay": {
-    "releasedCount": 708,
+    "releasedCount": 709,
     "medianDays": 2.8,
     "meanDays": 16.3,
     "buckets": [
@@ -531,7 +531,7 @@
       },
       {
         "label": "3–7 days",
-        "count": 102
+        "count": 103
       },
       {
         "label": "1–4 weeks",
@@ -546,15 +546,15 @@
         "count": 28
       }
     ],
-    "currentMedianDaysHeld": 27.3,
+    "currentMedianDaysHeld": 27.4,
     "currentLongestDaysHeld": 842.2
   },
   "bond": {
-    "withBond": 100,
-    "noBond": 31,
-    "medianBond": 40050,
+    "withBond": 99,
+    "noBond": 32,
+    "medianBond": 45100,
     "maxBond": 3000000,
-    "totalBond": 18526050
+    "totalBond": 18525550
   },
   "chargesPerBooking": 2
 }

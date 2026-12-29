@@ -1,5 +1,29 @@
 [
   {
+    "id": "310261-20261228153500",
+    "inmateNumber": "310261",
+    "name": "DENTREMONT, LUKE ANTHONY",
+    "bookedAt": "2026-12-28T15:35:00",
+    "arrestingAgency": "JAIL",
+    "bondTotal": null,
+    "charges": [
+      {
+        "description": "DRUG COURT SANCTIONS",
+        "arrestDate": "2026-12-28T15:35:00",
+        "arrestingAgency": "JAIL",
+        "court": "SUP",
+        "billingAgency": "LCSC",
+        "bondType": "Serving Time",
+        "bondAmount": null,
+        "warrantNumber": "2310076021"
+      }
+    ],
+    "status": "in_custody",
+    "firstSeen": "2026-12-28T21:17:21",
+    "releasedAt": null,
+    "baseline": false
+  },
+  {
     "id": "379683-20261227202800",
     "inmateNumber": "379683",
     "name": "CAVE, MARCELLUS WEBER",
@@ -784,12 +808,12 @@
         "warrantNumber": "6A0448624"
       }
     ],
-    "status": "in_custody",
+    "status": "released",
     "firstSeen": "2026-12-25T01:32:22",
-    "releasedAt": null,
+    "releasedAt": "2026-12-28T21:00:00",
     "baseline": false,
-    "releasedTo": null,
-    "releaseSource": null
+    "releasedTo": "MEDIX FOR DCR",
+    "releaseSource": "official"
   },
   {
     "id": "325660-20261224134800",
