@@ -4958,6 +4958,16 @@
     "bondTotal": 65000,
     "charges": [
       {
+        "description": "OTHER AGENCY HOLD",
+        "arrestDate": "2026-12-08T10:50:00",
+        "arrestingAgency": "JAIL",
+        "court": "DOC",
+        "billingAgency": "OTAG",
+        "bondType": "Serving Time",
+        "bondAmount": null,
+        "warrantNumber": "391075 12292026"
+      },
+      {
         "description": "ESC COMMUNITY CUSTODY",
         "arrestDate": "2026-12-08T10:50:00",
         "arrestingAgency": "JAIL",
