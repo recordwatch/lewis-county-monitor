@@ -12890,12 +12890,12 @@
         "warrantNumber": "2A0582234"
       }
     ],
-    "status": "in_custody",
+    "status": "released",
     "firstSeen": "2026-11-09T22:17:15",
-    "releasedAt": null,
+    "releasedAt": "2026-12-29T05:30:00",
     "baseline": false,
-    "releasedTo": null,
-    "releaseSource": null
+    "releasedTo": "SELF",
+    "releaseSource": "official"
   },
   {
     "id": "16193-20261109165000",
