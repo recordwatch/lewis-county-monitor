@@ -44,12 +44,12 @@
         "warrantNumber": "6A0454929"
       }
     ],
-    "status": "in_custody",
+    "status": "released",
     "firstSeen": "2026-12-27T21:17:37",
-    "releasedAt": null,
+    "releasedAt": "2026-12-28T21:37:29",
     "baseline": false,
-    "releasedTo": null,
-    "releaseSource": null
+    "releasedTo": "DCR HOLD",
+    "releaseSource": "official"
   },
   {
     "id": "349923-20261227190000",
