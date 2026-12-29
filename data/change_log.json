@@ -1,5 +1,29 @@
 [
   {
+    "id": "334153-20261229142000",
+    "inmateNumber": "334153",
+    "name": "GIBSON, DARRELL EUGENE",
+    "bookedAt": "2026-12-29T14:20:00",
+    "arrestingAgency": "LCSO",
+    "bondTotal": null,
+    "charges": [
+      {
+        "description": "Protection Order Violation",
+        "arrestDate": "2026-12-29T14:20:00",
+        "arrestingAgency": "LCSO",
+        "court": "LCD",
+        "billingAgency": "LC",
+        "bondType": "No Bail",
+        "bondAmount": null,
+        "warrantNumber": "6A0413922"
+      }
+    ],
+    "status": "in_custody",
+    "firstSeen": "2026-12-29T15:17:20",
+    "releasedAt": null,
+    "baseline": false
+  },
+  {
     "id": "98327-20261228192000",
     "inmateNumber": "98327",
     "name": "SHEHAN, ALAN GETER ABRAHAM",
