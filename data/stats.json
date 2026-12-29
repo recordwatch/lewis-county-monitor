@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-28T22:49:22",
+  "generatedAt": "2026-12-28T23:17:21",
   "monitoringSince": "2026-10-10T15:40:09",
   "totals": {
     "bookingsTracked": 841,
@@ -463,11 +463,11 @@
     {
       "name": "Included",
       "count": 270,
-      "pct": 16.3
+      "pct": 16.2
     },
     {
       "name": "Serving Time",
-      "count": 255,
+      "count": 256,
       "pct": 15.4
     },
     {

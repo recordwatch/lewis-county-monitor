@@ -12,16 +12,18 @@
         "arrestDate": "2026-12-28T19:20:00",
         "arrestingAgency": "JAIL",
         "court": "LCD",
-        "billingAgency": null,
-        "bondType": null,
+        "billingAgency": "LC",
+        "bondType": "Serving Time",
         "bondAmount": null,
-        "warrantNumber": null
+        "warrantNumber": "Self Surrender"
       }
     ],
     "status": "in_custody",
     "firstSeen": "2026-12-28T22:49:22",
     "releasedAt": null,
-    "baseline": false
+    "baseline": false,
+    "releasedTo": null,
+    "releaseSource": null
   },
   {
     "id": "310261-20261228153500",
