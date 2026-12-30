@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-30T01:32:22",
+  "generatedAt": "2026-12-30T01:49:24",
   "monitoringSince": "2026-10-10T15:40:09",
   "totals": {
     "bookingsTracked": 846,
@@ -327,8 +327,8 @@
   "courts": [
     {
       "name": "SUP",
-      "count": 601,
-      "pct": 36.2,
+      "count": 602,
+      "pct": 36.3,
       "label": "Lewis County Superior Court"
     },
     {
@@ -472,8 +472,8 @@
     },
     {
       "name": "No Bail",
-      "count": 234,
-      "pct": 14
+      "count": 235,
+      "pct": 14.1
     },
     {
       "name": "Released by Court",
