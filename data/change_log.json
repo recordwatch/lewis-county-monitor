@@ -5154,7 +5154,7 @@
         "arrestDate": "2026-12-08T10:50:00",
         "arrestingAgency": "JAIL",
         "court": "DOC",
-        "billingAgency": "OTAG",
+        "billingAgency": "SCON",
         "bondType": "Serving Time",
         "bondAmount": null,
         "warrantNumber": "391075 12292026"
