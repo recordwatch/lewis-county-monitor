@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-30T11:17:18",
+  "generatedAt": "2026-12-30T11:32:20",
   "monitoringSince": "2026-10-10T15:40:09",
   "totals": {
     "bookingsTracked": 851,
@@ -345,8 +345,8 @@
     },
     {
       "name": "CSM",
-      "count": 99,
-      "pct": 5.9,
+      "count": 100,
+      "pct": 6,
       "label": "Chehalis Municipal Court"
     },
     {
@@ -457,7 +457,7 @@
   "bondTypes": [
     {
       "name": "Cash or Bond",
-      "count": 475,
+      "count": 476,
       "pct": 28.4
     },
     {
@@ -550,11 +550,11 @@
     "currentLongestDaysHeld": 843.8
   },
   "bond": {
-    "withBond": 93,
-    "noBond": 39,
-    "medianBond": 50000,
+    "withBond": 94,
+    "noBond": 38,
+    "medianBond": 47550,
     "maxBond": 3000000,
-    "totalBond": 18387450
+    "totalBond": 18388450
   },
   "chargesPerBooking": 2
 }
