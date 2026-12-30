@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-30T13:49:20",
+  "generatedAt": "2026-12-30T14:16:48",
   "monitoringSince": "2026-10-10T15:40:09",
   "totals": {
-    "bookingsTracked": 852,
-    "bookingsObserved": 703,
+    "bookingsTracked": 853,
+    "bookingsObserved": 704,
     "releasesObserved": 721,
-    "inCustody": 131,
-    "uniquePeople": 762
+    "inCustody": 132,
+    "uniquePeople": 763
   },
   "bookingsByDay": [
     {
@@ -156,7 +156,7 @@
     },
     {
       "date": "2026-12-30",
-      "booked": 6,
+      "booked": 7,
       "released": 3
     }
   ],
@@ -271,8 +271,8 @@
     },
     {
       "name": "JAIL",
-      "count": 195,
-      "pct": 22.9,
+      "count": 196,
+      "pct": 23,
       "label": "Lewis County Jail"
     },
     {
@@ -296,7 +296,7 @@
     {
       "name": "WINL",
       "count": 20,
-      "pct": 2.4,
+      "pct": 2.3,
       "label": "Winlock Police"
     },
     {
@@ -327,8 +327,8 @@
   "courts": [
     {
       "name": "SUP",
-      "count": 606,
-      "pct": 36.3,
+      "count": 607,
+      "pct": 36.4,
       "label": "Lewis County Superior Court"
     },
     {
@@ -457,7 +457,7 @@
   "bondTypes": [
     {
       "name": "Cash or Bond",
-      "count": 477,
+      "count": 478,
       "pct": 28.5
     },
     {
@@ -546,15 +546,15 @@
         "count": 28
       }
     ],
-    "currentMedianDaysHeld": 27.2,
+    "currentMedianDaysHeld": 27,
     "currentLongestDaysHeld": 843.9
   },
   "bond": {
-    "withBond": 95,
+    "withBond": 96,
     "noBond": 36,
-    "medianBond": 45100,
+    "medianBond": 40050,
     "maxBond": 3000000,
-    "totalBond": 18390950
+    "totalBond": 18400950
   },
   "chargesPerBooking": 2
 }

@@ -52,6 +52,30 @@
     "releaseSource": null
   },
   {
+    "id": "265158-20261230102000",
+    "inmateNumber": "265158",
+    "name": "ANDERSON, MARCUS DARNELL",
+    "bookedAt": "2026-12-30T10:20:00",
+    "arrestingAgency": "JAIL",
+    "bondTotal": 10000,
+    "charges": [
+      {
+        "description": "SEX-FAIL TO REG AS SEX OFFENDER <2 prior",
+        "arrestDate": "2026-12-30T10:20:00",
+        "arrestingAgency": "JAIL",
+        "court": "SUP",
+        "billingAgency": "LCSC",
+        "bondType": "Cash or Bond",
+        "bondAmount": 10000,
+        "warrantNumber": "2110023021"
+      }
+    ],
+    "status": "in_custody",
+    "firstSeen": "2026-12-30T14:16:48",
+    "releasedAt": null,
+    "baseline": false
+  },
+  {
     "id": "309072-20261230093000",
     "inmateNumber": "309072",
     "name": "BUTTELO, KARLYN SUZANN",
