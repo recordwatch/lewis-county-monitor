@@ -2513,7 +2513,7 @@
     "name": "HILL, BRYAN JACOB",
     "bookedAt": "2026-12-17T21:24:00",
     "arrestingAgency": "CHEH",
-    "bondTotal": 10000,
+    "bondTotal": 17000,
     "charges": [
       {
         "description": "CRIM TRESPASS 1ST",
@@ -2522,7 +2522,7 @@
         "court": "CSM",
         "billingAgency": "CHEH",
         "bondType": "Cash or Bond",
-        "bondAmount": 10000,
+        "bondAmount": 17000,
         "warrantNumber": "6A0453150"
       }
     ],
@@ -9753,7 +9753,7 @@
     "name": "DAHLEN, RUSSELL DAVID",
     "bookedAt": "2026-11-20T19:51:00",
     "arrestingAgency": "CHEH",
-    "bondTotal": 1550,
+    "bondTotal": 550,
     "charges": [
       {
         "description": "THEFT 3RD DEG",
@@ -9761,8 +9761,8 @@
         "arrestingAgency": "CHEH",
         "court": "CSM",
         "billingAgency": "CHEH",
-        "bondType": "Cash or Bond",
-        "bondAmount": 1000,
+        "bondType": "Released by Court",
+        "bondAmount": null,
         "warrantNumber": "6A0439198"
       },
       {
@@ -18021,7 +18021,7 @@
     "name": "HUGHES, BRIAN DAVID",
     "bookedAt": "2026-10-24T11:51:00",
     "arrestingAgency": "CHEH",
-    "bondTotal": 12500,
+    "bondTotal": 10000,
     "charges": [
       {
         "description": "BURGLARY 2ND",
@@ -18049,8 +18049,8 @@
         "arrestingAgency": "CHEH",
         "court": "CSM",
         "billingAgency": "CHEH",
-        "bondType": "Cash or Bond",
-        "bondAmount": 2500,
+        "bondType": "Released by Court",
+        "bondAmount": null,
         "warrantNumber": "6A0426623"
       }
     ],
