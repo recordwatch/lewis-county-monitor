@@ -142,12 +142,12 @@
         "warrantNumber": "T01053593"
       }
     ],
-    "status": "in_custody",
+    "status": "released",
     "firstSeen": "2026-12-30T03:49:23",
-    "releasedAt": null,
+    "releasedAt": "2026-12-30T15:00:00",
     "baseline": false,
-    "releasedTo": null,
-    "releaseSource": null
+    "releasedTo": "SELF",
+    "releaseSource": "official"
   },
   {
     "id": "417037-20261230010700",
@@ -295,7 +295,7 @@
     "name": "GIBSON, DARRELL EUGENE",
     "bookedAt": "2026-12-29T14:20:00",
     "arrestingAgency": "LCSO",
-    "bondTotal": null,
+    "bondTotal": 2500,
     "charges": [
       {
         "description": "Protection Order Violation",
@@ -303,8 +303,8 @@
         "arrestingAgency": "LCSO",
         "court": "LCD",
         "billingAgency": "LC",
-        "bondType": "No Bail",
-        "bondAmount": null,
+        "bondType": "Cash or Bond",
+        "bondAmount": 2500,
         "warrantNumber": "6A0413922"
       }
     ],
