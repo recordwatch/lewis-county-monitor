@@ -1,5 +1,29 @@
 [
   {
+    "id": "52905-20261229193400",
+    "inmateNumber": "52905",
+    "name": "INGALSBE, JUSTIN SHANE",
+    "bookedAt": "2026-12-29T19:34:00",
+    "arrestingAgency": "CHEH",
+    "bondTotal": 500,
+    "charges": [
+      {
+        "description": "DISORDERLY CONDUCT",
+        "arrestDate": "2026-12-29T19:34:00",
+        "arrestingAgency": "CHEH",
+        "court": "CSM",
+        "billingAgency": "CHEH",
+        "bondType": "Cash or Bond",
+        "bondAmount": 500,
+        "warrantNumber": "6A0428362"
+      }
+    ],
+    "status": "in_custody",
+    "firstSeen": "2026-12-29T21:17:23",
+    "releasedAt": null,
+    "baseline": false
+  },
+  {
     "id": "334153-20261229142000",
     "inmateNumber": "334153",
     "name": "GIBSON, DARRELL EUGENE",

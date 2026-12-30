@@ -1,11 +1,11 @@
 {
-  "generatedAt": "2026-12-29T20:49:21",
+  "generatedAt": "2026-12-29T21:17:23",
   "monitoringSince": "2026-10-10T15:40:09",
   "totals": {
-    "bookingsTracked": 842,
-    "bookingsObserved": 693,
+    "bookingsTracked": 843,
+    "bookingsObserved": 694,
     "releasesObserved": 718,
-    "inCustody": 124,
+    "inCustody": 125,
     "uniquePeople": 754
   },
   "bookingsByDay": [
@@ -156,7 +156,7 @@
     },
     {
       "date": "2026-12-29",
-      "booked": 1,
+      "booked": 2,
       "released": 8
     }
   ],
@@ -284,13 +284,13 @@
     {
       "name": "WASH",
       "count": 109,
-      "pct": 13,
+      "pct": 12.9,
       "label": "Washington State Patrol"
     },
     {
       "name": "CHEH",
-      "count": 92,
-      "pct": 10.9,
+      "count": 93,
+      "pct": 11,
       "label": "Chehalis Police"
     },
     {
@@ -328,7 +328,7 @@
     {
       "name": "SUP",
       "count": 599,
-      "pct": 36.2,
+      "pct": 36.1,
       "label": "Lewis County Superior Court"
     },
     {
@@ -345,8 +345,8 @@
     },
     {
       "name": "CSM",
-      "count": 98,
-      "pct": 5.9,
+      "count": 99,
+      "pct": 6,
       "label": "Chehalis Municipal Court"
     },
     {
@@ -457,7 +457,7 @@
   "bondTypes": [
     {
       "name": "Cash or Bond",
-      "count": 476,
+      "count": 477,
       "pct": 28.6
     },
     {
@@ -546,15 +546,15 @@
         "count": 28
       }
     ],
-    "currentMedianDaysHeld": 31.1,
+    "currentMedianDaysHeld": 30,
     "currentLongestDaysHeld": 843.2
   },
   "bond": {
-    "withBond": 93,
+    "withBond": 94,
     "noBond": 31,
     "medianBond": 50000,
     "maxBond": 3000000,
-    "totalBond": 18436950
+    "totalBond": 18437450
   },
   "chargesPerBooking": 2
 }
