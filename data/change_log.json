@@ -1,5 +1,29 @@
 [
   {
+    "id": "191367-20261230020200",
+    "inmateNumber": "191367",
+    "name": "WEITMAN, BRIAN S",
+    "bookedAt": "2026-12-30T02:02:00",
+    "arrestingAgency": "WASH",
+    "bondTotal": null,
+    "charges": [
+      {
+        "description": "DUI",
+        "arrestDate": "2026-12-30T02:02:00",
+        "arrestingAgency": "WASH",
+        "court": "LCD",
+        "billingAgency": "WSP",
+        "bondType": "No Bail",
+        "bondAmount": null,
+        "warrantNumber": "T01053593"
+      }
+    ],
+    "status": "in_custody",
+    "firstSeen": "2026-12-30T03:49:23",
+    "releasedAt": null,
+    "baseline": false
+  },
+  {
     "id": "417037-20261230010700",
     "inmateNumber": "417037",
     "name": "CLARK, TIFFANY ANN LACHAEY DESIREE",
@@ -21,7 +45,9 @@
     "status": "in_custody",
     "firstSeen": "2026-12-30T03:32:22",
     "releasedAt": null,
-    "baseline": false
+    "baseline": false,
+    "releasedTo": null,
+    "releaseSource": null
   },
   {
     "id": "407030-20261229230400",

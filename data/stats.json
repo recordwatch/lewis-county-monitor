@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-30T03:32:22",
+  "generatedAt": "2026-12-30T03:49:23",
   "monitoringSince": "2026-10-10T15:40:09",
   "totals": {
-    "bookingsTracked": 847,
-    "bookingsObserved": 698,
+    "bookingsTracked": 848,
+    "bookingsObserved": 699,
     "releasesObserved": 718,
-    "inCustody": 129,
-    "uniquePeople": 757
+    "inCustody": 130,
+    "uniquePeople": 758
   },
   "bookingsByDay": [
     {
@@ -156,14 +156,14 @@
     },
     {
       "date": "2026-12-30",
-      "booked": 1,
+      "booked": 2,
       "released": 0
     }
   ],
   "topCharges": [
     {
       "name": "DUI",
-      "count": 141,
+      "count": 142,
       "pct": 8.4
     },
     {
@@ -266,7 +266,7 @@
     {
       "name": "LCSO",
       "count": 212,
-      "pct": 25.1,
+      "pct": 25,
       "label": "Lewis County Sheriff's Office"
     },
     {
@@ -283,8 +283,8 @@
     },
     {
       "name": "WASH",
-      "count": 109,
-      "pct": 12.9,
+      "count": 110,
+      "pct": 13,
       "label": "Washington State Patrol"
     },
     {
@@ -333,8 +333,8 @@
     },
     {
       "name": "LCD",
-      "count": 587,
-      "pct": 35.3,
+      "count": 588,
+      "pct": 35.4,
       "label": "Lewis County District Court"
     },
     {
@@ -472,7 +472,7 @@
     },
     {
       "name": "No Bail",
-      "count": 235,
+      "count": 236,
       "pct": 14.1
     },
     {
@@ -546,12 +546,12 @@
         "count": 28
       }
     ],
-    "currentMedianDaysHeld": 27.6,
+    "currentMedianDaysHeld": 27.2,
     "currentLongestDaysHeld": 843.5
   },
   "bond": {
     "withBond": 94,
-    "noBond": 35,
+    "noBond": 36,
     "medianBond": 50000,
     "maxBond": 3000000,
     "totalBond": 18437450
