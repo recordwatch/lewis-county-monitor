@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-30T11:49:20",
+  "generatedAt": "2026-12-30T12:17:36",
   "monitoringSince": "2026-10-10T15:40:09",
   "totals": {
-    "bookingsTracked": 851,
-    "bookingsObserved": 702,
+    "bookingsTracked": 852,
+    "bookingsObserved": 703,
     "releasesObserved": 719,
-    "inCustody": 132,
-    "uniquePeople": 761
+    "inCustody": 133,
+    "uniquePeople": 762
   },
   "bookingsByDay": [
     {
@@ -156,7 +156,7 @@
     },
     {
       "date": "2026-12-30",
-      "booked": 5,
+      "booked": 6,
       "released": 1
     }
   ],
@@ -271,8 +271,8 @@
     },
     {
       "name": "JAIL",
-      "count": 194,
-      "pct": 22.8,
+      "count": 195,
+      "pct": 22.9,
       "label": "Lewis County Jail"
     },
     {
@@ -290,7 +290,7 @@
     {
       "name": "CHEH",
       "count": 94,
-      "pct": 11.1,
+      "pct": 11,
       "label": "Chehalis Police"
     },
     {
@@ -328,19 +328,19 @@
     {
       "name": "SUP",
       "count": 606,
-      "pct": 36.4,
+      "pct": 36.3,
       "label": "Lewis County Superior Court"
     },
     {
       "name": "LCD",
-      "count": 588,
+      "count": 589,
       "pct": 35.3,
       "label": "Lewis County District Court"
     },
     {
       "name": "CNM",
       "count": 216,
-      "pct": 13,
+      "pct": 12.9,
       "label": "Centralia Municipal Court"
     },
     {
@@ -472,7 +472,7 @@
     },
     {
       "name": "No Bail",
-      "count": 239,
+      "count": 240,
       "pct": 14.3
     },
     {
@@ -546,12 +546,12 @@
         "count": 28
       }
     ],
-    "currentMedianDaysHeld": 26.9,
+    "currentMedianDaysHeld": 26.7,
     "currentLongestDaysHeld": 843.8
   },
   "bond": {
     "withBond": 94,
-    "noBond": 38,
+    "noBond": 39,
     "medianBond": 47550,
     "maxBond": 3000000,
     "totalBond": 18388450
