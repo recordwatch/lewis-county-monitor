@@ -1,5 +1,29 @@
 [
   {
+    "id": "407030-20261229230400",
+    "inmateNumber": "407030",
+    "name": "FORD, JESSICA MARIA",
+    "bookedAt": "2026-12-29T23:04:00",
+    "arrestingAgency": "CENT",
+    "bondTotal": null,
+    "charges": [
+      {
+        "description": "BURGLARY 2ND",
+        "arrestDate": "2026-12-29T23:04:00",
+        "arrestingAgency": "CENT",
+        "court": "SUP",
+        "billingAgency": "LCSC",
+        "bondType": "No Bail",
+        "bondAmount": null,
+        "warrantNumber": "W"
+      }
+    ],
+    "status": "in_custody",
+    "firstSeen": "2026-12-29T23:49:22",
+    "releasedAt": null,
+    "baseline": false
+  },
+  {
     "id": "210560-20261229210900",
     "inmateNumber": "210560",
     "name": "LARSON, RASHELLE KAYLENE",
