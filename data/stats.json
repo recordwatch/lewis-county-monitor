@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-30T03:49:23",
+  "generatedAt": "2026-12-30T04:17:21",
   "monitoringSince": "2026-10-10T15:40:09",
   "totals": {
     "bookingsTracked": 848,
@@ -173,7 +173,7 @@
     },
     {
       "name": "OTHER AGENCY HOLD",
-      "count": 87,
+      "count": 88,
       "pct": 5.2
     },
     {
@@ -357,8 +357,8 @@
     },
     {
       "name": "DOC",
-      "count": 42,
-      "pct": 2.5,
+      "count": 43,
+      "pct": 2.6,
       "label": "Dept. of Corrections"
     },
     {
@@ -458,7 +458,7 @@
     {
       "name": "Cash or Bond",
       "count": 477,
-      "pct": 28.6
+      "pct": 28.5
     },
     {
       "name": "Included",
@@ -467,8 +467,8 @@
     },
     {
       "name": "Serving Time",
-      "count": 259,
-      "pct": 15.5
+      "count": 260,
+      "pct": 15.6
     },
     {
       "name": "No Bail",

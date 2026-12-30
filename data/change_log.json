@@ -21,7 +21,9 @@
     "status": "in_custody",
     "firstSeen": "2026-12-30T03:49:23",
     "releasedAt": null,
-    "baseline": false
+    "baseline": false,
+    "releasedTo": null,
+    "releaseSource": null
   },
   {
     "id": "417037-20261230010700",
@@ -36,10 +38,20 @@
         "arrestDate": "2026-12-30T01:07:00",
         "arrestingAgency": "JAIL",
         "court": "SUP",
-        "billingAgency": null,
+        "billingAgency": "LCSC",
         "bondType": "Serving Time",
         "bondAmount": null,
         "warrantNumber": "26-1-00260-21"
+      },
+      {
+        "description": "OTHER AGENCY HOLD",
+        "arrestDate": "2026-12-30T01:07:00",
+        "arrestingAgency": "JAIL",
+        "court": "DOC",
+        "billingAgency": "SCON",
+        "bondType": "Serving Time",
+        "bondAmount": null,
+        "warrantNumber": "12302026 456468"
       }
     ],
     "status": "in_custody",
