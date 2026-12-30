@@ -1,5 +1,97 @@
 [
   {
+    "id": "424557-20261230102500",
+    "inmateNumber": "424557",
+    "name": "LAVERTY, CISSIE M",
+    "bookedAt": "2026-12-30T10:25:00",
+    "arrestingAgency": "CHEH",
+    "bondTotal": null,
+    "charges": [
+      {
+        "description": "THEFT 3RD DEG",
+        "arrestDate": "2026-12-30T10:25:00",
+        "arrestingAgency": "CHEH",
+        "court": null,
+        "billingAgency": null,
+        "bondType": null,
+        "bondAmount": null,
+        "warrantNumber": null
+      }
+    ],
+    "status": "in_custody",
+    "firstSeen": "2026-12-30T11:17:18",
+    "releasedAt": null,
+    "baseline": false
+  },
+  {
+    "id": "309072-20261230093000",
+    "inmateNumber": "309072",
+    "name": "BUTTELO, KARLYN SUZANN",
+    "bookedAt": "2026-12-30T09:30:00",
+    "arrestingAgency": "JAIL",
+    "bondTotal": null,
+    "charges": [
+      {
+        "description": "THEFT 2ND DEG>250",
+        "arrestDate": "2026-12-30T09:30:00",
+        "arrestingAgency": "JAIL",
+        "court": "SUP",
+        "billingAgency": "LCSC",
+        "bondType": "No Bail",
+        "bondAmount": null,
+        "warrantNumber": "24-1-00526-21"
+      },
+      {
+        "description": "FORGERY",
+        "arrestDate": "2026-12-30T09:30:00",
+        "arrestingAgency": "JAIL",
+        "court": "SUP",
+        "billingAgency": "LCSC",
+        "bondType": "No Bail",
+        "bondAmount": null,
+        "warrantNumber": "24-1-00526-21"
+      }
+    ],
+    "status": "in_custody",
+    "firstSeen": "2026-12-30T11:17:18",
+    "releasedAt": null,
+    "baseline": false
+  },
+  {
+    "id": "424227-20261230084500",
+    "inmateNumber": "424227",
+    "name": "HANNA, SALINA D",
+    "bookedAt": "2026-12-30T08:45:00",
+    "arrestingAgency": "CENT",
+    "bondTotal": null,
+    "charges": [
+      {
+        "description": "MAL MISCH 2ND/>250",
+        "arrestDate": "2026-12-30T08:45:00",
+        "arrestingAgency": "CENT",
+        "court": null,
+        "billingAgency": null,
+        "bondType": null,
+        "bondAmount": null,
+        "warrantNumber": null
+      },
+      {
+        "description": "ASSAULT 4TH DV",
+        "arrestDate": "2026-12-30T08:45:00",
+        "arrestingAgency": "CENT",
+        "court": null,
+        "billingAgency": null,
+        "bondType": null,
+        "bondAmount": null,
+        "warrantNumber": null
+      }
+    ],
+    "status": "in_custody",
+    "firstSeen": "2026-12-30T11:17:18",
+    "releasedAt": null,
+    "baseline": false
+  },
+  {
     "id": "191367-20261230020200",
     "inmateNumber": "191367",
     "name": "WEITMAN, BRIAN S",
@@ -1757,7 +1849,7 @@
         "arrestingAgency": "CENT",
         "court": "SUP",
         "billingAgency": "LCSC",
-        "bondType": "Included",
+        "bondType": "Serving Time",
         "bondAmount": null,
         "warrantNumber": "2610065721"
       },
@@ -1767,8 +1859,8 @@
         "arrestingAgency": "CENT",
         "court": "SUP",
         "billingAgency": "LCSC",
-        "bondType": "Cash or Bond",
-        "bondAmount": 10000,
+        "bondType": "Serving Time",
+        "bondAmount": null,
         "warrantNumber": "2610065721"
       }
     ],
@@ -3313,8 +3405,8 @@
         "arrestingAgency": "MORT",
         "court": "SUP",
         "billingAgency": "LCSC",
-        "bondType": "Cash or Bond",
-        "bondAmount": 25000,
+        "bondType": "Serving Time",
+        "bondAmount": null,
         "warrantNumber": "2610065321"
       },
       {
@@ -3323,7 +3415,7 @@
         "arrestingAgency": "MORT",
         "court": "SUP",
         "billingAgency": "LCSC",
-        "bondType": "Included",
+        "bondType": "Serving Time",
         "bondAmount": null,
         "warrantNumber": "2610065321"
       },
@@ -3333,7 +3425,7 @@
         "arrestingAgency": "MORT",
         "court": "SUP",
         "billingAgency": "LCSC",
-        "bondType": "Included",
+        "bondType": "Serving Time",
         "bondAmount": null,
         "warrantNumber": "CRIM"
       },
@@ -3343,7 +3435,7 @@
         "arrestingAgency": "MORT",
         "court": "SUP",
         "billingAgency": "LCSC",
-        "bondType": "Included",
+        "bondType": "Serving Time",
         "bondAmount": null,
         "warrantNumber": "2610065321"
       }
