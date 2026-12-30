@@ -1,5 +1,29 @@
 [
   {
+    "id": "210560-20261229210900",
+    "inmateNumber": "210560",
+    "name": "LARSON, RASHELLE KAYLENE",
+    "bookedAt": "2026-12-29T21:09:00",
+    "arrestingAgency": "JAIL",
+    "bondTotal": null,
+    "charges": [
+      {
+        "description": "DRUG COURT SANCTIONS",
+        "arrestDate": "2026-12-29T21:09:00",
+        "arrestingAgency": "JAIL",
+        "court": "SUP",
+        "billingAgency": "DRC",
+        "bondType": "Serving Time",
+        "bondAmount": null,
+        "warrantNumber": "2610017921"
+      }
+    ],
+    "status": "in_custody",
+    "firstSeen": "2026-12-29T22:17:17",
+    "releasedAt": null,
+    "baseline": false
+  },
+  {
     "id": "52905-20261229193400",
     "inmateNumber": "52905",
     "name": "INGALSBE, JUSTIN SHANE",
