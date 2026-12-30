@@ -4840,12 +4840,12 @@
         "warrantNumber": "454728 122426"
       }
     ],
-    "status": "in_custody",
+    "status": "released",
     "firstSeen": "2026-12-09T20:49:17",
-    "releasedAt": null,
+    "releasedAt": "2026-12-30T08:42:55",
     "baseline": false,
-    "releasedTo": null,
-    "releaseSource": null
+    "releasedTo": "DOC RELOCATE",
+    "releaseSource": "official"
   },
   {
     "id": "424133-20261209115100",
