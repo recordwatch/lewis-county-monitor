@@ -5,7 +5,7 @@
     "name": "CASTRO, RICARDO",
     "bookedAt": "2026-12-30T20:40:00",
     "arrestingAgency": "WASH",
-    "bondTotal": 6500,
+    "bondTotal": 30000,
     "charges": [
       {
         "description": "DWLS 3RD DEGREE",
@@ -14,7 +14,7 @@
         "court": "LCD",
         "billingAgency": "WSP",
         "bondType": "Cash or Bond",
-        "bondAmount": 500,
+        "bondAmount": 25000,
         "warrantNumber": "T01053596"
       },
       {
@@ -23,8 +23,8 @@
         "arrestingAgency": "WASH",
         "court": "LCD",
         "billingAgency": "WSP",
-        "bondType": "Cash or Bond",
-        "bondAmount": 1000,
+        "bondType": "Included",
+        "bondAmount": null,
         "warrantNumber": "T01053596"
       },
       {
@@ -205,6 +205,16 @@
       },
       {
         "description": "RESISTING ARREST",
+        "arrestDate": "2026-12-30T08:45:00",
+        "arrestingAgency": "CENT",
+        "court": "SUP",
+        "billingAgency": "LCSC",
+        "bondType": "Included",
+        "bondAmount": null,
+        "warrantNumber": "2610068121"
+      },
+      {
+        "description": "MAL MISCH 3RD DV",
         "arrestDate": "2026-12-30T08:45:00",
         "arrestingAgency": "CENT",
         "court": "SUP",
