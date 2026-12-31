@@ -5,7 +5,7 @@
     "name": "CASTRO, RICARDO",
     "bookedAt": "2026-12-30T20:40:00",
     "arrestingAgency": "WASH",
-    "bondTotal": 1500,
+    "bondTotal": 6500,
     "charges": [
       {
         "description": "DWLS 3RD DEGREE",
@@ -26,12 +26,24 @@
         "bondType": "Cash or Bond",
         "bondAmount": 1000,
         "warrantNumber": "T01053596"
+      },
+      {
+        "description": "OTHER AGENCY HOLD",
+        "arrestDate": "2026-12-30T20:40:00",
+        "arrestingAgency": "WASH",
+        "court": "ODC",
+        "billingAgency": "OTAG",
+        "bondType": "Cash or Bond",
+        "bondAmount": 5000,
+        "warrantNumber": "4A0582478"
       }
     ],
     "status": "in_custody",
     "firstSeen": "2026-12-30T21:49:20",
     "releasedAt": null,
-    "baseline": false
+    "baseline": false,
+    "releasedTo": null,
+    "releaseSource": null
   },
   {
     "id": "395928-20261230203000",
@@ -55,7 +67,9 @@
     "status": "in_custody",
     "firstSeen": "2026-12-30T21:49:20",
     "releasedAt": null,
-    "baseline": false
+    "baseline": false,
+    "releasedTo": null,
+    "releaseSource": null
   },
   {
     "id": "424557-20261230102500",
