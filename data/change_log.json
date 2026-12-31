@@ -360,12 +360,12 @@
         "warrantNumber": "25Y000057"
       }
     ],
-    "status": "in_custody",
+    "status": "released",
     "firstSeen": "2026-12-28T22:49:22",
-    "releasedAt": null,
+    "releasedAt": "2026-12-30T19:20:00",
     "baseline": false,
-    "releasedTo": null,
-    "releaseSource": null
+    "releasedTo": "SELF",
+    "releaseSource": "official"
   },
   {
     "id": "310261-20261228153500",
