@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-30T21:32:21",
+  "generatedAt": "2026-12-30T21:49:20",
   "monitoringSince": "2026-10-10T15:40:09",
   "totals": {
-    "bookingsTracked": 853,
-    "bookingsObserved": 704,
+    "bookingsTracked": 855,
+    "bookingsObserved": 706,
     "releasesObserved": 725,
-    "inCustody": 128,
-    "uniquePeople": 763
+    "inCustody": 130,
+    "uniquePeople": 765
   },
   "bookingsByDay": [
     {
@@ -156,20 +156,20 @@
     },
     {
       "date": "2026-12-30",
-      "booked": 7,
+      "booked": 9,
       "released": 7
     }
   ],
   "topCharges": [
     {
       "name": "DUI",
-      "count": 142,
+      "count": 143,
       "pct": 8.4
     },
     {
       "name": "DWLS 3RD DEGREE",
-      "count": 104,
-      "pct": 6.1
+      "count": 105,
+      "pct": 6.2
     },
     {
       "name": "OTHER AGENCY HOLD",
@@ -188,8 +188,8 @@
     },
     {
       "name": "Drive w/o req ignition intrlck",
-      "count": 46,
-      "pct": 2.7
+      "count": 47,
+      "pct": 2.8
     },
     {
       "name": "ASSAULT 4TH DEGREE/DV",
@@ -266,25 +266,25 @@
     {
       "name": "LCSO",
       "count": 212,
-      "pct": 24.9,
+      "pct": 24.8,
       "label": "Lewis County Sheriff's Office"
     },
     {
       "name": "JAIL",
-      "count": 196,
-      "pct": 23,
+      "count": 197,
+      "pct": 23.1,
       "label": "Lewis County Jail"
     },
     {
       "name": "CENT",
       "count": 184,
-      "pct": 21.6,
+      "pct": 21.5,
       "label": "Centralia Police"
     },
     {
       "name": "WASH",
-      "count": 110,
-      "pct": 12.9,
+      "count": 111,
+      "pct": 13,
       "label": "Washington State Patrol"
     },
     {
@@ -328,13 +328,13 @@
     {
       "name": "SUP",
       "count": 607,
-      "pct": 36.4,
+      "pct": 36.3,
       "label": "Lewis County Superior Court"
     },
     {
       "name": "LCD",
-      "count": 589,
-      "pct": 35.3,
+      "count": 592,
+      "pct": 35.4,
       "label": "Lewis County District Court"
     },
     {
@@ -457,28 +457,28 @@
   "bondTypes": [
     {
       "name": "Cash or Bond",
-      "count": 478,
-      "pct": 28.5
+      "count": 480,
+      "pct": 28.6
     },
     {
       "name": "Serving Time",
-      "count": 266,
+      "count": 267,
       "pct": 15.9
     },
     {
       "name": "Included",
       "count": 266,
-      "pct": 15.9
+      "pct": 15.8
     },
     {
       "name": "No Bail",
       "count": 239,
-      "pct": 14.3
+      "pct": 14.2
     },
     {
       "name": "Released by Court",
       "count": 194,
-      "pct": 11.6
+      "pct": 11.5
     },
     {
       "name": "Appearance Bond",
@@ -546,15 +546,15 @@
         "count": 28
       }
     ],
-    "currentMedianDaysHeld": 28.8,
+    "currentMedianDaysHeld": 27.9,
     "currentLongestDaysHeld": 844.2
   },
   "bond": {
-    "withBond": 95,
-    "noBond": 33,
-    "medianBond": 45100,
+    "withBond": 96,
+    "noBond": 34,
+    "medianBond": 40050,
     "maxBond": 3000000,
-    "totalBond": 18399950
+    "totalBond": 18401450
   },
   "chargesPerBooking": 2
 }

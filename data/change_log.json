@@ -1,5 +1,63 @@
 [
   {
+    "id": "424566-20261230204000",
+    "inmateNumber": "424566",
+    "name": "CASTRO, RICARDO",
+    "bookedAt": "2026-12-30T20:40:00",
+    "arrestingAgency": "WASH",
+    "bondTotal": 1500,
+    "charges": [
+      {
+        "description": "DWLS 3RD DEGREE",
+        "arrestDate": "2026-12-30T20:40:00",
+        "arrestingAgency": "WASH",
+        "court": "LCD",
+        "billingAgency": "WSP",
+        "bondType": "Cash or Bond",
+        "bondAmount": 500,
+        "warrantNumber": "T01053596"
+      },
+      {
+        "description": "Drive w/o req ignition intrlck",
+        "arrestDate": "2026-12-30T20:40:00",
+        "arrestingAgency": "WASH",
+        "court": "LCD",
+        "billingAgency": "WSP",
+        "bondType": "Cash or Bond",
+        "bondAmount": 1000,
+        "warrantNumber": "T01053596"
+      }
+    ],
+    "status": "in_custody",
+    "firstSeen": "2026-12-30T21:49:20",
+    "releasedAt": null,
+    "baseline": false
+  },
+  {
+    "id": "395928-20261230203000",
+    "inmateNumber": "395928",
+    "name": "ROMERO, NATHAN ALEXANDER",
+    "bookedAt": "2026-12-30T20:30:00",
+    "arrestingAgency": "JAIL",
+    "bondTotal": null,
+    "charges": [
+      {
+        "description": "DUI",
+        "arrestDate": "2026-12-30T20:30:00",
+        "arrestingAgency": "JAIL",
+        "court": "LCD",
+        "billingAgency": "LC",
+        "bondType": "Serving Time",
+        "bondAmount": null,
+        "warrantNumber": "5A0266160"
+      }
+    ],
+    "status": "in_custody",
+    "firstSeen": "2026-12-30T21:49:20",
+    "releasedAt": null,
+    "baseline": false
+  },
+  {
     "id": "424557-20261230102500",
     "inmateNumber": "424557",
     "name": "LAVERTY, CISSIE M",
