@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-30T23:49:31",
+  "generatedAt": "2026-12-31T00:17:25",
   "monitoringSince": "2026-10-10T15:40:09",
   "totals": {
     "bookingsTracked": 855,
@@ -9,11 +9,6 @@
     "uniquePeople": 765
   },
   "bookingsByDay": [
-    {
-      "date": "2026-12-01",
-      "booked": 9,
-      "released": 12
-    },
     {
       "date": "2026-12-02",
       "booked": 11,
@@ -158,6 +153,11 @@
       "date": "2026-12-30",
       "booked": 9,
       "released": 7
+    },
+    {
+      "date": "2026-12-31",
+      "booked": 0,
+      "released": 0
     }
   ],
   "topCharges": [
