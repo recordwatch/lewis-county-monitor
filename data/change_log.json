@@ -191,7 +191,7 @@
     "name": "HANNA, SALINA D",
     "bookedAt": "2026-12-30T08:45:00",
     "arrestingAgency": "CENT",
-    "bondTotal": null,
+    "bondTotal": 10000,
     "charges": [
       {
         "description": "OBSTRUCTING A LAW ENFORCE OFCR",
@@ -229,8 +229,8 @@
         "arrestingAgency": "CENT",
         "court": "SUP",
         "billingAgency": "LCSC",
-        "bondType": "No Bail",
-        "bondAmount": null,
+        "bondType": "Cash or Bond",
+        "bondAmount": 10000,
         "warrantNumber": "2610068121"
       },
       {
@@ -1766,12 +1766,12 @@
         "warrantNumber": "5A0821254"
       }
     ],
-    "status": "in_custody",
+    "status": "released",
     "firstSeen": "2026-12-23T21:49:22",
-    "releasedAt": null,
+    "releasedAt": "2026-12-31T15:00:00",
     "baseline": false,
-    "releasedTo": null,
-    "releaseSource": null
+    "releasedTo": "SELF",
+    "releaseSource": "official"
   },
   {
     "id": "124429-20261223081000",
