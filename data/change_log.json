@@ -194,6 +194,26 @@
     "bondTotal": null,
     "charges": [
       {
+        "description": "OBSTRUCTING A LAW ENFORCE OFCR",
+        "arrestDate": "2026-12-30T08:45:00",
+        "arrestingAgency": "CENT",
+        "court": "SUP",
+        "billingAgency": "LCSC",
+        "bondType": "Included",
+        "bondAmount": null,
+        "warrantNumber": "2610068121"
+      },
+      {
+        "description": "RESISTING ARREST",
+        "arrestDate": "2026-12-30T08:45:00",
+        "arrestingAgency": "CENT",
+        "court": "SUP",
+        "billingAgency": "LCSC",
+        "bondType": "Included",
+        "bondAmount": null,
+        "warrantNumber": "2610068121"
+      },
+      {
         "description": "MAL MISCH 2ND/>250",
         "arrestDate": "2026-12-30T08:45:00",
         "arrestingAgency": "CENT",
