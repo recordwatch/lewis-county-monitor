@@ -1,5 +1,29 @@
 [
   {
+    "id": "274949-20270102100900",
+    "inmateNumber": "274949",
+    "name": "ECONOMOU, ROMAN ALEXANDER",
+    "bookedAt": "2027-01-02T10:09:00",
+    "arrestingAgency": "WASH",
+    "bondTotal": null,
+    "charges": [
+      {
+        "description": "DUI",
+        "arrestDate": "2027-01-02T10:09:00",
+        "arrestingAgency": "WASH",
+        "court": "LCD",
+        "billingAgency": "WSP",
+        "bondType": "No Bail",
+        "bondAmount": null,
+        "warrantNumber": "T01045643"
+      }
+    ],
+    "status": "in_custody",
+    "firstSeen": "2027-01-01T13:49:17",
+    "releasedAt": null,
+    "baseline": false
+  },
+  {
     "id": "374072-20261231234000",
     "inmateNumber": "374072",
     "name": "HALEY, MITCHELL WAYNE",
