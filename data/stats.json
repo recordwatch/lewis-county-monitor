@@ -1,11 +1,11 @@
 {
-  "generatedAt": "2026-12-31T21:49:17",
+  "generatedAt": "2026-12-31T22:17:17",
   "monitoringSince": "2026-10-10T15:40:09",
   "totals": {
-    "bookingsTracked": 857,
-    "bookingsObserved": 708,
+    "bookingsTracked": 858,
+    "bookingsObserved": 709,
     "releasesObserved": 729,
-    "inCustody": 128,
+    "inCustody": 129,
     "uniquePeople": 766
   },
   "bookingsByDay": [
@@ -156,7 +156,7 @@
     },
     {
       "date": "2026-12-31",
-      "booked": 2,
+      "booked": 3,
       "released": 4
     }
   ],
@@ -242,6 +242,11 @@
       "pct": 1.1
     },
     {
+      "name": "CRIM TRESPASS 1ST",
+      "count": 18,
+      "pct": 1.1
+    },
+    {
       "name": "DUI/FTA",
       "count": 18,
       "pct": 1.1
@@ -250,11 +255,6 @@
       "name": "ASSAULT 4TH DEGREE",
       "count": 18,
       "pct": 1.1
-    },
-    {
-      "name": "CRIM TRESPASS 1ST",
-      "count": 17,
-      "pct": 1
     },
     {
       "name": "DWLS 2ND DEGREE",
@@ -289,8 +289,8 @@
     },
     {
       "name": "CHEH",
-      "count": 94,
-      "pct": 11,
+      "count": 95,
+      "pct": 11.1,
       "label": "Chehalis Police"
     },
     {
@@ -546,12 +546,12 @@
         "count": 29
       }
     ],
-    "currentMedianDaysHeld": 28.9,
+    "currentMedianDaysHeld": 28.5,
     "currentLongestDaysHeld": 845.2
   },
   "bond": {
     "withBond": 94,
-    "noBond": 34,
+    "noBond": 35,
     "medianBond": 47550,
     "maxBond": 3000000,
     "totalBond": 18389950
