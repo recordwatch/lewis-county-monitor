@@ -47,7 +47,9 @@
     "status": "in_custody",
     "firstSeen": "2026-12-31T22:17:17",
     "releasedAt": null,
-    "baseline": false
+    "baseline": false,
+    "releasedTo": null,
+    "releaseSource": null
   },
   {
     "id": "386915-20261231164600",
@@ -3186,12 +3188,12 @@
         "warrantNumber": "6A0259234"
       }
     ],
-    "status": "in_custody",
+    "status": "released",
     "firstSeen": "2026-12-17T19:32:27",
-    "releasedAt": null,
+    "releasedAt": "2027-01-01T05:30:00",
     "baseline": false,
-    "releasedTo": null,
-    "releaseSource": null
+    "releasedTo": "SELF",
+    "releaseSource": "official"
   },
   {
     "id": "101300-20261217112000",
