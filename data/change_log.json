@@ -26,6 +26,30 @@
     "releaseSource": null
   },
   {
+    "id": "244842-20270101135500",
+    "inmateNumber": "244842",
+    "name": "PRINDLE, RICKY DANIEL",
+    "bookedAt": "2027-01-01T13:55:00",
+    "arrestingAgency": "CENT",
+    "bondTotal": 20000,
+    "charges": [
+      {
+        "description": "FORGERY/FTA",
+        "arrestDate": "2027-01-01T13:55:00",
+        "arrestingAgency": "CENT",
+        "court": "SUP",
+        "billingAgency": "LCSC",
+        "bondType": "Cash or Bond",
+        "bondAmount": 20000,
+        "warrantNumber": "2610001721"
+      }
+    ],
+    "status": "in_custody",
+    "firstSeen": "2027-01-01T15:32:14",
+    "releasedAt": null,
+    "baseline": false
+  },
+  {
     "id": "6726-20270101103000",
     "inmateNumber": "6726",
     "name": "BLANKENSHIP, JOSHUA EDWARD",
