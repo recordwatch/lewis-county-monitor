@@ -1,5 +1,29 @@
 [
   {
+    "id": "24421-20261231203400",
+    "inmateNumber": "24421",
+    "name": "LUSK, TIMOTHY JAMES",
+    "bookedAt": "2026-12-31T20:34:00",
+    "arrestingAgency": "LCSO",
+    "bondTotal": null,
+    "charges": [
+      {
+        "description": "DWLS 3RD DEGREE/FTA",
+        "arrestDate": "2026-12-31T20:34:00",
+        "arrestingAgency": "LCSO",
+        "court": "LCD",
+        "billingAgency": "LC",
+        "bondType": "No Bail",
+        "bondAmount": null,
+        "warrantNumber": "5A0348551"
+      }
+    ],
+    "status": "in_custody",
+    "firstSeen": "2026-12-31T21:49:17",
+    "releasedAt": null,
+    "baseline": false
+  },
+  {
     "id": "386915-20261231164600",
     "inmateNumber": "386915",
     "name": "HORNER, TREVOR ROBERT",
