@@ -26,6 +26,30 @@
     "releaseSource": null
   },
   {
+    "id": "6726-20270101103000",
+    "inmateNumber": "6726",
+    "name": "BLANKENSHIP, JOSHUA EDWARD",
+    "bookedAt": "2027-01-01T10:30:00",
+    "arrestingAgency": "CENT",
+    "bondTotal": 500,
+    "charges": [
+      {
+        "description": "POSS DRUG PARAPHERNALIA USED",
+        "arrestDate": "2027-01-01T10:30:00",
+        "arrestingAgency": "CENT",
+        "court": "CNM",
+        "billingAgency": "CENT",
+        "bondType": "Cash or Bond",
+        "bondAmount": 500,
+        "warrantNumber": "7A0010175"
+      }
+    ],
+    "status": "in_custody",
+    "firstSeen": "2027-01-01T14:49:15",
+    "releasedAt": null,
+    "baseline": false
+  },
+  {
     "id": "374072-20261231234000",
     "inmateNumber": "374072",
     "name": "HALEY, MITCHELL WAYNE",
