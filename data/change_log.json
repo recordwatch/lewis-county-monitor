@@ -31,17 +31,17 @@
     "name": "CRAVENS, DAVID LEE",
     "bookedAt": "2026-12-31T20:12:00",
     "arrestingAgency": "CHEH",
-    "bondTotal": null,
+    "bondTotal": 1000,
     "charges": [
       {
         "description": "CRIM TRESPASS 1ST",
         "arrestDate": "2026-12-31T20:12:00",
         "arrestingAgency": "CHEH",
-        "court": null,
-        "billingAgency": null,
-        "bondType": null,
-        "bondAmount": null,
-        "warrantNumber": null
+        "court": "CSM",
+        "billingAgency": "CHEH",
+        "bondType": "Cash or Bond",
+        "bondAmount": 1000,
+        "warrantNumber": "6A0428364"
       }
     ],
     "status": "in_custody",
