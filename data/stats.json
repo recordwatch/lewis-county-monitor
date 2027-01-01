@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-31T19:53:38",
+  "generatedAt": "2026-12-31T20:17:21",
   "monitoringSince": "2026-10-10T15:40:09",
   "totals": {
     "bookingsTracked": 856,
@@ -467,8 +467,8 @@
     },
     {
       "name": "Serving Time",
-      "count": 269,
-      "pct": 16
+      "count": 267,
+      "pct": 15.8
     },
     {
       "name": "No Bail",
@@ -496,12 +496,12 @@
       "pct": 2.6
     },
     {
-      "name": "Amended",
-      "count": 27,
-      "pct": 1.6
+      "name": "Released Time Served",
+      "count": 29,
+      "pct": 1.7
     },
     {
-      "name": "Released Time Served",
+      "name": "Amended",
       "count": 27,
       "pct": 1.6
     },
@@ -546,8 +546,8 @@
         "count": 29
       }
     ],
-    "currentMedianDaysHeld": 28.8,
-    "currentLongestDaysHeld": 845.1
+    "currentMedianDaysHeld": 28.9,
+    "currentLongestDaysHeld": 845.2
   },
   "bond": {
     "withBond": 95,
