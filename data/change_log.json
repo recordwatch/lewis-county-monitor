@@ -1,5 +1,29 @@
 [
   {
+    "id": "386915-20261231164600",
+    "inmateNumber": "386915",
+    "name": "HORNER, TREVOR ROBERT",
+    "bookedAt": "2026-12-31T16:46:00",
+    "arrestingAgency": "LCSO",
+    "bondTotal": null,
+    "charges": [
+      {
+        "description": "DRUG COURT SANCTIONS",
+        "arrestDate": "2026-12-31T16:46:00",
+        "arrestingAgency": "LCSO",
+        "court": "SUP",
+        "billingAgency": "DRC",
+        "bondType": "No Bail",
+        "bondAmount": null,
+        "warrantNumber": "25126421"
+      }
+    ],
+    "status": "in_custody",
+    "firstSeen": "2026-12-31T19:49:14",
+    "releasedAt": null,
+    "baseline": false
+  },
+  {
     "id": "424566-20261230204000",
     "inmateNumber": "424566",
     "name": "CASTRO, RICARDO",

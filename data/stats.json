@@ -1,11 +1,11 @@
 {
-  "generatedAt": "2026-12-31T19:32:17",
+  "generatedAt": "2026-12-31T19:49:14",
   "monitoringSince": "2026-10-10T15:40:09",
   "totals": {
-    "bookingsTracked": 855,
-    "bookingsObserved": 706,
+    "bookingsTracked": 856,
+    "bookingsObserved": 707,
     "releasesObserved": 728,
-    "inCustody": 127,
+    "inCustody": 128,
     "uniquePeople": 765
   },
   "bookingsByDay": [
@@ -156,7 +156,7 @@
     },
     {
       "date": "2026-12-31",
-      "booked": 0,
+      "booked": 1,
       "released": 3
     }
   ],
@@ -228,7 +228,7 @@
     },
     {
       "name": "DRUG COURT SANCTIONS",
-      "count": 20,
+      "count": 21,
       "pct": 1.2
     },
     {
@@ -265,14 +265,14 @@
   "topAgencies": [
     {
       "name": "LCSO",
-      "count": 212,
-      "pct": 24.8,
+      "count": 213,
+      "pct": 24.9,
       "label": "Lewis County Sheriff's Office"
     },
     {
       "name": "JAIL",
       "count": 197,
-      "pct": 23.1,
+      "pct": 23,
       "label": "Lewis County Jail"
     },
     {
@@ -327,8 +327,8 @@
   "courts": [
     {
       "name": "SUP",
-      "count": 611,
-      "pct": 36.4,
+      "count": 612,
+      "pct": 36.5,
       "label": "Lewis County Superior Court"
     },
     {
@@ -472,8 +472,8 @@
     },
     {
       "name": "No Bail",
-      "count": 236,
-      "pct": 14
+      "count": 237,
+      "pct": 14.1
     },
     {
       "name": "Released by Court",
@@ -546,12 +546,12 @@
         "count": 29
       }
     ],
-    "currentMedianDaysHeld": 29.2,
+    "currentMedianDaysHeld": 28.8,
     "currentLongestDaysHeld": 845.1
   },
   "bond": {
     "withBond": 95,
-    "noBond": 32,
+    "noBond": 33,
     "medianBond": 45100,
     "maxBond": 3000000,
     "totalBond": 18419950
