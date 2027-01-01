@@ -1,5 +1,39 @@
 [
   {
+    "id": "385073-20261231220400",
+    "inmateNumber": "385073",
+    "name": "WALKER, AMIR ISAIAH",
+    "bookedAt": "2026-12-31T22:04:00",
+    "arrestingAgency": "WASH",
+    "bondTotal": null,
+    "charges": [
+      {
+        "description": "ATTEMPT TO ELUDE;7/27/03 OR LATER",
+        "arrestDate": "2026-12-31T22:04:00",
+        "arrestingAgency": "WASH",
+        "court": "SUP",
+        "billingAgency": "LCSC",
+        "bondType": "No Bail",
+        "bondAmount": null,
+        "warrantNumber": "W"
+      },
+      {
+        "description": "OTHER AGENCY HOLD",
+        "arrestDate": "2026-12-31T22:04:00",
+        "arrestingAgency": "WASH",
+        "court": "SUP",
+        "billingAgency": "LCSC",
+        "bondType": "No Bail",
+        "bondAmount": null,
+        "warrantNumber": "DA2432078"
+      }
+    ],
+    "status": "in_custody",
+    "firstSeen": "2027-01-01T00:49:15",
+    "releasedAt": null,
+    "baseline": false
+  },
+  {
     "id": "24421-20261231203400",
     "inmateNumber": "24421",
     "name": "LUSK, TIMOTHY JAMES",
