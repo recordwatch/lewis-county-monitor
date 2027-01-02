@@ -1,5 +1,39 @@
 [
   {
+    "id": "115568-20270101223900",
+    "inmateNumber": "115568",
+    "name": "MCCRACKEN-BATES, JESSE MICAH",
+    "bookedAt": "2027-01-01T22:39:00",
+    "arrestingAgency": "CENT",
+    "bondTotal": null,
+    "charges": [
+      {
+        "description": "Protection Order Violation",
+        "arrestDate": "2027-01-01T22:39:00",
+        "arrestingAgency": "CENT",
+        "court": null,
+        "billingAgency": null,
+        "bondType": null,
+        "bondAmount": null,
+        "warrantNumber": null
+      },
+      {
+        "description": "POSS DRUG PARAPHERNALIA USED",
+        "arrestDate": "2027-01-01T22:39:00",
+        "arrestingAgency": "CENT",
+        "court": null,
+        "billingAgency": null,
+        "bondType": null,
+        "bondAmount": null,
+        "warrantNumber": null
+      }
+    ],
+    "status": "in_custody",
+    "firstSeen": "2027-01-02T00:01:44",
+    "releasedAt": null,
+    "baseline": false
+  },
+  {
     "id": "424601-20270101212900",
     "inmateNumber": "424601",
     "name": "FUNES MERIDA, JENRY NEHEMIAS",
@@ -21,7 +55,9 @@
     "status": "in_custody",
     "firstSeen": "2027-01-01T23:49:15",
     "releasedAt": null,
-    "baseline": false
+    "baseline": false,
+    "releasedTo": null,
+    "releaseSource": null
   },
   {
     "id": "170469-20270101203000",
