@@ -1,5 +1,29 @@
 [
   {
+    "id": "424601-20270101212900",
+    "inmateNumber": "424601",
+    "name": "FUNES MERIDA, JENRY NEHEMIAS",
+    "bookedAt": "2027-01-01T21:29:00",
+    "arrestingAgency": "WASH",
+    "bondTotal": null,
+    "charges": [
+      {
+        "description": "DUI",
+        "arrestDate": "2027-01-01T21:29:00",
+        "arrestingAgency": "WASH",
+        "court": "LCD",
+        "billingAgency": "WSP",
+        "bondType": "No Bail",
+        "bondAmount": null,
+        "warrantNumber": "T01004392"
+      }
+    ],
+    "status": "in_custody",
+    "firstSeen": "2027-01-01T23:49:15",
+    "releasedAt": null,
+    "baseline": false
+  },
+  {
     "id": "170469-20270101203000",
     "inmateNumber": "170469",
     "name": "JACOBSEN, AUDREY CARMEN",
