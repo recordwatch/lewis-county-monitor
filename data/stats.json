@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2027-01-01T22:32:16",
+  "generatedAt": "2027-01-01T22:49:14",
   "monitoringSince": "2026-10-10T15:40:09",
   "totals": {
-    "bookingsTracked": 868,
-    "bookingsObserved": 719,
+    "bookingsTracked": 869,
+    "bookingsObserved": 720,
     "releasesObserved": 730,
-    "inCustody": 138,
-    "uniquePeople": 774
+    "inCustody": 139,
+    "uniquePeople": 775
   },
   "bookingsByDay": [
     {
@@ -156,7 +156,7 @@
     },
     {
       "date": "2027-01-01",
-      "booked": 7,
+      "booked": 8,
       "released": 1
     }
   ],
@@ -278,13 +278,13 @@
     {
       "name": "CENT",
       "count": 187,
-      "pct": 21.6,
+      "pct": 21.5,
       "label": "Centralia Police"
     },
     {
       "name": "WASH",
-      "count": 114,
-      "pct": 13.1,
+      "count": 115,
+      "pct": 13.2,
       "label": "Washington State Patrol"
     },
     {
@@ -327,13 +327,13 @@
   "courts": [
     {
       "name": "SUP",
-      "count": 616,
-      "pct": 36.3,
+      "count": 618,
+      "pct": 36.4,
       "label": "Lewis County Superior Court"
     },
     {
       "name": "LCD",
-      "count": 602,
+      "count": 603,
       "pct": 35.5,
       "label": "Lewis County District Court"
     },
@@ -352,7 +352,7 @@
     {
       "name": "WLM",
       "count": 45,
-      "pct": 2.7,
+      "pct": 2.6,
       "label": "Winlock Municipal Court"
     },
     {
@@ -457,7 +457,7 @@
   "bondTypes": [
     {
       "name": "Cash or Bond",
-      "count": 488,
+      "count": 489,
       "pct": 28.6
     },
     {
@@ -472,7 +472,7 @@
     },
     {
       "name": "No Bail",
-      "count": 245,
+      "count": 246,
       "pct": 14.4
     },
     {
@@ -483,7 +483,7 @@
     {
       "name": "Appearance Bond",
       "count": 64,
-      "pct": 3.8
+      "pct": 3.7
     },
     {
       "name": "Transferred to Prison",
@@ -546,15 +546,15 @@
         "count": 29
       }
     ],
-    "currentMedianDaysHeld": 26.6,
+    "currentMedianDaysHeld": 25.5,
     "currentLongestDaysHeld": 846.3
   },
   "bond": {
-    "withBond": 100,
+    "withBond": 101,
     "noBond": 38,
-    "medianBond": 27500,
+    "medianBond": 25000,
     "maxBond": 3000000,
-    "totalBond": 18430150
+    "totalBond": 18430650
   },
   "chargesPerBooking": 2
 }

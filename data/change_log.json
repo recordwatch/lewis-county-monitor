@@ -144,6 +144,50 @@
     "releaseSource": null
   },
   {
+    "id": "42747-20270101160000",
+    "inmateNumber": "42747",
+    "name": "WRIGHT, JAMES MARTIN",
+    "bookedAt": "2027-01-01T16:00:00",
+    "arrestingAgency": "WASH",
+    "bondTotal": 500,
+    "charges": [
+      {
+        "description": "FAIL TRANSFER TITLE W/I 45 DAY",
+        "arrestDate": "2027-01-01T16:00:00",
+        "arrestingAgency": "WASH",
+        "court": "LCD",
+        "billingAgency": "WSP",
+        "bondType": "Cash or Bond",
+        "bondAmount": 500,
+        "warrantNumber": "T01036592"
+      },
+      {
+        "description": "BURGLARY 2ND",
+        "arrestDate": "2027-01-01T16:00:00",
+        "arrestingAgency": "WASH",
+        "court": "SUP",
+        "billingAgency": "LCSC",
+        "bondType": "No Bail",
+        "bondAmount": null,
+        "warrantNumber": "2510076021"
+      },
+      {
+        "description": "MAL MISCH 1ST/>1500/FTA",
+        "arrestDate": "2027-01-01T16:00:00",
+        "arrestingAgency": "WASH",
+        "court": "SUP",
+        "billingAgency": null,
+        "bondType": null,
+        "bondAmount": null,
+        "warrantNumber": "2510076021"
+      }
+    ],
+    "status": "in_custody",
+    "firstSeen": "2027-01-01T22:49:14",
+    "releasedAt": null,
+    "baseline": false
+  },
+  {
     "id": "267769-20270101155200",
     "inmateNumber": "267769",
     "name": "FREDRICKSON, JEREMY SCOTT",
