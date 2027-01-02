@@ -26,6 +26,40 @@
     "releaseSource": null
   },
   {
+    "id": "337580-20270101192000",
+    "inmateNumber": "337580",
+    "name": "WILK, HOWARD THOMAS",
+    "bookedAt": "2027-01-01T19:20:00",
+    "arrestingAgency": "WASH",
+    "bondTotal": 1000,
+    "charges": [
+      {
+        "description": "DWLS 3RD DEGREE",
+        "arrestDate": "2027-01-01T19:20:00",
+        "arrestingAgency": "WASH",
+        "court": "LCD",
+        "billingAgency": "WSP",
+        "bondType": "Cash or Bond",
+        "bondAmount": 500,
+        "warrantNumber": "T01010421"
+      },
+      {
+        "description": "Drive w/o req ignition intrlck",
+        "arrestDate": "2027-01-01T19:20:00",
+        "arrestingAgency": "WASH",
+        "court": "LCD",
+        "billingAgency": "WSP",
+        "bondType": "Cash or Bond",
+        "bondAmount": 500,
+        "warrantNumber": "T01010421"
+      }
+    ],
+    "status": "in_custody",
+    "firstSeen": "2027-01-01T21:17:17",
+    "releasedAt": null,
+    "baseline": false
+  },
+  {
     "id": "398849-20270101172300",
     "inmateNumber": "398849",
     "name": "GRIFFIN, JOHN PATRICK",

@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2027-01-01T20:49:15",
+  "generatedAt": "2027-01-01T21:17:17",
   "monitoringSince": "2026-10-10T15:40:09",
   "totals": {
-    "bookingsTracked": 866,
-    "bookingsObserved": 717,
+    "bookingsTracked": 867,
+    "bookingsObserved": 718,
     "releasesObserved": 730,
-    "inCustody": 136,
-    "uniquePeople": 773
+    "inCustody": 137,
+    "uniquePeople": 774
   },
   "bookingsByDay": [
     {
@@ -156,7 +156,7 @@
     },
     {
       "date": "2027-01-01",
-      "booked": 5,
+      "booked": 6,
       "released": 1
     }
   ],
@@ -168,8 +168,8 @@
     },
     {
       "name": "DWLS 3RD DEGREE",
-      "count": 105,
-      "pct": 6.1
+      "count": 106,
+      "pct": 6.2
     },
     {
       "name": "OTHER AGENCY HOLD",
@@ -188,8 +188,8 @@
     },
     {
       "name": "Drive w/o req ignition intrlck",
-      "count": 47,
-      "pct": 2.7
+      "count": 48,
+      "pct": 2.8
     },
     {
       "name": "ASSAULT 4TH DEGREE/DV",
@@ -266,13 +266,13 @@
     {
       "name": "LCSO",
       "count": 215,
-      "pct": 24.9,
+      "pct": 24.8,
       "label": "Lewis County Sheriff's Office"
     },
     {
       "name": "JAIL",
       "count": 197,
-      "pct": 22.8,
+      "pct": 22.7,
       "label": "Lewis County Jail"
     },
     {
@@ -283,8 +283,8 @@
     },
     {
       "name": "WASH",
-      "count": 113,
-      "pct": 13.1,
+      "count": 114,
+      "pct": 13.2,
       "label": "Washington State Patrol"
     },
     {
@@ -333,8 +333,8 @@
     },
     {
       "name": "LCD",
-      "count": 596,
-      "pct": 35.2,
+      "count": 598,
+      "pct": 35.3,
       "label": "Lewis County District Court"
     },
     {
@@ -457,8 +457,8 @@
   "bondTypes": [
     {
       "name": "Cash or Bond",
-      "count": 485,
-      "pct": 28.5
+      "count": 487,
+      "pct": 28.6
     },
     {
       "name": "Included",
@@ -468,12 +468,12 @@
     {
       "name": "Serving Time",
       "count": 268,
-      "pct": 15.8
+      "pct": 15.7
     },
     {
       "name": "No Bail",
       "count": 244,
-      "pct": 14.4
+      "pct": 14.3
     },
     {
       "name": "Released by Court",
@@ -546,15 +546,15 @@
         "count": 29
       }
     ],
-    "currentMedianDaysHeld": 27.4,
+    "currentMedianDaysHeld": 27,
     "currentLongestDaysHeld": 846.2
   },
   "bond": {
-    "withBond": 98,
+    "withBond": 99,
     "noBond": 38,
-    "medianBond": 32500,
+    "medianBond": 30000,
     "maxBond": 3000000,
-    "totalBond": 18423550
+    "totalBond": 18424550
   },
   "chargesPerBooking": 2
 }
