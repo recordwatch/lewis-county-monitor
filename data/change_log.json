@@ -26,6 +26,30 @@
     "releaseSource": null
   },
   {
+    "id": "398849-20270101172300",
+    "inmateNumber": "398849",
+    "name": "GRIFFIN, JOHN PATRICK",
+    "bookedAt": "2027-01-01T17:23:00",
+    "arrestingAgency": "CHEH",
+    "bondTotal": null,
+    "charges": [
+      {
+        "description": "ASSAULT 4TH DV",
+        "arrestDate": "2027-01-01T17:23:00",
+        "arrestingAgency": "CHEH",
+        "court": null,
+        "billingAgency": null,
+        "bondType": null,
+        "bondAmount": null,
+        "warrantNumber": null
+      }
+    ],
+    "status": "in_custody",
+    "firstSeen": "2027-01-01T19:49:16",
+    "releasedAt": null,
+    "baseline": false
+  },
+  {
     "id": "267769-20270101155200",
     "inmateNumber": "267769",
     "name": "FREDRICKSON, JEREMY SCOTT",
@@ -37,11 +61,11 @@
         "description": "CRIMINAL IMPERSONATE 1",
         "arrestDate": "2027-01-01T15:52:00",
         "arrestingAgency": "CHEH",
-        "court": null,
-        "billingAgency": null,
-        "bondType": null,
+        "court": "SUP",
+        "billingAgency": "LCSC",
+        "bondType": "No Bail",
         "bondAmount": null,
-        "warrantNumber": null
+        "warrantNumber": "W"
       },
       {
         "description": "POSS of Controlled Substance",
@@ -49,25 +73,27 @@
         "arrestingAgency": "CHEH",
         "court": null,
         "billingAgency": null,
-        "bondType": null,
+        "bondType": "Referred",
         "bondAmount": null,
-        "warrantNumber": null
+        "warrantNumber": "referred"
       },
       {
-        "description": "ESC COMMUNITY CUSTODY",
+        "description": "OTHER AGENCY HOLD",
         "arrestDate": "2027-01-01T15:52:00",
         "arrestingAgency": "CHEH",
-        "court": null,
-        "billingAgency": null,
-        "bondType": null,
+        "court": "DOC",
+        "billingAgency": "SCON",
+        "bondType": "Serving Time",
         "bondAmount": null,
-        "warrantNumber": null
+        "warrantNumber": "1/1 447961"
       }
     ],
     "status": "in_custody",
     "firstSeen": "2027-01-01T19:32:16",
     "releasedAt": null,
-    "baseline": false
+    "baseline": false,
+    "releasedTo": null,
+    "releaseSource": null
   },
   {
     "id": "244842-20270101135500",
@@ -202,14 +228,14 @@
         "warrantNumber": "W"
       },
       {
-        "description": "OTHER AGENCY HOLD",
+        "description": "FUGITIVE FRM JUSTICE",
         "arrestDate": "2026-12-31T22:04:00",
         "arrestingAgency": "WASH",
         "court": "SUP",
         "billingAgency": "LCSC",
         "bondType": "No Bail",
         "bondAmount": null,
-        "warrantNumber": "DA2432078"
+        "warrantNumber": "W"
       }
     ],
     "status": "in_custody",
