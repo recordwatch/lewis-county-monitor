@@ -1,31 +1,5 @@
 [
   {
-    "id": "274949-20270102100900",
-    "inmateNumber": "274949",
-    "name": "ECONOMOU, ROMAN ALEXANDER",
-    "bookedAt": "2027-01-02T10:09:00",
-    "arrestingAgency": "WASH",
-    "bondTotal": null,
-    "charges": [
-      {
-        "description": "DUI",
-        "arrestDate": "2027-01-02T10:09:00",
-        "arrestingAgency": "WASH",
-        "court": "LCD",
-        "billingAgency": "WSP",
-        "bondType": "No Bail",
-        "bondAmount": null,
-        "warrantNumber": "T01045643"
-      }
-    ],
-    "status": "in_custody",
-    "firstSeen": "2027-01-01T13:49:17",
-    "releasedAt": null,
-    "baseline": false,
-    "releasedTo": null,
-    "releaseSource": null
-  },
-  {
     "id": "170469-20270101203000",
     "inmateNumber": "170469",
     "name": "JACOBSEN, AUDREY CARMEN",
@@ -177,7 +151,7 @@
         "arrestingAgency": "WASH",
         "court": "SUP",
         "billingAgency": null,
-        "bondType": null,
+        "bondType": "Included",
         "bondAmount": null,
         "warrantNumber": "2510076021"
       }
@@ -185,7 +159,9 @@
     "status": "in_custody",
     "firstSeen": "2027-01-01T22:49:14",
     "releasedAt": null,
-    "baseline": false
+    "baseline": false,
+    "releasedTo": null,
+    "releaseSource": null
   },
   {
     "id": "267769-20270101155200",
@@ -316,6 +292,32 @@
     ],
     "status": "in_custody",
     "firstSeen": "2027-01-01T14:49:15",
+    "releasedAt": null,
+    "baseline": false,
+    "releasedTo": null,
+    "releaseSource": null
+  },
+  {
+    "id": "274949-20270102100900",
+    "inmateNumber": "274949",
+    "name": "ECONOMOU, ROMAN ALEXANDER",
+    "bookedAt": "2027-01-01T10:09:00",
+    "arrestingAgency": "WASH",
+    "bondTotal": null,
+    "charges": [
+      {
+        "description": "DUI",
+        "arrestDate": "2027-01-01T10:09:00",
+        "arrestingAgency": "WASH",
+        "court": "LCD",
+        "billingAgency": "WSP",
+        "bondType": "No Bail",
+        "bondAmount": null,
+        "warrantNumber": "T01045643"
+      }
+    ],
+    "status": "in_custody",
+    "firstSeen": "2027-01-01T13:49:17",
     "releasedAt": null,
     "baseline": false,
     "releasedTo": null,
