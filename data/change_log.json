@@ -37,11 +37,11 @@
         "description": "ASSAULT 4TH DV",
         "arrestDate": "2027-01-01T17:23:00",
         "arrestingAgency": "CHEH",
-        "court": null,
-        "billingAgency": null,
-        "bondType": null,
+        "court": "CSM",
+        "billingAgency": "CHEH",
+        "bondType": "No Bail",
         "bondAmount": null,
-        "warrantNumber": null
+        "warrantNumber": "7A0012901"
       }
     ],
     "status": "in_custody",

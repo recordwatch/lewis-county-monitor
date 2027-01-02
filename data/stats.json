@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2027-01-01T20:32:17",
+  "generatedAt": "2027-01-01T20:49:15",
   "monitoringSince": "2026-10-10T15:40:09",
   "totals": {
     "bookingsTracked": 866,
@@ -334,7 +334,7 @@
     {
       "name": "LCD",
       "count": 596,
-      "pct": 35.3,
+      "pct": 35.2,
       "label": "Lewis County District Court"
     },
     {
@@ -345,7 +345,7 @@
     },
     {
       "name": "CSM",
-      "count": 101,
+      "count": 102,
       "pct": 6,
       "label": "Chehalis Municipal Court"
     },
@@ -463,7 +463,7 @@
     {
       "name": "Included",
       "count": 271,
-      "pct": 16
+      "pct": 15.9
     },
     {
       "name": "Serving Time",
@@ -472,8 +472,8 @@
     },
     {
       "name": "No Bail",
-      "count": 243,
-      "pct": 14.3
+      "count": 244,
+      "pct": 14.4
     },
     {
       "name": "Released by Court",
