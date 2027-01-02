@@ -150,7 +150,27 @@
         "arrestDate": "2027-01-01T16:00:00",
         "arrestingAgency": "WASH",
         "court": "SUP",
-        "billingAgency": null,
+        "billingAgency": "LCSC",
+        "bondType": "Included",
+        "bondAmount": null,
+        "warrantNumber": "2510076021"
+      },
+      {
+        "description": "THEFT 3RD DEG/FTA",
+        "arrestDate": "2027-01-01T16:00:00",
+        "arrestingAgency": "WASH",
+        "court": "SUP",
+        "billingAgency": "LCSC",
+        "bondType": "Included",
+        "bondAmount": null,
+        "warrantNumber": "2510076021"
+      },
+      {
+        "description": "MAL MISCH 3RD/<50/FTA",
+        "arrestDate": "2027-01-01T16:00:00",
+        "arrestingAgency": "WASH",
+        "court": "SUP",
+        "billingAgency": "LCSC",
         "bondType": "Included",
         "bondAmount": null,
         "warrantNumber": "2510076021"
