@@ -26,6 +26,50 @@
     "releaseSource": null
   },
   {
+    "id": "267769-20270101155200",
+    "inmateNumber": "267769",
+    "name": "FREDRICKSON, JEREMY SCOTT",
+    "bookedAt": "2027-01-01T15:52:00",
+    "arrestingAgency": "CHEH",
+    "bondTotal": null,
+    "charges": [
+      {
+        "description": "CRIMINAL IMPERSONATE 1",
+        "arrestDate": "2027-01-01T15:52:00",
+        "arrestingAgency": "CHEH",
+        "court": null,
+        "billingAgency": null,
+        "bondType": null,
+        "bondAmount": null,
+        "warrantNumber": null
+      },
+      {
+        "description": "POSS of Controlled Substance",
+        "arrestDate": "2027-01-01T15:52:00",
+        "arrestingAgency": "CHEH",
+        "court": null,
+        "billingAgency": null,
+        "bondType": null,
+        "bondAmount": null,
+        "warrantNumber": null
+      },
+      {
+        "description": "ESC COMMUNITY CUSTODY",
+        "arrestDate": "2027-01-01T15:52:00",
+        "arrestingAgency": "CHEH",
+        "court": null,
+        "billingAgency": null,
+        "bondType": null,
+        "bondAmount": null,
+        "warrantNumber": null
+      }
+    ],
+    "status": "in_custody",
+    "firstSeen": "2027-01-01T19:32:16",
+    "releasedAt": null,
+    "baseline": false
+  },
+  {
     "id": "244842-20270101135500",
     "inmateNumber": "244842",
     "name": "PRINDLE, RICKY DANIEL",
