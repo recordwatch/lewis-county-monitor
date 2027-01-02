@@ -52,6 +52,40 @@
     "releaseSource": null
   },
   {
+    "id": "345871-20270101111500",
+    "inmateNumber": "345871",
+    "name": "DOMINGO CRUZ, OSCAR",
+    "bookedAt": "2027-01-01T11:15:00",
+    "arrestingAgency": "CENT",
+    "bondTotal": 12100,
+    "charges": [
+      {
+        "description": "DUI/FTA",
+        "arrestDate": "2027-01-01T11:15:00",
+        "arrestingAgency": "CENT",
+        "court": "LCD",
+        "billingAgency": "WSP",
+        "bondType": "Cash or Bond",
+        "bondAmount": 10100,
+        "warrantNumber": "20Y000317"
+      },
+      {
+        "description": "ASSAULT 4TH DV",
+        "arrestDate": "2027-01-01T11:15:00",
+        "arrestingAgency": "CENT",
+        "court": "CNM",
+        "billingAgency": "CENT",
+        "bondType": "Appearance Bond",
+        "bondAmount": 2000,
+        "warrantNumber": "xz0203820"
+      }
+    ],
+    "status": "in_custody",
+    "firstSeen": "2027-01-01T16:17:17",
+    "releasedAt": null,
+    "baseline": false
+  },
+  {
     "id": "6726-20270101103000",
     "inmateNumber": "6726",
     "name": "BLANKENSHIP, JOSHUA EDWARD",
